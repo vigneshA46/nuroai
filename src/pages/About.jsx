@@ -1,0 +1,49 @@
+import PageLayout from "../components/layout/PageLayout";
+import WhyNuroSection from "../components/sections/WhyNuroSection";
+import FinalCtaSection from "../components/sections/FinalCtaSection";
+import Badge from "../components/ui/Badge";
+import Button from "../components/ui/Button";
+import logoImg from "../assets/bgnura.png";
+
+export default function About() {
+  return (
+    <PageLayout>
+      <section className="hero-ambient-mesh text-white py-16 lg:py-24">
+        <div className="container-page grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div className="lg:col-span-7 space-y-5">
+            <Badge tone="darkBrand">About NuroAI</Badge>
+            <h1 className="display-h1 text-white">
+              Building Practical <span className="text-brand-glow">AI &amp; Automation</span> for Modern Businesses
+            </h1>
+            <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
+              NuroAI delivers AI automation, tailored chatbots, automated reporting, and custom web, mobile app, and software development—helping teams simplify workflows and scale efficiently.
+            </p>
+            <div className="pt-2">
+              <Button to="/contact?intent=demo" variant="white" size="lg">
+                Connect with NuroAI
+              </Button>
+            </div>
+          </div>
+
+          <div className="lg:col-span-5">
+            <div className="rounded-bento bg-white p-8 text-slate-900 shadow-device space-y-4">
+              <div className="flex items-center gap-3">
+                <img src={logoImg} alt="NuroAI emblem" className="h-12 w-12 object-contain" />
+                <div>
+                  <div className="text-xl font-bold">NuroAI</div>
+                  <div className="text-xs text-slate-500">AI &amp; Automation Solutions</div>
+                </div>
+              </div>
+              <div className="rounded-xl border border-dashed border-amber-300 bg-amber-50 p-4 text-xs text-amber-900 leading-relaxed">
+                <strong>Company Details Placeholder:</strong> Add verified founding story, headquarters/office location, leadership profiles, and partner/registration credentials here once provided.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <WhyNuroSection />
+      <FinalCtaSection />
+    </PageLayout>
+  );
+}
