@@ -1,346 +1,260 @@
 export const productCategories = [
   "All",
-  "AI Automation",
-  "Conversational AI",
-  "Analytics & Reporting",
+  "LMS Platform",
   "Custom Engineering",
 ];
 
 export const products = [
   {
-    slug: "ai-workflow-automation",
-    name: "[Product Placeholder 01] AI Workflow & Sales Automation",
-    shortName: "AI Workflow Automation",
-    category: "AI Automation",
-    statusLabel: "Concept Placeholder — Grounded in Verified Offering",
-    tagline: "Automate repetitive business workflows and sales pipelines.",
+    slug: "nuroai-lms",
+    name: "NuroAI LMS (nuro.) — Learning & Institute Operations Platform",
+    shortName: "NuroAI LMS",
+    category: "LMS Platform",
+    statusLabel: "Live Flagship Product",
+    liveLinks: [
+      { label: "Student Portal", url: "https://nurorilms.nuroai.in/" },
+      { label: "Admin Portal", url: "https://nuroailmsadmin.nuroai.in/" },
+    ],
+    tagline:
+      "Multi-tenant SaaS LMS unifying a calm white-labeled learner portal and a 16-module institute operations console.",
     shortDescription:
-      "Built around NuroAI's verified AI Automation and Sales Automation offerings. Replace manual handoffs with configurable, API-connected workflows.",
-    mockupVariant: "automation",
+      "Built and running live across NuroAI Learning and NuroAI Admin. Deliver protected video courses, randomized question-bank tests, batch timetables, fee installments, coin wallet refunds, verifiable certificates, internships, and 2FA security from one unified platform.",
+    mockupVariant: "lms-student",
     keyCapabilities: [
-      "Sales Automation & Pipeline Triggers",
-      "Smart Workflow Routing",
-      "External API Orchestration",
-      "Real-Time Run Monitoring (Concept)",
+      "White-Labeled Student Portal & 16-Module Admin Console",
+      "Dynamic Video Watermarking & Concurrent Stream Limits",
+      "Randomized Question Bank, Tests & Graded Assignments",
+      "Batches, Fee Installments, Coin Wallet & Verify-Link Certificates",
     ],
     introduction:
-      "Placeholder product module designed to represent NuroAI's upcoming workflow and sales automation software product. Final product name, pricing model, and live screenshots will replace these concept labels upon confirmation.",
+      "NuroAI LMS (branded nuro.) is NuroAI's production Learning Management & Institute Operations platform serving multi-tenant educational organizations and corporate training teams. Platform Admins manage multiple institutions and branches with immutable cross-tenant audit trails, while each institute operates its own white-labeled student portal and 16-module admin suite covering courses, cohorts, assessments, attendance, fees, certificates, and internships.",
     problemsSolved: [
       {
-        title: "Manual Lead & Sales Follow-Ups",
+        title: "Fragmented Classes, Batches & Spreadsheets",
         description:
-          "Eliminates slow manual lead triage by automating routine sales sequences and routing.",
+          "Unifies batch enrollments, recurring weekly timetables, course progression, tutor-recorded attendance, and public course catalogs under one institution dashboard.",
       },
       {
-        title: "Disconnected Business Tools",
+        title: "Video Piracy & Account Sharing",
         description:
-          "Bridges external APIs and internal tools so teams spend less time copying data across systems.",
+          "Overlays each learner's name and email dynamically onto the video player, caps simultaneous active video streams per student, and tracks signed-in devices with remote sign-out.",
       },
       {
-        title: "Operational Bottlenecks",
+        title: "Manual Fee Follow-Ups & Certificate Verification",
         description:
-          "Standardizes recurring multi-step processes with transparent execution visibility.",
+          "Tracks installment schedules, overdue dues, Cash/UPI/Bank/Card receipts, coin wallet refunds, promo discounts, and completion-gated certificates with public verification links.",
       },
     ],
     features: [
       {
-        title: "Visual Workflow Orchestration (Concept)",
-        description: "Trigger automated actions when leads, forms, or API events arrive.",
+        title: "Multi-Tenant Institutions, Branches & RBAC",
+        description:
+          "Super Admins manage multiple institutions and branches with role-scoped permissions across Owners, Directors, Tutors, and Students plus immutable audit logs.",
       },
       {
-        title: "Sales Automation Sequences",
-        description: "Verified core NuroAI offering structured into reusable automation playbooks.",
+        title: "Course Builder & Protected Video Player",
+        description:
+          "Organize courses into ordered modules and lessons with free-preview toggles, dynamic learner watermarks on video playback, and simultaneous stream limits.",
       },
       {
-        title: "API & Data Source Connectors",
-        description: "Connect external APIs to enrich workflows with live contextual records.",
+        title: "Question Bank, Timed Tests & Assignments",
+        description:
+          "Maintain a reusable topic-grouped question bank that draws randomized sets per learner, enforces pass marks, timers, and attempt limits, and supports graded submissions.",
       },
       {
-        title: "Security-Conscious Controls",
-        description: "Role-scoped configuration and clean data boundaries (specs to be confirmed).",
-      },
-    ],
-    workflowSteps: [
-      { step: "01", title: "Connect Triggers", detail: "Link inbound leads, web forms, or external API webhooks." },
-      { step: "02", title: "Define AI Logic", detail: "Configure smart automation rules and routing behavior." },
-      { step: "03", title: "Execute & Monitor", detail: "Run workflows automatically and track outputs in AI reports." },
-    ],
-    galleryItems: [
-      { title: "Automation Canvas (Concept UI)", caption: "Placeholder workflow view — awaiting live product screenshots", variant: "automation" },
-      { title: "Execution & KPI Dashboard (Concept UI)", caption: "Placeholder execution log — awaiting live metrics", variant: "overview" },
-    ],
-    integrations: [
-      "REST / Webhook APIs (Verified Capability)",
-      "[Integration Slot: CRM Platform]",
-      "[Integration Slot: Messaging / Email]",
-      "[Integration Slot: Internal Database]",
-    ],
-    useCases: [
-      "Inbound lead qualification and follow-up automation",
-      "Automated internal task creation from customer inquiries",
-      "Scheduled cross-system data synchronization via APIs",
-    ],
-    benefits: [
-      "Reduces repetitive manual coordination across teams",
-      "Improves response consistency for sales inquiries",
-      "Scales automation without linear headcount growth",
-    ],
-    faqs: [
-      {
-        q: "Is this product name final?",
-        a: "No. This is a clearly labelled placeholder slot mapped to NuroAI's verified 'AI Automation' and 'Sales Automation' offerings, ready to be populated with your official product name and details.",
+        title: "Batches, Timetable & Smart Attendance",
+        description:
+          "Schedule single or repeating weekly classes synced to student calendars, mark Present/Late/Absent/Excused per session, flag learners below configurable attendance % thresholds, and export CSV reports.",
       },
       {
-        q: "Can NuroAI customize workflows for our existing systems?",
-        a: "Yes — NuroAI's verified roadmap and service offerings include API integration and custom software development tailored to business requirements.",
-      },
-    ],
-  },
-  {
-    slug: "conversational-ai-chatbots",
-    name: "[Product Placeholder 02] Conversational AI & Voice Agents",
-    shortName: "Conversational AI Agents",
-    category: "Conversational AI",
-    statusLabel: "Concept Placeholder — Grounded in Verified Offering",
-    tagline: "Tailored business chatbots with customization, voice support, and API adaptability.",
-    shortDescription:
-      "Grounded in NuroAI's Chatbot Development offering and roadmap capabilities: voice recognition, chatbot customization, cross-industry adaptability, and external API integration.",
-    mockupVariant: "chatbot",
-    keyCapabilities: [
-      "Custom Business Chatbots",
-      "Voice Recognition Support",
-      "Appearance & Behavior Customization",
-      "External API Data Integration",
-    ],
-    introduction:
-      "Placeholder product module representing NuroAI's intelligent chatbot platform. Built directly from verified capabilities documented in NuroAI's existing codebase without inventing unsupported specs.",
-    problemsSolved: [
-      {
-        title: "Delayed Customer Responses",
-        description: "Automates common customer and prospect queries across web and messaging touchpoints.",
+        title: "Fees, Receipts, Coin Wallet & Referrals",
+        description:
+          "Configure batch fee plans with overdue tracking, log numbered receipts (Cash, UPI, Bank, Card), run promo codes, manage student coin wallets with self-service refund rules, and track friend referrals.",
       },
       {
-        title: "Generic Off-the-Shelf Bots",
-        description: "Supports customization of assistant tone, behavior, and appearance per brand.",
-      },
-      {
-        title: "Isolated Knowledge Sources",
-        description: "Connects to external APIs and business data to provide context-relevant answers.",
-      },
-    ],
-    features: [
-      {
-        title: "Industry-Adaptable Intelligence",
-        description: "Adapts conversational flows to your business terminology and service catalog.",
-      },
-      {
-        title: "Voice Command Interaction",
-        description: "Supports hands-free voice recognition workflows highlighted in NuroAI's roadmap.",
-      },
-      {
-        title: "Brand Appearance Customization",
-        description: "Configurable widget styling and behavioral guardrails.",
-      },
-      {
-        title: "Live API Lookup",
-        description: "Fetches relevant external data via APIs during user conversations.",
+        title: "Public-Verify Certificates, Internships & 2FA",
+        description:
+          "Issue completion-gated certificates with public check links, publish institute internship openings with application tracking, configure automated email alerts, and enforce staff two-step sign-in (2FA).",
       },
     ],
     workflowSteps: [
-      { step: "01", title: "Configure Knowledge", detail: "Supply verified business FAQs, services, and API sources." },
-      { step: "02", title: "Customize Agent", detail: "Adjust tone, voice options, and UI appearance." },
-      { step: "03", title: "Deploy & Learn", detail: "Embed on web/apps and review automated conversation logs." },
+      {
+        step: "01",
+        title: "Launch Multi-Tenant Institute",
+        detail:
+          "Create an institution and branches, customize portal branding, import or invite Owners, Directors, Tutors, and Students (including CSV bulk import), and set 2FA & concurrency policies.",
+      },
+      {
+        step: "02",
+        title: "Structure Courses, Batches & Assessments",
+        detail:
+          "Build modular lessons with watermarked video, question-bank tests, assignments, weekly batch timetables, and installment fee plans.",
+      },
+      {
+        step: "03",
+        title: "Track Outcomes, Payments & Verify Certificates",
+        detail:
+          "Monitor 7/30/90-day institute revenue, enrollments, attendance thresholds, test pass rates, coin wallet balances, and verifiable certificate issuance in real time.",
+      },
     ],
     galleryItems: [
-      { title: "Chatbot Builder Studio (Concept UI)", caption: "Placeholder agent configuration interface" },
-      { title: "Voice & Chat Console (Concept UI)", caption: "Placeholder multi-channel preview" },
+      {
+        title: "NuroAI Learning — Student Dashboard & Protected Player",
+        caption:
+          "Calm editorial learner interface featuring Continue Learning progress cards, Course Library, watermarked HTML5 video player, and device security.",
+        variant: "lms-student",
+      },
+      {
+        title: "NuroAI Admin — Multi-Tenant Institute Control Panel",
+        caption:
+          "16-module operations hub covering Students, Enrolments, Revenue & Enrolment charts, Overdue Fees, Attendance, and Recent Activity.",
+        variant: "lms-admin",
+      },
+      {
+        title: "Question Bank, Attendance & Verifiable Certificates",
+        caption:
+          "Randomized assessments with answer review, tutor attendance tracking against configurable thresholds, and public certificate verification.",
+        variant: "lms-assessments",
+      },
+      {
+        title: "Installment Fees, Coin Wallet & Stream Security",
+        caption:
+          "Numbered payment receipts, self-service coin wallet refunds, promo codes, referral rewards, 2FA policy controls, and simultaneous video caps.",
+        variant: "lms-finance-security",
+      },
     ],
     integrations: [
-      "External REST APIs (Verified Capability)",
-      "[Integration Slot: Website Widget]",
-      "[Integration Slot: WhatsApp / Messaging]",
-      "[Integration Slot: Helpdesk / CRM]",
+      "CSV Bulk Student Import & Attendance / Payment Exports",
+      "Transactional Email Alerts (Resend Integration Ready)",
+      "Staff Two-Factor Authentication (2FA) & Session Device Control",
+      "Isolated Tenant Branding & Public Course Catalog Toggles",
     ],
     useCases: [
-      "24/7 website inquiry qualification and FAQ resolution",
-      "Hands-free voice command support for mobile/web workflows",
-      "API-backed status checks and tailored recommendations",
+      "Software training institutes and coding bootcamps managing multi-batch cohorts",
+      "Skill academies tracking installment fees, attendance compliance, and internships",
+      "Multi-branch educational organizations needing centralized Platform Admin oversight",
     ],
     benefits: [
-      "Faster query resolution without searching multiple sources",
-      "Consistent brand voice across automated interactions",
-      "Adaptable architecture across diverse business domains",
+      "Replaces scattered video hosts, spreadsheets, quiz forms, and fee ledgers in one platform",
+      "Protects paid curriculum with learner watermarks, device controls, and stream limits",
+      "Delivers complete auditability with immutable action logs and verifiable certificates",
     ],
     faqs: [
       {
-        q: "Does this support voice interaction?",
-        a: "Voice recognition and chatbot customization are listed as core product features in NuroAI's existing roadmap data; exact supported languages and channels will be confirmed prior to launch.",
+        q: "Does NuroAI LMS include separate portals for students and admins?",
+        a: "Yes. Learners access a dedicated calm Student Portal (NuroAI Learning) for courses, classes, tests, fees, wallets, certificates, and internships, while staff use NuroAI Admin with role-based permissions.",
       },
       {
-        q: "How does the chatbot connect to external data?",
-        a: "Through configurable API integrations allowing the assistant to query authorized external endpoints.",
-      },
-    ],
-  },
-  {
-    slug: "ai-reports-analytics",
-    name: "[Product Placeholder 03] AI Reports & Business Intelligence",
-    shortName: "AI Reports & Analytics",
-    category: "Analytics & Reporting",
-    statusLabel: "Concept Placeholder — Grounded in Verified Offering",
-    tagline: "Turn operational data and automation activity into clear AI reports.",
-    shortDescription:
-      "Built around NuroAI's verified 'AI reports' capability—consolidating automated metrics, executive summaries, and API data feeds into decision-ready dashboards.",
-    mockupVariant: "analytics",
-    keyCapabilities: [
-      "Automated AI Reports",
-      "Operational Trend Summaries",
-      "API Data Aggregation",
-      "Executive-Ready KPI Views (Concept)",
-    ],
-    introduction:
-      "Placeholder module representing NuroAI's reporting and analytics product vision. Designed with an AbacuX-inspired high-clarity browser dashboard showcase clearly tagged as a concept preview.",
-    problemsSolved: [
-      {
-        title: "Time-Consuming Manual Reporting",
-        description: "Automates recurring summary generation across sales and automation workflows.",
+        q: "How does NuroAI LMS protect video courses from account sharing?",
+        a: "The lesson video player stamps the signed-in learner's name and email dynamically over the stream, lets admins limit simultaneous videos watched per student (e.g., max 2), and shows active signed-in devices with remote sign-out.",
       },
       {
-        title: "Fragmented Operational Visibility",
-        description: "Brings key indicators into a unified browser dashboard interface.",
-      },
-      {
-        title: "Slow Executive Decision Cycles",
-        description: "Highlights actionable anomalies and performance trends quickly.",
-      },
-    ],
-    features: [
-      {
-        title: "Automated AI Report Generation",
-        description: "Produces structured summaries from connected business workflows.",
-      },
-      {
-        title: "Unified KPI Overview (Concept)",
-        description: "Clean summary cards and time-series views for business leaders.",
-      },
-      {
-        title: "API Data Connectors",
-        description: "Pulls structured metrics from external services via API integration.",
-      },
-      {
-        title: "Export & Stakeholder Sharing (Concept)",
-        description: "Designed for scheduled distribution to management teams.",
-      },
-    ],
-    workflowSteps: [
-      { step: "01", title: "Connect Data Feeds", detail: "Link workflow logs and external business APIs." },
-      { step: "02", title: "Generate AI Summaries", detail: "Synthesize KPIs and recurring operational reports." },
-      { step: "03", title: "Review & Act", detail: "Inspect interactive dashboards and share with stakeholders." },
-    ],
-    galleryItems: [
-      { title: "Executive Analytics Dashboard (Concept UI)", caption: "Placeholder browser dashboard inspired by enterprise BI layouts" },
-      { title: "Automated Report Digest (Concept UI)", caption: "Placeholder scheduled summary preview" },
-    ],
-    integrations: [
-      "External Business APIs (Verified Capability)",
-      "[Integration Slot: Accounting / ERP]",
-      "[Integration Slot: Sales / CRM]",
-      "[Integration Slot: BI / Spreadsheets]",
-    ],
-    useCases: [
-      "Weekly automated sales & inquiry performance reporting",
-      "Monitoring AI chatbot resolution trends",
-      "Consolidating cross-tool operational metrics",
-    ],
-    benefits: [
-      "Eliminates manual spreadsheet compilation",
-      "Delivers consistent visibility for business owners",
-      "Pairs directly with NuroAI automation workflows",
-    ],
-    faqs: [
-      {
-        q: "Are the charts shown in this prototype live client data?",
-        a: "No — all dashboard figures and charts in this Phase 2 prototype are clearly labelled sample concept mockups awaiting your real product screenshots.",
+        q: "Can an institution manage batches, installments, and certificates inside the platform?",
+        a: "Yes. Batches link students, courses, timetables, and fee plans together. Receipts track Cash, UPI, Bank, and Card payments alongside coin wallets, promo codes, attendance thresholds, and public-verify certificates.",
       },
     ],
   },
   {
     slug: "custom-software-engineering",
-    name: "Custom Web, Mobile App & Software Solutions",
-    shortName: "Custom Web & Software",
+    name: "Custom Web, Mobile App & AI Automation Solutions",
+    shortName: "Custom AI & Software",
     category: "Custom Engineering",
-    statusLabel: "Verified Existing NuroAI Offering",
-    tagline: "High-performance websites, mobile apps, and custom business software.",
+    statusLabel: "Verified NuroAI Service Suite",
+    tagline:
+      "Bespoke web platforms, mobile apps, sales workflow automation, chatbots, and AI reporting.",
     shortDescription:
-      "Directly reflects NuroAI's verified Web Development, App Development, and Software Development offerings—built to scale seamlessly alongside AI automation.",
+      "NuroAI's custom engineering and AI services—delivering conversion-ready websites, cross-platform mobile/web apps, sales automation workflows, custom voice/chat bots, automated AI reports, and external REST API integrations.",
     mockupVariant: "engineering",
     keyCapabilities: [
-      "Web Development (High-Conversion)",
-      "Mobile & Web App Development",
-      "Custom Business Software",
-      "AI & API System Integration",
+      "AI Workflow & Sales Pipeline Automation",
+      "Custom Business Chatbots with Voice & API Lookups",
+      "Automated AI Reports & External API Connectivity",
+      "Custom Web, Mobile App & Enterprise Software Delivery",
     ],
     introduction:
-      "Unlike placeholder software slots, Web, App, and Software Development are explicitly verified offerings from NuroAI's existing website. This page demonstrates how service-backed solutions live cleanly beside NuroAI's product catalog.",
+      "Alongside NuroAI LMS, NuroAI partners with businesses to design and build bespoke digital products, tailored AI chatbots with voice recognition, automated sales workflows, and scheduled AI reporting systems integrated directly with company APIs.",
     problemsSolved: [
       {
-        title: "Outdated Web Presence",
-        description: "Replaces slow templates with modern, conversion-focused corporate web architectures.",
+        title: "Manual Operational Handoffs",
+        description:
+          "Replaces repetitive spreadsheet compilation, lead routing, and manual follow-ups with automated workflows and AI reporting.",
       },
       {
-        title: "Off-the-Shelf Software Gaps",
-        description: "Builds custom web and mobile applications around exact operational workflows.",
+        title: "Generic Off-the-Shelf Chatbots & Software",
+        description:
+          "Builds brand-customized web/mobile applications and API-connected chat & voice assistants aligned to exact business processes.",
       },
       {
-        title: "AI Integration Complexity",
-        description: "Embeds chatbots, automation pipelines, and custom APIs directly into your apps.",
+        title: "Disconnected Web & Internal Systems",
+        description:
+          "Connects high-conversion customer websites and mobile apps cleanly with backend REST APIs and operational dashboards.",
       },
     ],
     features: [
       {
-        title: "Web Development",
-        description: "Modern, responsive, SEO-ready websites engineered for conversion and speed.",
+        title: "High-Conversion Web & App Engineering",
+        description:
+          "Modern React websites, client portals, and mobile apps engineered for performance and usability.",
       },
       {
-        title: "App Development",
-        description: "Cross-platform mobile and web applications tailored to customer and internal workflows.",
+        title: "Customizable AI & Voice Chatbots",
+        description:
+          "Tailored assistant behavior, brand styling, voice command support, and external API data lookups.",
       },
       {
-        title: "Custom Software Development",
-        description: "Scalable full-stack systems designed around unique business logic.",
+        title: "Sales Automation & AI Reports",
+        description:
+          "Streamline lead intake, follow-up triggers, and executive KPI reporting without manual spreadsheets.",
       },
       {
-        title: "Built-In AI Readiness",
-        description: "Architected to connect naturally with NuroAI chatbots, automation, and reporting.",
+        title: "API-First System Integration",
+        description:
+          "Connect custom portals cleanly with external business services and existing workflows.",
       },
     ],
     workflowSteps: [
-      { step: "01", title: "Discovery & Architecture", detail: "Audit workflows, requirements, and target user journeys." },
-      { step: "02", title: "Iterative Engineering", detail: "Design, build, and integrate web, mobile, and AI layers." },
-      { step: "03", title: "Launch & Scale", detail: "Deploy securely with ongoing enhancement and support." },
+      {
+        step: "01",
+        title: "Discovery & Architecture",
+        detail: "Map your operational workflows, API touchpoints, and user journeys.",
+      },
+      {
+        step: "02",
+        title: "Iterative Engineering",
+        detail: "Build responsive web/mobile interfaces, automation rules, and API connectors.",
+      },
+      {
+        step: "03",
+        title: "Launch & Ongoing Scaling",
+        detail: "Deploy with role-scoped access boundaries and expand capabilities as your team grows.",
+      },
     ],
     galleryItems: [
-      { title: "Architecture & Delivery Sprint View (Concept UI)", caption: "Placeholder engineering showcase layout" },
+      {
+        title: "Custom Web, Mobile & AI Stack Architecture",
+        caption: "Modular service blueprint combining custom apps with AI automation and APIs.",
+        variant: "engineering",
+      },
     ],
     integrations: [
-      "Modern Web & React Stack (Verified)",
-      "REST / GraphQL APIs",
-      "NuroAI Chatbots & Automation Modules",
+      "Modern React & Web / Mobile Stack",
+      "External REST & Webhook APIs",
+      "NuroAI LMS & Custom Business Portals",
     ],
     useCases: [
-      "Corporate website and multi-product digital transformation",
-      "Customer-facing web portals and mobile apps",
-      "Internal workflow dashboards connected to company APIs",
+      "High-conversion company websites and customer-facing SaaS portals",
+      "Custom business chatbots embedded in web/mobile products",
+      "Sales lead automation pipelines and scheduled operational reporting",
     ],
     benefits: [
-      "Single partner for both custom software and AI automation",
-      "Clean, scalable architecture rather than rigid templates",
-      "Direct alignment with business conversion goals",
+      "Single engineering partner across web, mobile apps, and AI workflows",
+      "Tailored architecture built around exact domain constraints",
+      "Clean API connectivity across internal and customer-facing systems",
     ],
     faqs: [
       {
-        q: "Can we combine custom software development with NuroAI AI products?",
-        a: "Yes. NuroAI offers both tailored software engineering and AI automation/chatbot integration.",
+        q: "Can we combine NuroAI LMS with custom websites or AI chatbots?",
+        a: "Yes. NuroAI can deploy NuroAI LMS alongside custom conversion websites, tailored customer-support chatbots, or bespoke software workflows.",
       },
     ],
   },

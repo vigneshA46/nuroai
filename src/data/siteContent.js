@@ -37,7 +37,7 @@ export const solutionPillars = [
       "Automated follow-up workflows",
       "Integrated into websites and apps",
     ],
-    productSlug: "ai-workflow-automation",
+    productSlug: "custom-software-engineering",
   },
   {
     id: "customer-support",
@@ -50,7 +50,7 @@ export const solutionPillars = [
       "Voice recognition readiness",
       "API-driven dynamic recommendations",
     ],
-    productSlug: "conversational-ai-chatbots",
+    productSlug: "custom-software-engineering",
   },
   {
     id: "reporting-apis",
@@ -63,20 +63,20 @@ export const solutionPillars = [
       "External API data integration",
       "Centralized executive dashboard views",
     ],
-    productSlug: "ai-reports-analytics",
+    productSlug: "custom-software-engineering",
   },
   {
     id: "custom-engineering",
-    badge: "Engineering",
-    title: "Web, Mobile App & Custom Software Delivery",
+    badge: "Engineering & LMS",
+    title: "NuroAI LMS & Custom Software Delivery",
     description:
-      "Pair AI automation with high-performance websites, mobile apps, and scalable custom software built for conversion.",
+      "Deploy our multi-tenant NuroAI LMS platform or pair high-performance websites, mobile apps, and bespoke business software.",
     outcomes: [
-      "Conversion-focused web platforms",
-      "Cross-platform mobile & web apps",
+      "Live Student & 16-Module Admin LMS Portals",
+      "Conversion-focused web & mobile platforms",
       "Custom enterprise software scaling",
     ],
-    productSlug: "custom-software-engineering",
+    productSlug: "nuroai-lms",
   },
 ];
 
@@ -109,43 +109,49 @@ export const verifiedIndustries = [
 
 export const featureAlternatingRows = [
   {
-    eyebrow: "AI Automation Engine (Concept Preview)",
-    title: "Automate Repetitive Workflows End-to-End",
+    eyebrow: "NuroAI Learning • Student Portal",
+    title: "Calm White-Labeled Learning with Watermarked Video",
     description:
-      "Replace manual coordination between forms, lead queues, and external APIs. Designed to connect NuroAI's automation services into a transparent visual control layer.",
+      "Give learners a distraction-free portal featuring Continue Learning progress tracking, category-filtered Course Libraries, dynamic learner-watermarked video playback, and device security controls.",
     bullets: [
-      "Trigger-based sales and operational automation",
-      "Configurable API steps and routing conditions",
-      "Built to pair seamlessly with existing web & app stacks",
+      "Dynamic Name · Email anti-piracy watermark on every video",
+      "Tests with pass-mark enforcement and instant attempt review",
+      "Self-service fees ledger, coin wallet, certificates & internships",
     ],
-    mockupVariant: "automation",
-    productSlug: "ai-workflow-automation",
+    mockupVariant: "lms-student",
+    productSlug: "nuroai-lms",
+    portalUrl: "nurorilms.nuroai.in",
+    badgeLabel: "Live Client Portal",
   },
   {
-    eyebrow: "Conversational AI Studio (Concept Preview)",
-    title: "Customizable Chatbots That Adapt to Your Business",
+    eyebrow: "NuroAI Admin • 16-Module Institute Console",
+    title: "Multi-Tenant Operations from Batches to Audit Logs",
     description:
-      "Bring brand-matched chat and voice interfaces to your customers. Pull live answers from external APIs without forcing users to search across multiple sources.",
+      "Run multi-branch institutes effortlessly with role-based permissions, batch timetables, threshold attendance tracking, numbered Cash/UPI receipts, referral rewards, and immutable audit logs.",
     bullets: [
-      "Custom visual branding and response behavior",
-      "Voice command readiness alongside web chat",
-      "External API lookups for relevant answers",
+      "7/30/90-day revenue, enrollment, overdue & pass-rate analytics",
+      "Reusable topic-grouped question bank with randomized test sets",
+      "Concurrent stream caps & staff two-step sign-in (2FA) controls",
     ],
-    mockupVariant: "chatbot",
-    productSlug: "conversational-ai-chatbots",
+    mockupVariant: "lms-admin",
+    productSlug: "nuroai-lms",
+    portalUrl: "nuroailmsadmin.nuroai.in",
+    badgeLabel: "Live Admin Portal",
   },
   {
-    eyebrow: "AI Reporting Intelligence (Concept Preview)",
-    title: "Clear Business Insights Without Manual Spreadsheets",
+    eyebrow: "Verified Custom Engineering & AI Services",
+    title: "Tailored AI Automation, Chatbots & Custom Software",
     description:
-      "Monitor automation throughput, chatbot performance, and sales activity through structured dashboards and scheduled AI reports.",
+      "Extend your digital operations beyond off-the-shelf templates with conversion websites, mobile apps, sales automation workflows, voice-ready chatbots, and automated AI reporting.",
     bullets: [
-      "Unified KPI summary cards and trend charts",
-      "Automated periodic AI reports",
-      "Clean browser-first executive experience",
+      "Custom React web platforms and cross-platform mobile apps",
+      "External REST API connectivity for chatbots & AI reports",
+      "Clean access boundaries aligned with real business workflows",
     ],
-    mockupVariant: "analytics",
-    productSlug: "ai-reports-analytics",
+    mockupVariant: "engineering",
+    productSlug: "custom-software-engineering",
+    portalUrl: "nuroai.in/solutions",
+    badgeLabel: "Verified Service Suite",
   },
 ];
 

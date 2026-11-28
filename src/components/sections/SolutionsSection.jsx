@@ -6,7 +6,7 @@ import { solutionPillars } from "../../data/siteContent";
 import SectionHeading from "../ui/SectionHeading";
 import ProductMockup from "../ui/ProductMockup";
 
-const variantMap = ["automation", "chatbot", "overview", "engineering"];
+const variantMap = ["automation", "chatbot", "lms-admin", "lms-student"];
 
 export default function SolutionsSection() {
   const [activeIdx, setActiveIdx] = useState(0);

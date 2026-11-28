@@ -4,31 +4,35 @@ export const navItems = [
     label: "Products",
     path: "/products",
     hasDropdown: true,
-    dropdownTitle: "NuroAI Product Architecture (Concept Slots)",
+    dropdownTitle: "NuroAI Software Products & Engineering",
     dropdownItems: [
       {
-        title: "[Product 01] AI Workflow & Sales Automation",
-        description: "Automated workflows & sales pipelines (Concept Slot)",
-        path: "/products/ai-workflow-automation",
-        badge: "Concept 01",
+        title: "NuroAI LMS (nuro.) — Flagship Platform",
+        description:
+          "Live multi-tenant LMS unifying the Student Portal & 16-module Institute Admin Panel.",
+        path: "/products/nuroai-lms",
+        badge: "Live Product",
       },
       {
-        title: "[Product 02] Conversational AI & Voice Agents",
-        description: "Tailored business & voice chatbots (Concept Slot)",
-        path: "/products/conversational-ai-chatbots",
-        badge: "Concept 02",
+        title: "LMS Portals & Feature Gallery",
+        description:
+          "Explore protected watermarked video, question-bank tests, fees, coin wallet & certificates.",
+        path: "/products/nuroai-lms#gallery",
+        badge: "Client + Admin",
       },
       {
-        title: "[Product 03] AI Reports & Analytics",
-        description: "Automated business insights & reporting (Concept Slot)",
-        path: "/products/ai-reports-analytics",
-        badge: "Concept 03",
-      },
-      {
-        title: "Custom Web, App & Software Suite",
-        description: "Verified NuroAI engineering & delivery services",
+        title: "Custom Web, Mobile & AI Software",
+        description:
+          "Verified AI automation, tailored chatbots, automated AI reports & custom engineering.",
         path: "/products/custom-software-engineering",
-        badge: "Verified Offering",
+        badge: "Verified Suite",
+      },
+      {
+        title: "Browse Full Product Portfolio",
+        description:
+          "Compare NuroAI LMS capabilities and custom engineering solutions side by side.",
+        path: "/products",
+        badge: "Overview",
       },
     ],
   },
@@ -77,12 +81,11 @@ export const footerColumns = [
     ],
   },
   {
-    title: "Products (Concepts)",
+    title: "Products",
     links: [
       { label: "All Products", path: "/products" },
-      { label: "[01] AI Workflow Automation", path: "/products/ai-workflow-automation" },
-      { label: "[02] Conversational AI Chatbots", path: "/products/conversational-ai-chatbots" },
-      { label: "[03] AI Reports & Analytics", path: "/products/ai-reports-analytics" },
+      { label: "NuroAI LMS Platform", path: "/products/nuroai-lms" },
+      { label: "Student & Admin Portals", path: "/products/nuroai-lms#gallery" },
       { label: "Custom Software Engineering", path: "/products/custom-software-engineering" },
     ],
   },
