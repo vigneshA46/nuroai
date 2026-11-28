@@ -5,8 +5,19 @@ import { footerColumns, verifiedContacts } from "../../data/navigation";
 
 export default function Footer() {
   return (
-    <footer className="bg-obsidian text-slate-300 border-t border-white/10">
-      <div className="container-page py-12 sm:py-16 lg:py-20">
+    <footer className="relative overflow-hidden bg-[#03040b] text-slate-300 border-t border-white/10">
+      {/* Edmingle-inspired drifting morphing color blobs behind fluted glass */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-24 left-1/4 h-72 w-72 rounded-full bg-cobalt/35 blur-[85px] animate-blob-drift"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-10 right-1/5 h-80 w-80 rounded-full bg-brand-600/30 blur-[95px] animate-blob-drift-slow"
+      />
+      <div aria-hidden="true" className="fluted-glass-dark pointer-events-none absolute inset-0 opacity-65" />
+
+      <div className="container-page relative z-10 pt-14 sm:pt-16 lg:pt-20 pb-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-6">
           <div className="lg:col-span-2 space-y-4">
             <Link to="/" className="inline-flex items-center gap-3">
@@ -28,7 +39,7 @@ export default function Footer() {
                 href={`mailto:${verifiedContacts.primaryEmail}`}
                 className="inline-flex items-center gap-2 text-slate-200 hover:text-white transition-colors"
               >
-                <Mail className="h-4 w-4 text-brand-glow" />
+                <Mail className="h-4 w-4 text-cyan-300" />
                 {verifiedContacts.primaryEmail}
               </a>
               <p className="text-[11px] text-slate-500">
@@ -41,7 +52,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="NuroAI LinkedIn"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/5 text-slate-300 hover:bg-white/10 hover:text-white transition-colors"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/5 text-slate-300 hover:bg-white/15 hover:text-white transition-colors"
               >
                 <Linkedin className="h-4 w-4" />
               </a>
@@ -50,7 +61,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="NuroAI Instagram"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/5 text-slate-300 hover:bg-white/10 hover:text-white transition-colors"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/5 text-slate-300 hover:bg-white/15 hover:text-white transition-colors"
               >
                 <Instagram className="h-4 w-4" />
               </a>
@@ -88,6 +99,14 @@ export default function Footer() {
               Terms of Service (Planned)
             </Link>
           </div>
+        </div>
+
+        {/* Edmingle-inspired oversized architectural bottom wordmark */}
+        <div
+          aria-hidden="true"
+          className="mt-8 select-none overflow-hidden text-center font-display text-[4.5rem] sm:text-[8rem] lg:text-[11rem] font-bold leading-none tracking-tighter text-white/[0.04]"
+        >
+          NuroAI
         </div>
       </div>
     </footer>

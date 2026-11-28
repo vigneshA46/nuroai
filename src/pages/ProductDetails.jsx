@@ -24,9 +24,12 @@ export default function ProductDetails() {
   const [openFaq, setOpenFaq] = useState(0);
 
   return (
-    <PageLayout>
+    <PageLayout
+      title={`${product.shortName} — NuroAI`}
+      description={product.tagline}
+    >
       {/* 1. Product Hero */}
-      <section className="hero-ambient-mesh text-white py-14 lg:py-20">
+      <section className="hero-ambient-mesh text-white pt-28 sm:pt-32 pb-14 lg:pb-20">
         <div className="container-page">
           <Link
             to="/products"

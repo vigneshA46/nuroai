@@ -16,8 +16,11 @@ export default function Products() {
       : products.filter((p) => p.category === activeCategory);
 
   return (
-    <PageLayout>
-      <section className="hero-ambient-mesh text-white py-16 lg:py-24">
+    <PageLayout
+      title="Products & Suites — NuroAI"
+      description="Explore NuroAI's modular AI workflow automation, conversational AI chatbots, automated AI reporting, and custom software engineering."
+    >
+      <section className="hero-ambient-mesh text-white pt-28 sm:pt-32 pb-16 lg:pb-24">
         <div className="container-page text-center max-w-3xl mx-auto">
           <Badge tone="darkBrand" className="mb-4">
             Multi-Product Corporate Portfolio (Prototype)
@@ -42,7 +45,7 @@ export default function Products() {
                   onClick={() => setActiveCategory(cat)}
                   className={`rounded-full px-4 py-2 text-xs sm:text-sm font-medium border transition-colors ${
                     activeCategory === cat
-                      ? "bg-brand-600 text-white border-brand-600"
+                      ? "bg-cobalt text-white border-cobalt"
                       : "bg-white text-slate-700 border-slate-200 hover:border-slate-300"
                   }`}
                 >

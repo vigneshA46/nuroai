@@ -6,8 +6,11 @@ import Badge from "../components/ui/Badge";
 
 export default function Industries() {
   return (
-    <PageLayout>
-      <section className="hero-ambient-mesh text-white py-16 lg:py-24">
+    <PageLayout
+      title="Industries & Operational Domains — NuroAI"
+      description="Adaptable AI automation and software solutions across B2B sales, customer support, digital commerce, and SMEs."
+    >
+      <section className="hero-ambient-mesh text-white pt-28 sm:pt-32 pb-16 lg:pb-24">
         <div className="container-page max-w-3xl mx-auto text-center">
           <Badge tone="darkBrand" className="mb-4">
             Industries &amp; Use-Case Fit

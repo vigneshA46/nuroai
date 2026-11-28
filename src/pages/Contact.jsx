@@ -46,7 +46,7 @@ export default function Contact() {
       title="Contact & Request a Demo — NuroAI"
       description="Request a product walkthrough or custom AI automation quote from NuroAI."
     >
-      <section className="hero-ambient-mesh text-white py-14 lg:py-20">
+      <section className="hero-ambient-mesh text-white pt-28 sm:pt-32 pb-14 lg:pb-20">
         <div className="container-page max-w-3xl mx-auto text-center">
           <Badge tone="darkBrand" className="mb-4">
             Contact &amp; Demo Requests

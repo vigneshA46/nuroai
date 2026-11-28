@@ -6,15 +6,25 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['"Plus Jakarta Sans"', ...fontFamily.sans],
+        sans: ['"Inter"', '"Plus Jakarta Sans"', ...fontFamily.sans],
+        display: ['"Plus Jakarta Sans"', '"Inter"', ...fontFamily.sans],
         mono: ['"JetBrains Mono"', ...fontFamily.mono],
       },
       colors: {
-        canvas: "#F8FAFC",
+        canvas: "#F9FAFB",
         surface: "#FFFFFF",
-        mutedBand: "#F1F5F9",
-        obsidian: "#0A0B14",
-        obsidianCard: "#121426",
+        mutedBand: "#F0F2F6",
+        obsidian: "#090A10",
+        obsidianCard: "#12141A",
+        ink: "#202020",
+        cobalt: {
+          DEFAULT: "#293FFF",
+          50: "#EEF2FF",
+          100: "#E0E7FF",
+          500: "#1463FF",
+          600: "#293FFF",
+          700: "#1148CC",
+        },
         brand: {
           50: "#F5F3FF",
           100: "#EDE9FE",
@@ -25,12 +35,16 @@ export default {
           glow: "#AC6AFF",
         },
         cyanAccent: "#06B6D4",
-        coralAccent: "#F97316",
+        coralAccent: "#FF6B3D",
+        amberAccent: "#FFC444",
       },
       boxShadow: {
         card: "0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.03)",
-        cardHover: "0 20px 40px -15px rgba(15, 23, 42, 0.12)",
-        device: "0 30px 65px -20px rgba(2, 6, 23, 0.45)",
+        cardHover: "0 20px 40px -15px rgba(15, 23, 42, 0.14)",
+        floatingPill: "0 8px 30px rgba(15, 23, 42, 0.08)",
+        floatCard: "0 18px 36px -8px rgba(15, 23, 42, 0.14)",
+        device: "0 30px 70px -20px rgba(15, 23, 42, 0.35)",
+        coralBubble: "0 35px 60px -18px rgba(255, 107, 61, 0.28)",
       },
       borderRadius: {
         bento: "1.25rem",

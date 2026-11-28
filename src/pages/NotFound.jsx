@@ -5,7 +5,7 @@ import Button from "../components/ui/Button";
 export default function NotFound() {
   return (
     <PageLayout title="Page Not Found — NuroAI">
-      <section className="py-24 lg:py-32 bg-canvas">
+      <section className="pt-32 pb-24 lg:pt-40 lg:pb-32 bg-canvas">
         <div className="container-page max-w-xl mx-auto text-center space-y-5">
           <span className="inline-block rounded-full bg-brand-50 border border-brand-200 px-3.5 py-1 text-xs font-mono text-brand-700">
             404

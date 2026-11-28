@@ -7,8 +7,11 @@ import logoImg from "../assets/bgnura.png";
 
 export default function About() {
   return (
-    <PageLayout>
-      <section className="hero-ambient-mesh text-white py-16 lg:py-24">
+    <PageLayout
+      title="About NuroAI — AI & Automation Solutions"
+      description="Learn about NuroAI's AI automation, tailored chatbots, automated reporting, and custom software engineering."
+    >
+      <section className="hero-ambient-mesh text-white pt-28 sm:pt-32 pb-16 lg:pb-24">
         <div className="container-page grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-5">
             <Badge tone="darkBrand">About NuroAI</Badge>

@@ -11,7 +11,10 @@ import FinalCtaSection from "../components/sections/FinalCtaSection";
 
 export default function Home() {
   return (
-    <PageLayout>
+    <PageLayout
+      title="NuroAI — AI Automation & Software Products"
+      description="Unify sales automation, customizable AI chatbots, automated reporting, and custom web & mobile engineering."
+    >
       <HeroSection />
       <ProductPortfolioSection />
       <WhyNuroSection />

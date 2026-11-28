@@ -8,8 +8,11 @@ import { solutionPillars } from "../data/siteContent";
 
 export default function Solutions() {
   return (
-    <PageLayout>
-      <section className="hero-ambient-mesh text-white py-16 lg:py-24">
+    <PageLayout
+      title="Business Solutions — NuroAI"
+      description="AI solutions designed around real outcomes: Sales Automation, Chatbot Development, AI Reporting, and Custom Engineering."
+    >
+      <section className="hero-ambient-mesh text-white pt-28 sm:pt-32 pb-16 lg:pb-24">
         <div className="container-page max-w-3xl mx-auto text-center">
           <Badge tone="darkBrand" className="mb-4">
             Business Solutions

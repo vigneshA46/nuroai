@@ -32,8 +32,11 @@ const resourceCards = [
 
 export default function Resources() {
   return (
-    <PageLayout>
-      <section className="hero-ambient-mesh text-white py-16 lg:py-20">
+    <PageLayout
+      title="Resources & Documentation — NuroAI"
+      description="Documentation hub, product roadmap updates, and placeholder case studies for NuroAI."
+    >
+      <section className="hero-ambient-mesh text-white pt-28 sm:pt-32 pb-16 lg:pb-20">
         <div className="container-page max-w-3xl mx-auto text-center">
           <Badge tone="darkBrand" className="mb-4">
             Resources &amp; Knowledge
