@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Mail, Linkedin, Instagram } from "lucide-react";
+import { Mail, Phone, Linkedin, Instagram } from "lucide-react";
 import logoImg from "../../assets/bgnura.png";
 import { footerColumns, verifiedContacts } from "../../data/navigation";
 
@@ -42,6 +42,18 @@ export default function Footer() {
                 <Mail className="h-4 w-4 text-cyan-300" />
                 {verifiedContacts.primaryEmail}
               </a>
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5">
+                {verifiedContacts.phoneNumbers.map((phone) => (
+                  <a
+                    key={phone.number}
+                    href={phone.href}
+                    className="inline-flex items-center gap-1.5 text-slate-200 hover:text-white transition-colors whitespace-nowrap"
+                  >
+                    <Phone className="h-3.5 w-3.5 text-cyan-300 shrink-0" />
+                    {phone.number}
+                  </a>
+                ))}
+              </div>
               <p className="text-[11px] text-slate-500">
                 {verifiedContacts.secondaryEmailNote}
               </p>

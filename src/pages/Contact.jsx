@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
-import { CheckCircle2, Mail, Linkedin, Instagram, AlertCircle } from "lucide-react";
+import { CheckCircle2, Mail, Phone, Linkedin, Instagram } from "lucide-react";
 import PageLayout from "../components/layout/PageLayout";
 import Badge from "../components/ui/Badge";
 import Button from "../components/ui/Button";
@@ -24,8 +24,6 @@ export default function Contact() {
   const [submitting, setSubmitting] = useState(false);
   const [result, setResult] = useState(null);
   const [error, setError] = useState("");
-
-  const hasEndpoint = Boolean(import.meta.env.VITE_CONTACT_FORM_ENDPOINT?.trim());
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -70,25 +68,22 @@ export default function Contact() {
                     <CheckCircle2 className="h-6 w-6" />
                   </div>
                   <h2 className="text-2xl font-semibold text-slate-950">
-                    {result.status === "sent" ? "Request Submitted" : "Endpoint Setup Required"}
+                    {result.status === "sent" ? "Request Submitted" : "Ready to Send Your Inquiry"}
                   </h2>
                   <p className="text-sm text-slate-600 max-w-md mx-auto">{result.message}</p>
-                  <Button onClick={() => setResult(null)} variant="secondary">
-                    Send Another Message
-                  </Button>
+                  <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
+                    {result.mailtoUrl && (
+                      <Button href={result.mailtoUrl} variant="primary">
+                        Open Email Draft
+                      </Button>
+                    )}
+                    <Button onClick={() => setResult(null)} variant="secondary">
+                      Send Another Message
+                    </Button>
+                  </div>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-5">
-                  {!hasEndpoint && (
-                    <div className="flex items-start gap-2.5 rounded-xl border border-amber-200 bg-amber-50 p-3.5 text-xs text-amber-900">
-                      <AlertCircle className="h-4 w-4 shrink-0 mt-0.5 text-amber-700" />
-                      <span>
-                        <strong>Form Endpoint Setup:</strong> Set{" "}
-                        <code>VITE_CONTACT_FORM_ENDPOINT</code> in <code>.env</code> to enable live form submissions. Direct email is available on the right.
-                      </span>
-                    </div>
-                  )}
-
                   {error && (
                     <div className="rounded-xl border border-rose-200 bg-rose-50 p-3.5 text-xs text-rose-800">
                       {error}
@@ -223,6 +218,23 @@ export default function Contact() {
                     <div className="text-slate-600">{verifiedContacts.primaryEmail}</div>
                   </div>
                 </a>
+                <div className="flex items-start gap-3 rounded-xl border border-slate-200 p-3.5 hover:border-brand-300 transition-colors">
+                  <Phone className="h-5 w-5 text-brand-600 shrink-0 mt-0.5" />
+                  <div>
+                    <div className="font-semibold text-slate-900">Mobile</div>
+                    <div className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-slate-600">
+                      {verifiedContacts.phoneNumbers.map((phone) => (
+                        <a
+                          key={phone.number}
+                          href={phone.href}
+                          className="hover:text-brand-600 transition-colors whitespace-nowrap"
+                        >
+                          {phone.number}
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+                </div>
                 <a
                   href={verifiedContacts.linkedinUrl}
                   target="_blank"
