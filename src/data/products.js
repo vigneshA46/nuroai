@@ -1,6 +1,7 @@
 export const productCategories = [
   "All",
   "LMS Platform",
+  "ERP Platform",
   "Custom Engineering",
 ];
 
@@ -151,6 +152,155 @@ export const products = [
       {
         q: "Can an institution manage batches, installments, and certificates inside the platform?",
         a: "Yes. Batches link students, courses, timetables, and fee plans together. Receipts track Cash, UPI, Bank, and Card payments alongside coin wallets, promo codes, attendance thresholds, and public-verify certificates.",
+      },
+    ],
+  },
+  {
+    slug: "nuroai-erp",
+    name: "NuroAI ERP Suite — CRM, GST Billing, Accounting & HR Platform",
+    shortName: "NuroAI ERP Suite",
+    category: "ERP Platform",
+    statusLabel: "Live Flagship Product",
+    liveLinks: [
+      { label: "ERP Client App", url: "https://erp.nuroai.in/" },
+      { label: "ERP Admin Control Room", url: "https://erpadminleodass.nuroai.in/" },
+    ],
+    tagline:
+      "Multi-tenant SaaS ERP engineered for Indian businesses—unifying CRM, GST-compliant billing, automated accounting books, HR operations, and an operator control room.",
+    shortDescription:
+      "Production ERP running live across NuroAI ERP Suite and ERP Admin Control Room. Streamline leads-to-cash Kanban pipelines, GST invoices & GSTR-1/2B/3B compliance, automated ledgers & TDS, HR attendance & leaves, and 156-right multi-tenant administration.",
+    mockupVariant: "erp-client",
+    keyCapabilities: [
+      "CRM Leads Kanban, Weighted Forecasts & WhatsApp Follow-Ups",
+      "GST Invoices, E-Invoice IRN, E-Way Bills & GSTR-1 / 2B / 3B",
+      "Auto-Posted Accounting Books, Bank Sync, TDS & 21+ Reports",
+      "156-Right Multi-Tenant ERP Control Room & Live Theme Customizer",
+    ],
+    introduction:
+      "NuroAI ERP Suite is built to help growing Indian businesses run their entire operation from one calm workspace. It connects CRM pipeline tracking, quotes and sales orders, gapless GST-compliant billing, vendor purchase & ITC protection, automated double-entry accounting, employee HR workflows, and a multi-tenant staff control room with live theme customization.",
+    problemsSolved: [
+      {
+        title: "Disconnected CRM, Quotes, Billing & Books",
+        description:
+          "Eliminates manual re-entry by moving deals from Kanban stages through quotes, sales orders, GST invoices, and auto-posted accounting ledgers seamlessly.",
+      },
+      {
+        title: "GST Compliance, ITC Risk & MSME Overdue Tracking",
+        description:
+          "Automates GSTR-2B JSON matching, watches 180-day ITC payment and 45-day MSME vendor deadlines, tracks TDS deposits, and supports IRN e-invoicing and e-way bills.",
+      },
+      {
+        title: "Multi-Company, Branch & Role Governance",
+        description:
+          "Lets operators manage businesses, multi-state GSTIN branches, Starter/Growth/Scale plans, 156 granular RBAC permissions, and immutable audit trails from one control room.",
+      },
+    ],
+    features: [
+      {
+        title: "CRM Pipeline, Kanban Deals & Direct Outreach",
+        description:
+          "Track leads by temperature (Hot/Warm), drag deals across Qualification to Won stages with weighted forecasting, and trigger 1-click Call, WhatsApp, and Email actions.",
+      },
+      {
+        title: "GST-Ready Billing, E-Invoicing & Purchases",
+        description:
+          "Issue date-ordered tax invoices per GSTIN, share invoices on WhatsApp, manage vendor POs and duplicate bill guards, and reconcile GSTR-1, GSTR-2B, and GSTR-3B returns.",
+      },
+      {
+        title: "Automated Accounting, TDS, Fixed Assets & Lock Control",
+        description:
+          "Invoices and bills post automatically into your Chart of Accounts alongside bank statement imports, fixed-asset depreciation schedules, challan tracking, and owner period locks.",
+      },
+      {
+        title: "People & HR Attendance, Shifts & Leave Management",
+        description:
+          "Manage employee directories, shifts, holiday calendars, attendance corrections with monthly lock, leave policies, and pending approval queues.",
+      },
+      {
+        title: "Multi-Tenant ERP Admin Control Room",
+        description:
+          "Provision trial/active businesses, companies with GSTIN verification, branches with GST state codes, subscription quotas, open billing invoices, and staff 2FA access.",
+      },
+      {
+        title: "156 Granular RBAC Rights & Live Theme Customizer",
+        description:
+          "Control access across 10 domains with per-user module overrides and publish global layout presets, color tokens, and spacing scales to the customer ERP live.",
+      },
+    ],
+    workflowSteps: [
+      {
+        step: "01",
+        title: "Provision Business, GSTINs & Modules",
+        detail:
+          "Create tenant businesses, companies, and branches in ERP Admin, assign Starter/Growth/Scale quotas or module presets (Full ERP, E-commerce, Services), and configure RBAC.",
+      },
+      {
+        step: "02",
+        title: "Run Leads-to-Cash & GST Operations",
+        detail:
+          "Convert qualified CRM deals into quotes, sales orders, GST invoices, receipts, purchase bills, and employee attendance inside ERP Suite.",
+      },
+      {
+        step: "03",
+        title: "Reconcile GST, Lock Books & Audit",
+        detail:
+          "Match GSTR-2B portal JSONs, review P&L / Balance Sheet / 21+ operational reports, lock accounting periods, and inspect immutable audit logs.",
+      },
+    ],
+    galleryItems: [
+      {
+        title: "ERP Suite — Executive Business Dashboard",
+        caption:
+          "Receivables/payables KPIs, Indian lakh/crore Open Pipeline & Weighted Forecast, stage breakdowns, and recent lead enquiries.",
+        variant: "erp-client",
+      },
+      {
+        title: "CRM Deals Kanban & GST Billing Workspace",
+        caption:
+          "Drag-and-drop deal stages paired with gapless GST invoices, WhatsApp sharing, e-invoice IRN, and receivables ageing.",
+        variant: "erp-crm-billing",
+      },
+      {
+        title: "Automated Books, GSTR-2B Match & HR Operations",
+        caption:
+          "Auto-posted vouchers, bank reconciliation, TDS deadlines, GSTR-2B ITC matching, fixed assets, and employee attendance/leave.",
+        variant: "erp-accounting-gst",
+      },
+      {
+        title: "ERP Admin Control Room — Multi-Tenant & Appearance",
+        caption:
+          "Manage customer businesses, Starter/Growth/Scale plans, 156 RBAC rights, immutable staff audit logs, and live customer-app themes.",
+        variant: "erp-admin",
+      },
+    ],
+    integrations: [
+      "GST Portal JSON Import & GSTR-1 / GSTR-3B Ready Exports",
+      "Bank Statement Import, Reconciliation & CSV / PDF Financial Exports",
+      "WhatsApp Payment Reminders & 1-Click Call / Email Contacts",
+      "Authenticator 2FA Control Room & Append-Only Immutable Audit Log",
+    ],
+    useCases: [
+      "Indian SMEs and multi-branch businesses unifying sales, GST billing, and accounting",
+      "Services and trading teams managing CRM pipelines, quotes, purchase bills, and ITC",
+      "Multi-company groups requiring centralized CA/Auditor permissions and period locks",
+    ],
+    benefits: [
+      "Eliminates duplicate entry between sales invoices, vendor bills, and financial ledgers",
+      "Built-in Indian compliance: GSTIN checks, lakh/crore formatting, MSME 45-day & ITC 180-day alerts",
+      "Full operator governance with 156 permission controls and versioned UI theme publishing",
+    ],
+    faqs: [
+      {
+        q: "Does NuroAI ERP Suite support Indian GST billing and accounting?",
+        a: "Yes. It includes multi-state GSTIN validation, HSN/SAC item masters, gapless date-ordered invoicing, IRN e-invoice/e-way bill readiness, GSTR-1/3B prep, GSTR-2B JSON matching, TDS due tracking, and P&L / Balance Sheet reporting.",
+      },
+      {
+        q: "How is multi-tenant administration handled in ERP Admin?",
+        a: "Platform staff manage customer businesses, multiple companies and branches, subscription plans (Starter, Growth, Scale), module templates, 156 granular RBAC rights across 10 domains, and append-only audit logs from ERP Admin Control Room.",
+      },
+      {
+        q: "Are there separate interfaces for business users and platform operators?",
+        a: "Yes. Customers work inside ERP Suite (https://erp.nuroai.in/) for daily CRM, sales, billing, purchases, accounting, GST, HR, and reports, while NuroAI staff manage tenants and appearance via ERP Admin Control Room (https://erpadminleodass.nuroai.in/).",
       },
     ],
   },
