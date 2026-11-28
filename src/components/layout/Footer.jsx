@@ -26,7 +26,7 @@ export default function Footer() {
               </div>
               <div>
                 <span className="block text-lg font-bold text-white">NuroAI</span>
-                <span className="block text-xs text-slate-400">
+                <span className="block font-brandSub text-[10px] font-medium uppercase tracking-[0.16em] text-slate-200">
                   AI &amp; Automation Solutions
                 </span>
               </div>

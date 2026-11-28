@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { ChevronDown, Menu, X, ArrowRight, Sparkles, CheckCircle2 } from "lucide-react";
+import { ChevronDown, Menu, X, ArrowRight, Sparkles, CheckCircle2, Zap } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import logoImg from "../../assets/bgnura.png";
 import { navItems } from "../../data/navigation";
@@ -53,11 +53,11 @@ export default function Header() {
         <div
           className={`mx-auto transition-all duration-300 ${
             scrolled
-              ? "max-w-[1260px] rounded-2xl border border-slate-200/80 bg-white/80 backdrop-blur-xl shadow-floatingPill"
-              : "max-w-full border-b border-slate-200/60 bg-white/75 backdrop-blur-md"
+              ? "max-w-[1260px] rounded-2xl border border-slate-200/80 bg-white/85 backdrop-blur-xl shadow-floatingPill"
+              : "max-w-full border-b border-slate-200/60 bg-[#f8f8f8]/85 backdrop-blur-md"
           }`}
         >
-          <div className="container-page flex h-16 sm:h-[68px] items-center justify-between gap-4">
+          <div className="container-page flex h-16 sm:h-[72px] items-center justify-between gap-4">
             <Link
               to="/"
               className="flex items-center gap-2.5 shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-cobalt rounded-lg"
@@ -71,13 +71,13 @@ export default function Header() {
                 <span className="block text-lg sm:text-xl font-bold tracking-tight text-slate-950">
                   NuroAI
                 </span>
-                <span className="hidden sm:block text-[10px] font-mono uppercase tracking-widest text-slate-500">
+                <span className="hidden sm:block mt-0.5 font-brandSub text-[9.5px] font-semibold uppercase tracking-[0.17em] text-slate-900">
                   AI &amp; Automation
                 </span>
               </div>
             </Link>
 
-            <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1" aria-label="Main navigation">
+            <nav className="hidden lg:flex items-center gap-2 xl:gap-4" aria-label="Main navigation">
               {navItems.map((item) => {
                 const active =
                   item.path === "/" ? pathname === "/" : pathname.startsWith(item.path);
@@ -95,13 +95,21 @@ export default function Header() {
                       <Link
                         to={item.path}
                         onClick={() => setOpenDropdown(null)}
-                        className={`inline-flex items-center gap-1 whitespace-nowrap rounded-lg px-2.5 xl:px-3 py-2 text-sm xl:text-[15px] font-medium transition-colors ${
+                        className={`relative inline-flex items-center gap-1 whitespace-nowrap py-2 text-sm xl:text-[15px] font-medium transition-colors ${
                           active || isOpen
-                            ? "text-cobalt bg-cobalt-50/70"
-                            : "text-[#1a1a2e] hover:text-cobalt hover:bg-slate-100/70"
+                            ? "text-slate-950"
+                            : "text-[#1a1a2e] hover:text-slate-950"
                         }`}
                       >
-                        {item.label}
+                        <span
+                          className={`border-b-[1.5px] pb-0.5 transition-colors ${
+                            active || isOpen
+                              ? "border-slate-950"
+                              : "border-transparent hover:border-slate-400"
+                          }`}
+                        >
+                          {item.label}
+                        </span>
                         <ChevronDown
                           className={`h-3.5 w-3.5 transition-transform duration-200 ${
                             isOpen ? "rotate-180" : ""
@@ -117,24 +125,33 @@ export default function Header() {
                     key={item.label}
                     to={item.path}
                     onMouseEnter={() => setOpenDropdown(null)}
-                    className={`whitespace-nowrap rounded-lg px-2.5 xl:px-3 py-2 text-sm xl:text-[15px] font-medium transition-colors ${
+                    className={`whitespace-nowrap py-2 text-sm xl:text-[15px] font-medium transition-colors ${
                       active
-                        ? "text-cobalt bg-cobalt-50/70"
-                        : "text-[#1a1a2e] hover:text-cobalt hover:bg-slate-100/70"
+                        ? "text-slate-950"
+                        : "text-[#1a1a2e] hover:text-slate-950"
                     }`}
                   >
-                    {item.label}
+                    <span
+                      className={`border-b-[1.5px] pb-0.5 transition-colors ${
+                        active
+                          ? "border-slate-950"
+                          : "border-transparent hover:border-slate-400"
+                      }`}
+                    >
+                      {item.label}
+                    </span>
                   </Link>
                 );
               })}
             </nav>
 
-            <div className="flex items-center gap-2 shrink-0">
+            <div className="flex items-center gap-2.5 shrink-0">
               <Button
                 to="/products"
-                variant="cobaltOutline"
+                variant="secondary"
                 size="sm"
-                className="hidden xl:inline-flex whitespace-nowrap"
+                pill
+                className="hidden xl:inline-flex whitespace-nowrap border-slate-400/70 bg-transparent hover:bg-transparent hover:border-slate-900"
               >
                 Explore Products
               </Button>
@@ -142,10 +159,11 @@ export default function Header() {
                 to="/contact?intent=demo"
                 variant="primary"
                 size="sm"
-                className="hidden sm:inline-flex whitespace-nowrap"
+                pill
+                className="hidden sm:inline-flex whitespace-nowrap bg-coralAccent border-coralAccent hover:bg-[#ea582d]"
               >
+                <Zap className="h-3.5 w-3.5" />
                 Request a Demo
-                <ArrowRight className="h-3.5 w-3.5" />
               </Button>
 
               <button
@@ -153,7 +171,7 @@ export default function Header() {
                 onClick={() => setMobileOpen((prev) => !prev)}
                 aria-label={mobileOpen ? "Close menu" : "Open menu"}
                 aria-expanded={mobileOpen}
-                className="inline-flex lg:hidden items-center justify-center rounded-lg border border-slate-300 bg-white p-2 text-slate-800 hover:bg-slate-100"
+                className="inline-flex lg:hidden items-center justify-center rounded-full border border-slate-300 bg-white p-2 text-slate-800 hover:bg-slate-100"
               >
                 {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
               </button>
@@ -293,10 +311,16 @@ export default function Header() {
                   </div>
                 ))}
                 <div className="pt-2 flex flex-col gap-2">
-                  <Button to="/products" variant="cobaltOutline" className="w-full">
+                  <Button to="/products" variant="cobaltOutline" pill className="w-full">
                     Explore Products
                   </Button>
-                  <Button to="/contact?intent=demo" variant="primary" className="w-full">
+                  <Button
+                    to="/contact?intent=demo"
+                    variant="primary"
+                    pill
+                    className="w-full bg-coralAccent border-coralAccent"
+                  >
+                    <Zap className="h-3.5 w-3.5" />
                     Request a Demo
                   </Button>
                 </div>

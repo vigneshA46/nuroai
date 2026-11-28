@@ -1,16 +1,15 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import {
-  ArrowRight,
   Bot,
-  CheckCircle2,
+  Code2,
   GitBranch,
   Mic,
-  MousePointer2,
-  Sparkles,
   TrendingUp,
   Webhook,
+  Zap,
 } from "lucide-react";
+import logoImg from "../../assets/bgnura.png";
 import Button from "../ui/Button";
 import { FloatingCard } from "../ui/MotionPrimitives";
 
@@ -34,6 +33,44 @@ const placeholderClients = [
   "[Client Logo Slot 06]",
 ];
 
+const heroCards = [
+  {
+    icon: GitBranch,
+    label: "Sales Automation",
+    metric: "Workflow 01",
+    tag: "Concept",
+    color: "text-cobalt bg-cobalt-50",
+  },
+  {
+    icon: Bot,
+    label: "AI Chatbots",
+    metric: "Web + Voice",
+    tag: "Ready",
+    color: "text-brand-600 bg-brand-50",
+  },
+  {
+    icon: TrendingUp,
+    label: "AI Reports",
+    metric: "Automated",
+    tag: "Insights",
+    color: "text-emerald-600 bg-emerald-50",
+  },
+  {
+    icon: Webhook,
+    label: "API Integration",
+    metric: "REST + Web",
+    tag: "Connected",
+    color: "text-coralAccent bg-orange-50",
+  },
+  {
+    icon: Code2,
+    label: "Custom Software",
+    metric: "Web & Apps",
+    tag: "Verified",
+    color: "text-cyan-700 bg-cyan-50",
+  },
+];
+
 export default function HeroSection() {
   const heroRef = useRef(null);
   const { scrollYProgress } = useScroll({
@@ -41,200 +78,128 @@ export default function HeroSection() {
     offset: ["start start", "end start"],
   });
 
-  const dashboardRotateX = useTransform(scrollYProgress, [0, 0.45], [10, 0]);
-  const dashboardScale = useTransform(scrollYProgress, [0, 0.45], [0.94, 1]);
+  const dashboardRotateX = useTransform(scrollYProgress, [0, 0.45], [8, 0]);
+  const dashboardScale = useTransform(scrollYProgress, [0, 0.45], [0.95, 1]);
 
   return (
-    <section ref={heroRef} className="relative overflow-hidden hero-aurora-bg pt-24 sm:pt-32">
-      {/* Edmingle-inspired vertical fluted glass overlay */}
-      <div aria-hidden="true" className="fluted-glass pointer-events-none absolute inset-0 opacity-75" />
-
-      <div className="container-page relative z-10 pb-12 sm:pb-16">
-        {/* Centered Edmingle Editorial Hero Block */}
+    <section ref={heroRef} className="relative overflow-hidden bg-[#f8f8f8] pt-20 sm:pt-24">
+      {/* AbacuX-Style Dark Rounded Inset Hero Card */}
+      <div className="container-page pb-10 sm:pb-14">
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-          className="mx-auto max-w-4xl text-center"
+          className="relative overflow-hidden rounded-[22px] bg-[#040610] text-white shadow-device px-6 pt-12 pb-8 sm:px-10 sm:pt-16 sm:pb-10 lg:px-14 lg:pt-20 lg:pb-12"
         >
-          <div className="inline-flex items-center gap-2 rounded-full border border-cobalt/35 bg-white/80 backdrop-blur-sm px-4 py-1.5 text-xs font-medium text-cobalt shadow-card mb-6">
-            <Sparkles className="h-3.5 w-3.5" />
-            <span>AI Automation, Chatbots &amp; Custom Software Platform</span>
+          {/* Ambient AbacuX Deep Cobalt/Navy Corner Mesh + Edmingle Fluted Ribbing */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0"
+            style={{
+              background:
+                "radial-gradient(ellipse 55% 60% at 88% 18%, rgba(41, 63, 255, 0.46) 0%, transparent 68%), radial-gradient(ellipse 48% 55% at 15% 88%, rgba(37, 99, 235, 0.34) 0%, transparent 65%), radial-gradient(circle at 50% 100%, rgba(109, 40, 217, 0.22) 0%, transparent 55%)",
+            }}
+          />
+          <div
+            aria-hidden="true"
+            className="fluted-glass-dark pointer-events-none absolute inset-0 opacity-45"
+          />
+
+          {/* Top 2-Column AbacuX Hero Split */}
+          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            {/* Left Headline + Curved Pill CTAs */}
+            <div className="lg:col-span-7 space-y-7">
+              <h1 className="font-display text-[2.35rem] leading-[1.08] sm:text-5xl lg:text-[3.75rem] lg:leading-[1.06] font-medium tracking-[-0.03em] text-white">
+                <span className="relative inline-block">
+                  Powerful
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 210 14"
+                    className="absolute -bottom-1.5 left-0 w-full h-3 text-white"
+                    fill="none"
+                  >
+                    <motion.path
+                      initial={{ pathLength: 0 }}
+                      animate={{ pathLength: 1 }}
+                      transition={{ duration: 0.85, delay: 0.2, ease: "easeOut" }}
+                      d="M3 10.5C68 3 142 3 207 9.5"
+                      stroke="currentColor"
+                      strokeWidth="3"
+                      strokeLinecap="round"
+                    />
+                  </svg>
+                </span>{" "}
+                AI automation{" "}
+                <span className="font-extralight text-slate-200">software for</span>{" "}
+                businesses
+              </h1>
+
+              <div className="flex flex-wrap items-center gap-3.5 pt-1">
+                <Button to="/products" variant="darkBlueOutline" size="lg" pill>
+                  Explore Products
+                </Button>
+                <Button
+                  to="/contact?intent=demo"
+                  variant="primary"
+                  size="lg"
+                  pill
+                  className="bg-coralAccent border-coralAccent hover:bg-[#ea582d]"
+                >
+                  <Zap className="h-4 w-4" />
+                  Request a Demo
+                </Button>
+              </div>
+            </div>
+
+            {/* Right NuroAI Brand + Summary Paragraph (AbacuX style) */}
+            <div className="lg:col-span-5 space-y-5">
+              <div className="flex items-center gap-3.5">
+                <div className="h-14 w-14 rounded-2xl bg-white p-2 flex items-center justify-center shadow-lg">
+                  <img src={logoImg} alt="NuroAI emblem" className="h-full w-full object-contain" />
+                </div>
+                <div className="leading-tight">
+                  <div className="text-3xl font-bold tracking-tight text-white">NuroAI</div>
+                  <div className="font-brandSub text-[10.5px] font-semibold uppercase tracking-[0.19em] text-slate-100 mt-1">
+                    AI &amp; Automation
+                  </div>
+                </div>
+              </div>
+
+              <p className="text-sm sm:text-base text-slate-200/90 leading-relaxed">
+                NuroAI is a modular AI automation and custom software platform built for growing businesses and operational teams. Unify sales automation, customizable chatbots, automated AI reporting, and custom web &amp; mobile engineering in one connected ecosystem.
+              </p>
+            </div>
           </div>
 
-          <h1 className="display-h1 text-ink">
-            <span className="font-extralight">Turn Business Workflows Into </span>
-            <span className="relative inline-block font-semibold">
-              Growth.
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 180 14"
-                className="absolute -bottom-1.5 left-0 w-full h-3 text-cobalt"
-                fill="none"
-              >
-                <motion.path
-                  initial={{ pathLength: 0 }}
-                  animate={{ pathLength: 1 }}
-                  transition={{ duration: 0.85, delay: 0.25, ease: "easeOut" }}
-                  d="M3 10.5C58 2.5 122 2.5 177 9.5"
-                  stroke="currentColor"
-                  strokeWidth="3"
-                  strokeLinecap="round"
-                />
-              </svg>
-            </span>
-            <br />
-            <span className="font-semibold">Automate Operations. </span>
-            <span className="font-extralight">Scale Faster.</span>
-          </h1>
-
-          <p className="mt-5 mx-auto max-w-2xl text-base sm:text-lg text-slate-600 leading-relaxed">
-            Unify sales automation, customizable AI chatbots, automated reporting, and custom web &amp; mobile engineering — structured into one scalable NuroAI ecosystem.
-          </p>
-
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
-            <Button to="/products" variant="cobaltOutline" size="lg">
-              Explore Products
-            </Button>
-            <Button to="/contact?intent=demo" variant="primary" size="lg">
-              Request a Demo
-              <ArrowRight className="h-4 w-4" />
-            </Button>
+          {/* Bottom Row inside Dark Hero Card: AbacuX-Style Floating White Summary Cards */}
+          <div className="relative z-10 mt-12 pt-2 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
+            {heroCards.map((card, i) => (
+              <FloatingCard key={card.label} delay={i * 0.45} yOffset={5} className="h-full">
+                <div className="flex h-full flex-col justify-between rounded-2xl bg-white p-4 text-slate-900 shadow-floatCard transition-transform duration-200 hover:-translate-y-1">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-medium text-slate-500 whitespace-nowrap">{card.label}</span>
+                    <span
+                      className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full ${card.color}`}
+                    >
+                      <card.icon className="h-3.5 w-3.5" />
+                    </span>
+                  </div>
+                  <div className="mt-2.5 flex items-baseline justify-between gap-2">
+                    <span className="text-[15px] font-bold text-slate-950 whitespace-nowrap">{card.metric}</span>
+                    <span className="text-[10px] font-mono text-emerald-600 whitespace-nowrap shrink-0">{card.tag}</span>
+                  </div>
+                </div>
+              </FloatingCard>
+            ))}
           </div>
         </motion.div>
 
-        {/* Edmingle Floating Micro-Cards + Animated Wandering Cursors */}
-        <div className="relative mt-10 sm:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4 items-center">
-          {/* Animated wandering cursors on desktop */}
-          <motion.div
-            aria-hidden="true"
-            animate={{
-              x: [12, 165, 90, 12],
-              y: [-16, -26, -8, -16],
-            }}
-            transition={{ duration: 9, repeat: Infinity, ease: [0.22, 1, 0.36, 1] }}
-            className="hidden lg:flex pointer-events-none absolute left-4 -top-2 z-30 items-center gap-1"
-          >
-            <MousePointer2 className="h-5 w-5 fill-cobalt text-white drop-shadow" />
-            <span className="rounded-full bg-cobalt px-2 py-0.5 text-[10px] font-medium text-white shadow">
-              Automation
-            </span>
-          </motion.div>
-
-          <motion.div
-            aria-hidden="true"
-            animate={{
-              x: [-10, -150, -70, -10],
-              y: [-14, -26, -6, -14],
-            }}
-            transition={{ duration: 10.5, repeat: Infinity, ease: [0.22, 1, 0.36, 1] }}
-            className="hidden lg:flex pointer-events-none absolute right-6 -top-2 z-30 items-center gap-1"
-          >
-            <MousePointer2 className="h-5 w-5 fill-brand-600 text-white drop-shadow" />
-            <span className="rounded-full bg-brand-600 px-2 py-0.5 text-[10px] font-medium text-white shadow">
-              AI Chat
-            </span>
-          </motion.div>
-
-          {/* Floating Left Micro-Card: Workflow Trigger */}
-          <div className="lg:col-span-3">
-            <FloatingCard delay={0} yOffset={8}>
-              <div className="rounded-2xl border border-slate-200/90 bg-white/95 p-4 shadow-floatCard">
-                <div className="flex items-center justify-between mb-2">
-                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-900">
-                    <GitBranch className="h-4 w-4 text-cobalt" />
-                    Sales Automation
-                  </span>
-                  <span className="rounded-full bg-amber-50 border border-amber-200 px-2 py-0.5 text-[10px] font-medium text-amber-800">
-                    Concept
-                  </span>
-                </div>
-                <div className="space-y-1.5 text-[11px] text-slate-600">
-                  <div className="flex items-center gap-1.5">
-                    <span className="h-2 w-2 rounded-full bg-emerald-500" />
-                    Lead captured via Web API
-                  </div>
-                  <div className="flex items-center gap-1.5">
-                    <span className="h-2 w-2 rounded-full bg-cobalt" />
-                    AI routed &amp; summary sent
-                  </div>
-                </div>
-              </div>
-            </FloatingCard>
-          </div>
-
-          {/* Center Micro-Card: AI Reports Sparkline */}
-          <div className="lg:col-span-3">
-            <FloatingCard delay={1.2} yOffset={10}>
-              <div className="rounded-2xl border border-slate-200/90 bg-white/95 p-4 shadow-floatCard">
-                <div className="flex items-center justify-between">
-                  <div>
-                    <div className="text-[11px] text-slate-500">AI Reports (Concept)</div>
-                    <div className="text-lg font-bold text-slate-950">Automated</div>
-                  </div>
-                  <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 border border-emerald-200 px-2 py-0.5 text-[11px] font-semibold text-emerald-700">
-                    <TrendingUp className="h-3 w-3" /> Live Sync
-                  </span>
-                </div>
-                <svg viewBox="0 0 180 34" className="mt-2 h-8 w-full">
-                  <path
-                    d="M2 28 C35 26, 55 14, 85 18 C115 22, 138 6, 178 4"
-                    fill="none"
-                    stroke="#10b981"
-                    strokeWidth="2.5"
-                    strokeLinecap="round"
-                  />
-                </svg>
-              </div>
-            </FloatingCard>
-          </div>
-
-          {/* Right-Center Micro-Card: Conversational Agent */}
-          <div className="lg:col-span-3">
-            <FloatingCard delay={2.1} yOffset={7}>
-              <div className="rounded-2xl border border-slate-200/90 bg-white/95 p-4 shadow-floatCard">
-                <div className="flex items-center justify-between mb-2">
-                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-900">
-                    <Bot className="h-4 w-4 text-brand-600" />
-                    AI Chatbot Agent
-                  </span>
-                  <span className="inline-flex items-center gap-1 text-[10px] font-medium text-cyan-700 bg-cyan-50 px-2 py-0.5 rounded-full">
-                    <Mic className="h-3 w-3" /> Voice
-                  </span>
-                </div>
-                <p className="text-[11px] text-slate-600 leading-snug">
-                  Custom tone, API data lookup, and cross-industry adaptability.
-                </p>
-              </div>
-            </FloatingCard>
-          </div>
-
-          {/* Right Micro-Card: API + Engineering */}
-          <div className="lg:col-span-3">
-            <FloatingCard delay={0.8} yOffset={9}>
-              <div className="rounded-2xl border border-slate-200/90 bg-white/95 p-4 shadow-floatCard">
-                <div className="flex items-center justify-between mb-2">
-                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-900">
-                    <Webhook className="h-4 w-4 text-coralAccent" />
-                    API &amp; Web Stack
-                  </span>
-                  <CheckCircle2 className="h-4 w-4 text-emerald-500" />
-                </div>
-                <p className="text-[11px] text-slate-600 leading-snug">
-                  Web, mobile apps &amp; custom software built to convert.
-                </p>
-              </div>
-            </FloatingCard>
-          </div>
-        </div>
-
-        {/* Edmingle 3D Un-Tilting Dashboard + AbacuX Safari KPI Frame */}
-        <div className="mt-8 sm:mt-10 [perspective:1400px]">
+        {/* Edmingle 3D Un-Tilting Interactive Command Workspace Showcase Below Hero Card */}
+        <div className="mt-10 sm:mt-12 [perspective:1400px]">
           <motion.div
             style={{ rotateX: dashboardRotateX, scale: dashboardScale }}
-            className="mx-auto max-w-5xl rounded-[24px] ring-8 ring-white/50 border border-slate-200/80 bg-white shadow-device overflow-hidden"
+            className="mx-auto max-w-5xl rounded-[24px] ring-8 ring-white/80 border border-slate-200/90 bg-white shadow-device overflow-hidden"
           >
-            {/* Dark App Header + Left Sidebar Hybrid */}
             <div className="flex items-center justify-between bg-[#0E1122] px-4 py-2.5 text-white border-b border-white/10">
               <div className="flex items-center gap-2">
                 <span className="h-2.5 w-2.5 rounded-full bg-rose-400" />
@@ -277,11 +242,11 @@ export default function HeroSection() {
                       Unified Operations &amp; AI Telemetry (Sample Concept)
                     </div>
                     <div className="text-xs text-slate-500">
-                      Placeholder visual demonstrating AbacuX-style clarity &amp; Edmingle layout
+                      Placeholder visual combining AbacuX KPI clarity &amp; Edmingle interactive layout
                     </div>
                   </div>
-                  <span className="rounded-md border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-mono text-slate-600">
-                    Concept Mockup
+                  <span className="inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-mono text-slate-600">
+                    <Mic className="h-3 w-3 text-cobalt" /> Voice + Chat
                   </span>
                 </div>
 
@@ -355,7 +320,7 @@ export default function HeroSection() {
         </div>
       </div>
 
-      {/* Edmingle Dual-Row Opposing Trust & Capability Marquee */}
+      {/* Dual-Row Opposing Trust & Capability Marquee */}
       <div className="bg-white border-y border-slate-200/80 py-7 space-y-4 overflow-hidden">
         <div className="mask-edge-x overflow-hidden">
           <div className="flex w-max animate-marquee-left gap-4">
@@ -377,7 +342,7 @@ export default function HeroSection() {
               (slot, i) => (
                 <span
                   key={`${slot}-${i}`}
-                  className="inline-flex items-center rounded-lg border border-dashed border-slate-300 bg-white px-4 py-1.5 text-[11px] font-mono text-slate-400 whitespace-nowrap"
+                  className="inline-flex items-center rounded-full border border-dashed border-slate-300 bg-white px-4 py-1.5 text-[11px] font-mono text-slate-400 whitespace-nowrap"
                 >
                   {slot}
                 </span>
