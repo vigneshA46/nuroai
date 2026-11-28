@@ -112,6 +112,10 @@ export const footerColumns = [
 export const verifiedContacts = {
   primaryEmail: "nuroaiautomation@gmail.com",
   secondaryEmailNote: "Corporate domain email (@yourdomain) recommended before launch",
+  phoneNumbers: [
+    { number: "+91 9994370646", href: "tel:+919994370646" },
+    { number: "+91 6383492563", href: "tel:+916383492563" },
+  ],
   linkedinUrl: "https://linkedin.com/company/nuro-ai",
   instagramUrl: "https://instagram.com/nuro__ai",
 };
