@@ -21,8 +21,8 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-6">
           <div className="lg:col-span-2 space-y-4">
             <Link to="/" className="inline-flex items-center gap-3">
-              <div className="rounded-xl bg-white p-1.5">
-                <img src={logoImg} alt="NuroAI" className="h-7 w-7 object-contain" />
+              <div className="rounded-xl bg-white p-1">
+                <img src={logoImg} alt="NuroAI" className="h-8 w-8 object-contain" />
               </div>
               <div>
                 <span className="block text-lg font-bold text-white">NuroAI</span>

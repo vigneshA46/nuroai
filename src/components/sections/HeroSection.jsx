@@ -89,7 +89,7 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-          className="relative overflow-hidden rounded-[22px] bg-[#040610] text-white shadow-device px-6 pt-12 pb-8 sm:px-10 sm:pt-16 sm:pb-10 lg:px-14 lg:pt-20 lg:pb-12"
+          className="relative overflow-hidden rounded-[22px] bg-[#040610] text-white shadow-device px-5 pt-12 pb-8 sm:px-7 sm:pt-16 sm:pb-10 lg:px-10 lg:pt-20 lg:pb-12"
         >
           {/* Ambient AbacuX Deep Cobalt/Navy Corner Mesh + Edmingle Fluted Ribbing */}
           <div
@@ -154,7 +154,7 @@ export default function HeroSection() {
             {/* Right NuroAI Brand + Summary Paragraph (AbacuX style) */}
             <div className="lg:col-span-5 space-y-5">
               <div className="flex items-center gap-3.5">
-                <div className="h-14 w-14 rounded-2xl bg-white p-2 flex items-center justify-center shadow-lg">
+                <div className="h-14 w-14 rounded-2xl bg-white p-1 flex items-center justify-center shadow-lg shrink-0">
                   <img src={logoImg} alt="NuroAI emblem" className="h-full w-full object-contain" />
                 </div>
                 <div className="leading-tight">
@@ -198,7 +198,7 @@ export default function HeroSection() {
         <div className="mt-10 sm:mt-12 [perspective:1400px]">
           <motion.div
             style={{ rotateX: dashboardRotateX, scale: dashboardScale }}
-            className="mx-auto max-w-5xl rounded-[24px] ring-8 ring-white/80 border border-slate-200/90 bg-white shadow-device overflow-hidden"
+            className="mx-auto max-w-6xl rounded-[24px] ring-8 ring-white/80 border border-slate-200/90 bg-white shadow-device overflow-hidden"
           >
             <div className="flex items-center justify-between bg-[#0E1122] px-4 py-2.5 text-white border-b border-white/10">
               <div className="flex items-center gap-2">

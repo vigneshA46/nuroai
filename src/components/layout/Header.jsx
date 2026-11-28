@@ -47,13 +47,13 @@ export default function Header() {
       <header
         onMouseLeave={() => setOpenDropdown(null)}
         className={`fixed left-0 right-0 z-50 transition-all duration-300 ${
-          scrolled ? "top-3 sm:top-4 px-3 sm:px-6" : "top-0 px-0"
+          scrolled ? "top-3 sm:top-4 px-2 sm:px-4" : "top-0 px-0"
         }`}
       >
         <div
           className={`mx-auto transition-all duration-300 ${
             scrolled
-              ? "max-w-[1260px] rounded-2xl border border-slate-200/80 bg-white/85 backdrop-blur-xl shadow-floatingPill"
+              ? "max-w-[1400px] rounded-2xl border border-slate-200/80 bg-white/85 backdrop-blur-xl shadow-floatingPill"
               : "max-w-full border-b border-slate-200/60 bg-[#f8f8f8]/85 backdrop-blur-md"
           }`}
         >
@@ -65,7 +65,7 @@ export default function Header() {
               <img
                 src={logoImg}
                 alt="NuroAI logo"
-                className="h-9 w-9 object-contain"
+                className="h-10 w-10 sm:h-11 sm:w-11 object-contain"
               />
               <div className="leading-none">
                 <span className="block text-lg sm:text-xl font-bold tracking-tight text-slate-950">
