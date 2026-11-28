@@ -21,6 +21,18 @@ import SectionHeading from "../components/ui/SectionHeading";
 import { FadeInUp } from "../components/ui/MotionPrimitives";
 import { products } from "../data/products";
 
+const resolveFrameUrl = (product, variant) => {
+  if (product.slug === "nuroai-lms") {
+    return variant === "lms-admin" || variant === "lms-finance-security"
+      ? "nuroailmsadmin.nuroai.in"
+      : "nurorilms.nuroai.in";
+  }
+  if (product.slug === "nuroai-erp") {
+    return variant === "erp-admin" ? "erpadminleodass.nuroai.in" : "erp.nuroai.in";
+  }
+  return `nuroai.in/${product.slug}`;
+};
+
 export default function ProductDetails() {
   const { slug } = useParams();
   const product = products.find((p) => p.slug === slug) || products[0];
@@ -164,14 +176,7 @@ export default function ProductDetails() {
               )}
 
               <DeviceFrame
-                url={
-                  product.slug === "nuroai-lms"
-                    ? currentHeroScreen.variant === "lms-admin" ||
-                      currentHeroScreen.variant === "lms-finance-security"
-                      ? "nuroailmsadmin.nuroai.in"
-                      : "nurorilms.nuroai.in"
-                    : `nuroai.in/${product.slug}`
-                }
+                url={resolveFrameUrl(product, currentHeroScreen.variant || product.mockupVariant)}
                 badge={product.statusLabel}
                 darkChrome
               >
@@ -312,13 +317,7 @@ export default function ProductDetails() {
                   className="space-y-3"
                 >
                   <DeviceFrame
-                    url={
-                      product.slug === "nuroai-lms"
-                        ? gal.variant === "lms-admin" || gal.variant === "lms-finance-security"
-                          ? "nuroailmsadmin.nuroai.in"
-                          : "nurorilms.nuroai.in"
-                        : `nuroai.in/${product.slug}`
-                    }
+                    url={resolveFrameUrl(product, gal.variant || product.mockupVariant)}
                     badge="Live Module View"
                   >
                     <ProductMockup variant={gal.variant || product.mockupVariant} />

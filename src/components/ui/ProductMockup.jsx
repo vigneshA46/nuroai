@@ -14,7 +14,9 @@ import {
   Lock,
   Mic,
   MonitorSmartphone,
+  Palette,
   Play,
+  ReceiptText,
   ShieldCheck,
   TrendingUp,
   Users,
@@ -313,6 +315,196 @@ export default function ProductMockup({ variant = "lms-student", compact = false
             <p className="text-[11px] text-slate-100 leading-relaxed">
               Simultaneous video cap per student stops account sharing, paired with device session sign-out and immutable audit logs.
             </p>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (variant === "erp-client") {
+    return (
+      <div className="bg-[#0B0F17] p-4 sm:p-5 text-[#F2F4F7] border border-[#232B3B]">
+        <div className="flex items-center justify-between border-b border-[#232B3B] pb-3 mb-3">
+          <div className="flex items-center gap-2.5">
+            <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-[#5E80E3] text-[#0B0F17] font-bold text-xs">
+              M
+            </span>
+            <div className="leading-tight">
+              <div className="text-xs font-semibold text-white">ERP Suite</div>
+              <div className="text-[10px] text-slate-400">for growing businesses · GSTIN Verified</div>
+            </div>
+          </div>
+          <span className="rounded-full bg-[#5E80E3]/15 border border-[#5E80E3]/35 px-2.5 py-0.5 text-[10px] font-mono text-[#93AFF9]">
+            Live Client App
+          </span>
+        </div>
+
+        <div className="grid grid-cols-3 gap-2.5 mb-3">
+          {[
+            { label: "Open Pipeline", val: "₹1.1Cr", sub: "Deals Forecast ₹49L", tone: "text-[#93AFF9]" },
+            { label: "Won Deals", val: "₹10L", sub: "Last 30 Days", tone: "text-emerald-400" },
+            { label: "GST & Invoices", val: "Ready", sub: "GSTR-1 • E-Invoice", tone: "text-amber-300" },
+          ].map((kpi) => (
+            <div
+              key={kpi.label}
+              className="rounded-xl border border-[#232B3B] bg-white/[0.03] p-2.5"
+            >
+              <div className="text-[10px] text-slate-400">{kpi.label}</div>
+              <div className={`mt-1 text-xs sm:text-sm font-bold ${kpi.tone}`}>{kpi.val}</div>
+              <div className="text-[9.5px] text-slate-500 mt-0.5">{kpi.sub}</div>
+            </div>
+          ))}
+        </div>
+
+        <div className="rounded-xl border border-[#232B3B] bg-white/[0.02] p-3 space-y-2">
+          <div className="flex items-center justify-between text-[10px] text-slate-400">
+            <span>Pipeline by Stage</span>
+            <span className="text-emerald-400 font-mono">Leads to Cash</span>
+          </div>
+          {[
+            { label: "Proposal Sent", val: "82%", color: "bg-[#5E80E3]" },
+            { label: "Converted", val: "64%", color: "bg-emerald-500" },
+          ].map((bar, idx) => (
+            <div key={bar.label} className="space-y-1">
+              <div className="flex justify-between text-[10px] text-slate-300">
+                <span>{bar.label}</span>
+                <span>{bar.val}</span>
+              </div>
+              <div className="h-1.5 rounded-full bg-white/10 overflow-hidden">
+                <motion.div
+                  initial={{ width: "15%" }}
+                  animate={{ width: bar.val }}
+                  transition={{ duration: 1.1, delay: idx * 0.15, ease: "easeOut" }}
+                  className={`h-full rounded-full ${bar.color}`}
+                />
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  }
+
+  if (variant === "erp-crm-billing") {
+    return (
+      <div className="bg-[#0B0F17] p-4 sm:p-5 text-[#F2F4F7] border border-[#232B3B] space-y-3">
+        <div className="flex items-center justify-between border-b border-[#232B3B] pb-2.5">
+          <div className="flex items-center gap-2 text-xs font-semibold">
+            <ReceiptText className="h-4 w-4 text-[#5E80E3]" />
+            CRM Kanban, Quotes &amp; GST Invoices
+          </div>
+          <span className="rounded-full bg-emerald-500/15 border border-emerald-400/30 px-2.5 py-0.5 text-[10px] font-mono text-emerald-300">
+            WhatsApp Share
+          </span>
+        </div>
+
+        <div className="grid grid-cols-3 gap-2 text-[10px]">
+          {[
+            { stage: "Proposal (40%)", amt: "₹1.1Cr", dot: "bg-[#5E80E3]" },
+            { stage: "Negotiation (70%)", amt: "₹10L", dot: "bg-amber-400" },
+            { stage: "Won (100%)", amt: "Invoiced", dot: "bg-emerald-400" },
+          ].map((col, idx) => (
+            <motion.div
+              key={col.stage}
+              animate={{ y: [0, -3, 0] }}
+              transition={{ duration: 3, delay: idx * 0.4, repeat: Infinity, ease: "easeInOut" }}
+              className="rounded-xl border border-[#232B3B] bg-white/[0.03] p-2.5 space-y-1.5"
+            >
+              <div className="flex items-center gap-1.5 text-slate-300 font-medium">
+                <span className={`h-1.5 w-1.5 rounded-full ${col.dot}`} />
+                <span className="truncate">{col.stage}</span>
+              </div>
+              <div className="text-xs font-bold text-white">{col.amt}</div>
+            </motion.div>
+          ))}
+        </div>
+
+        <div className="rounded-xl border border-[#232B3B] bg-white/[0.03] px-3 py-2 flex items-center justify-between text-[10px] text-slate-300">
+          <span>Gapless GSTIN Invoice Series + IRN E-Invoice</span>
+          <span className="font-mono text-[#93AFF9]">CGST • SGST • IGST</span>
+        </div>
+      </div>
+    );
+  }
+
+  if (variant === "erp-accounting-gst") {
+    return (
+      <div className="bg-[#0B0F17] p-4 sm:p-5 text-[#F2F4F7] border border-[#232B3B] space-y-3">
+        <div className="flex items-center justify-between border-b border-[#232B3B] pb-2.5">
+          <div className="flex items-center gap-2 text-xs font-semibold">
+            <FileSpreadsheet className="h-4 w-4 text-emerald-400" />
+            Books, GSTR-2B Match, TDS &amp; HR Suite
+          </div>
+          <span className="rounded-full bg-amber-500/15 border border-amber-400/30 px-2 py-0.5 text-[10px] font-mono text-amber-200">
+            Books Lock
+          </span>
+        </div>
+
+        <div className="grid grid-cols-2 gap-2.5 text-[11px]">
+          {[
+            { title: "Auto-Posted Ledger", sub: "P&L, Balance Sheet, Trial Balance" },
+            { title: "GSTR-2B & ITC Guard", sub: "180-Day & MSME 45-Day Watch" },
+            { title: "Bank & Fixed Assets", sub: "Statement Import & Depreciation" },
+            { title: "People & HR Operations", sub: "Shifts, Attendance Lock & Leaves" },
+          ].map((item) => (
+            <div
+              key={item.title}
+              className="rounded-xl border border-[#232B3B] bg-white/[0.03] p-2.5"
+            >
+              <div className="font-semibold text-white">{item.title}</div>
+              <div className="text-[10px] text-slate-400 mt-0.5">{item.sub}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  }
+
+  if (variant === "erp-admin") {
+    return (
+      <div className="bg-[#0D0F16] p-4 sm:p-5 text-[#F2F4F7] border border-white/10 space-y-3">
+        <div className="flex items-center justify-between border-b border-white/10 pb-2.5">
+          <div className="flex items-center gap-2 text-xs font-semibold">
+            <ShieldCheck className="h-4 w-4 text-[#8B9CFF]" />
+            ERP Admin <span className="text-[10px] font-mono text-slate-400">control room</span>
+          </div>
+          <span className="rounded-full bg-[#5E80E3]/20 border border-[#5E80E3]/40 px-2.5 py-0.5 text-[10px] font-mono text-[#93AFF9]">
+            156 RBAC Rights
+          </span>
+        </div>
+
+        <div className="grid grid-cols-3 gap-2 text-[10px]">
+          {[
+            { label: "Multi-Tenant", val: "Companies + GSTIN" },
+            { label: "Plans & Quota", val: "Starter • Scale" },
+            { label: "Audit Log", val: "Append-Only" },
+          ].map((card) => (
+            <div
+              key={card.label}
+              className="rounded-xl border border-white/10 bg-white/[0.04] p-2.5"
+            >
+              <div className="text-slate-400">{card.label}</div>
+              <div className="font-semibold text-white mt-0.5">{card.val}</div>
+            </div>
+          ))}
+        </div>
+
+        <div className="rounded-xl border border-white/10 bg-white/[0.03] p-2.5 flex items-center justify-between gap-2 text-[10px]">
+          <span className="inline-flex items-center gap-1.5 text-slate-200 font-medium">
+            <Palette className="h-3.5 w-3.5 text-[#8B9CFF]" />
+            Customer Appearance Customizer
+          </span>
+          <div className="flex items-center gap-1">
+            {["bg-[#1f4fd8]", "bg-emerald-500", "bg-teal-500", "bg-violet-500", "bg-orange-500"].map(
+              (c, i) => (
+                <motion.span
+                  key={c}
+                  animate={{ scale: [1, 1.25, 1] }}
+                  transition={{ duration: 2, delay: i * 0.25, repeat: Infinity }}
+                  className={`h-2.5 w-2.5 rounded-full ${c}`}
+                />
+              )
+            )}
           </div>
         </div>
       </div>

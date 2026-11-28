@@ -11,14 +11,14 @@ export const navItems = [
         description:
           "Live multi-tenant LMS unifying the Student Portal & 16-module Institute Admin Panel.",
         path: "/products/nuroai-lms",
-        badge: "Live Product",
+        badge: "Live LMS",
       },
       {
-        title: "LMS Portals & Feature Gallery",
+        title: "NuroAI ERP Suite — Business & GST ERP",
         description:
-          "Explore protected watermarked video, question-bank tests, fees, coin wallet & certificates.",
-        path: "/products/nuroai-lms#gallery",
-        badge: "Client + Admin",
+          "Live CRM, GST billing, automated books, HR & multi-tenant ERP Admin Control Room.",
+        path: "/products/nuroai-erp",
+        badge: "Live ERP",
       },
       {
         title: "Custom Web, Mobile & AI Software",
@@ -30,9 +30,9 @@ export const navItems = [
       {
         title: "Browse Full Product Portfolio",
         description:
-          "Compare NuroAI LMS capabilities and custom engineering solutions side by side.",
+          "Explore live NuroAI LMS, ERP Suite, and custom engineering capabilities side by side.",
         path: "/products",
-        badge: "Overview",
+        badge: "All Products",
       },
     ],
   },
@@ -85,7 +85,7 @@ export const footerColumns = [
     links: [
       { label: "All Products", path: "/products" },
       { label: "NuroAI LMS Platform", path: "/products/nuroai-lms" },
-      { label: "Student & Admin Portals", path: "/products/nuroai-lms#gallery" },
+      { label: "NuroAI ERP Suite", path: "/products/nuroai-erp" },
       { label: "Custom Software Engineering", path: "/products/custom-software-engineering" },
     ],
   },

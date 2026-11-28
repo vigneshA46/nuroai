@@ -3,10 +3,13 @@ import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowRight,
   Award,
+  Building2,
   CheckCircle2,
   ExternalLink,
+  FileSpreadsheet,
   GraduationCap,
   Layers,
+  ReceiptText,
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
@@ -19,71 +22,136 @@ import ProductMockup from "../components/ui/ProductMockup";
 import { FadeInUp } from "../components/ui/MotionPrimitives";
 import { productCategories, products } from "../data/products";
 
-const lmsSpotlightSlides = [
-  {
-    id: "student",
-    label: "Student Portal",
-    icon: GraduationCap,
-    variant: "lms-student",
-    title: "NuroAI Learning — Distraction-Free Client Experience",
-    detail:
-      "Continue Learning dashboards, watermarked HD video playback, weekly class schedules, fee installments, wallet refunds & verifiable certificates.",
-    url: "https://nurorilms.nuroai.in/",
+const platformExplorers = {
+  erp: {
+    id: "erp",
+    switchLabel: "NuroAI ERP Suite",
+    heading: "Inside NuroAI ERP Suite",
+    productSlug: "nuroai-erp",
+    specCta: "Full NuroAI ERP Specs",
+    slides: [
+      {
+        id: "erp-client",
+        label: "ERP Suite App",
+        icon: Building2,
+        variant: "erp-client",
+        title: "ERP Suite — Executive Dashboard & Pipeline",
+        detail:
+          "Indian lakh/crore visibility across receivables, payables, open CRM pipeline, weighted forecasts, and multi-company GSTIN switching.",
+        url: "https://erp.nuroai.in/",
+      },
+      {
+        id: "erp-crm-billing",
+        label: "CRM & GST Billing",
+        icon: ReceiptText,
+        variant: "erp-crm-billing",
+        title: "Leads-to-Cash Kanban & Gapless GST Invoicing",
+        detail:
+          "Convert CRM deals to quotes, sales orders, GST invoices, e-invoices (IRN), e-way bills, and WhatsApp payment links.",
+        url: "https://erp.nuroai.in/",
+      },
+      {
+        id: "erp-accounting-gst",
+        label: "Books, GST & HR",
+        icon: FileSpreadsheet,
+        variant: "erp-accounting-gst",
+        title: "Automated Books, GSTR-2B Match & HR Operations",
+        detail:
+          "Auto-posted ledgers, bank statement sync, TDS deadlines, 180-day ITC checks, fixed assets, period locks, and attendance/leave management.",
+      },
+      {
+        id: "erp-admin",
+        label: "ERP Control Room",
+        icon: ShieldCheck,
+        variant: "erp-admin",
+        title: "ERP Admin — 156 RBAC Rights & Live Theme Customizer",
+        detail:
+          "Manage tenant companies, GST branches, Starter/Growth/Scale quotas, immutable staff audit logs, and versioned customer-app styling.",
+        url: "https://erpadminleodass.nuroai.in/",
+      },
+    ],
   },
-  {
-    id: "admin",
-    label: "Admin Panel",
-    icon: Layers,
-    variant: "lms-admin",
-    title: "NuroAI Admin — 16-Module Multi-Tenant Console",
-    detail:
-      "Platform Admin controls multiple institutions & branches with Owner, Director, Tutor, and Student roles plus immutable cross-tenant audit logs.",
-    url: "https://nuroailmsadmin.nuroai.in/",
+  lms: {
+    id: "lms",
+    switchLabel: "NuroAI LMS (nuro.)",
+    heading: "Inside NuroAI LMS (nuro.)",
+    productSlug: "nuroai-lms",
+    specCta: "Full NuroAI LMS Specs",
+    slides: [
+      {
+        id: "student",
+        label: "Student Portal",
+        icon: GraduationCap,
+        variant: "lms-student",
+        title: "NuroAI Learning — Distraction-Free Client Experience",
+        detail:
+          "Continue Learning dashboards, watermarked HD video playback, weekly class schedules, fee installments, wallet refunds & verifiable certificates.",
+        url: "https://nurorilms.nuroai.in/",
+      },
+      {
+        id: "admin",
+        label: "Admin Panel",
+        icon: Layers,
+        variant: "lms-admin",
+        title: "NuroAI Admin — 16-Module Multi-Tenant Console",
+        detail:
+          "Platform Admin controls multiple institutions & branches with Owner, Director, Tutor, and Student roles plus immutable cross-tenant audit logs.",
+        url: "https://nuroailmsadmin.nuroai.in/",
+      },
+      {
+        id: "assessments",
+        label: "Tests & Certificates",
+        icon: Award,
+        variant: "lms-assessments",
+        title: "Question Bank, Threshold Attendance & Public Verify",
+        detail:
+          "Randomized test sets from reusable topic banks, configurable low-attendance alerts, graded assignments, and public certificate check pages.",
+      },
+      {
+        id: "security",
+        label: "Fees, Wallet & 2FA",
+        icon: ShieldCheck,
+        variant: "lms-finance-security",
+        title: "Receipts, Coin Refunds & Simultaneous Stream Caps",
+        detail:
+          "Track overdue dues, Cash/UPI/Bank receipts, promo codes, referrals, staff 2FA sign-in policies, and per-student concurrent video limits.",
+      },
+    ],
   },
-  {
-    id: "assessments",
-    label: "Tests & Certificates",
-    icon: Award,
-    variant: "lms-assessments",
-    title: "Question Bank, Threshold Attendance & Public Verify",
-    detail:
-      "Randomized test sets from reusable topic banks, configurable low-attendance alerts, graded assignments, and public certificate check pages.",
-  },
-  {
-    id: "security",
-    label: "Fees, Wallet & 2FA",
-    icon: ShieldCheck,
-    variant: "lms-finance-security",
-    title: "Receipts, Coin Refunds & Simultaneous Stream Caps",
-    detail:
-      "Track overdue dues, Cash/UPI/Bank receipts, promo codes, referrals, staff 2FA sign-in policies, and per-student concurrent video limits.",
-  },
-];
+};
 
 export default function Products() {
   const [activeCategory, setActiveCategory] = useState("All");
+  const [activePlatformKey, setActivePlatformKey] = useState("erp");
   const [spotlightIdx, setSpotlightIdx] = useState(0);
   const [paused, setPaused] = useState(false);
+
+  const activeExplorer = platformExplorers[activePlatformKey];
+  const slides = activeExplorer.slides;
+
+  useEffect(() => {
+    setSpotlightIdx(0);
+  }, [activePlatformKey]);
 
   useEffect(() => {
     if (paused) return undefined;
     const timer = setInterval(() => {
-      setSpotlightIdx((prev) => (prev + 1) % lmsSpotlightSlides.length);
+      setSpotlightIdx((prev) => (prev + 1) % slides.length);
     }, 4600);
     return () => clearInterval(timer);
-  }, [paused]);
+  }, [paused, slides.length, spotlightIdx]);
 
   const filtered =
     activeCategory === "All"
       ? products
       : products.filter((p) => p.category === activeCategory);
 
-  const activeSlide = lmsSpotlightSlides[spotlightIdx];
+  const activeSlide = slides[spotlightIdx] || slides[0];
 
   return (
     <PageLayout
-      title="NuroAI LMS & Software Products — NuroAI"
-      description="Explore NuroAI's live multi-tenant NuroAI LMS platform alongside custom web, mobile app, and AI automation engineering."
+      title="NuroAI Products — LMS, ERP Suite & Custom Software"
+      description="Explore NuroAI's live multi-tenant NuroAI LMS and NuroAI ERP Suite alongside custom web, mobile app, and AI automation engineering."
     >
       <section className="relative overflow-hidden hero-ambient-mesh text-white pt-28 sm:pt-32 pb-16 lg:pb-24">
         <div
@@ -104,13 +172,13 @@ export default function Products() {
         >
           <Badge tone="darkBrand" className="mb-4">
             <Sparkles className="h-3.5 w-3.5" />
-            Live LMS Product &amp; Engineering Suite
+            Live LMS, ERP Suite &amp; Engineering Platforms
           </Badge>
           <h1 className="display-h1 text-white">
             Explore NuroAI <span className="text-brand-glow">Products &amp; Platforms</span>
           </h1>
           <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
-            Discover our production multi-tenant NuroAI LMS platform powering student learning and institute operations—paired with bespoke AI, web, and software engineering.
+            Discover our live multi-tenant NuroAI LMS and NuroAI ERP Suite alongside bespoke AI automation, chatbots, web apps, and custom software engineering.
           </p>
         </motion.div>
       </section>
@@ -126,7 +194,11 @@ export default function Products() {
                   <button
                     key={cat}
                     type="button"
-                    onClick={() => setActiveCategory(cat)}
+                    onClick={() => {
+                      setActiveCategory(cat);
+                      if (cat === "LMS Platform") setActivePlatformKey("lms");
+                      if (cat === "ERP Platform") setActivePlatformKey("erp");
+                    }}
                     className={`relative rounded-full px-4 py-2 text-xs sm:text-sm font-medium border transition-colors ${
                       selected
                         ? "text-white border-cobalt"
@@ -150,8 +222,11 @@ export default function Products() {
             </span>
           </div>
 
-          {/* Animated Product Cards Grid */}
-          <motion.div layout className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+          {/* Animated Product Cards Grid (3-Col Balanced on Desktop) */}
+          <motion.div
+            layout
+            className="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 items-stretch"
+          >
             <AnimatePresence mode="popLayout">
               {filtered.map((product, idx) => (
                 <motion.div
@@ -169,7 +244,7 @@ export default function Products() {
             </AnimatePresence>
           </motion.div>
 
-          {/* Animated Live NuroAI LMS Interactive Spotlight */}
+          {/* Dual Interactive Flagship Explorer (ERP Suite & NuroAI LMS) */}
           <FadeInUp delay={0.08}>
             <div
               onMouseEnter={() => setPaused(true)}
@@ -181,24 +256,54 @@ export default function Products() {
                 className="pointer-events-none absolute inset-0"
                 style={{
                   background:
-                    "radial-gradient(circle at 12% 20%, rgba(41, 63, 255, 0.32) 0%, transparent 50%), radial-gradient(circle at 88% 82%, rgba(6, 182, 212, 0.2) 0%, transparent 50%)",
+                    "radial-gradient(circle at 12% 20%, rgba(94, 128, 227, 0.3) 0%, transparent 50%), radial-gradient(circle at 88% 82%, rgba(6, 182, 212, 0.2) 0%, transparent 50%)",
                 }}
               />
               <div aria-hidden="true" className="fluted-glass-dark pointer-events-none absolute inset-0 opacity-55" />
 
-              <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-white/10">
-                <div>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-cyan-300">
-                    <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-                    Interactive LMS Module Explorer
-                  </span>
-                  <h2 className="mt-1 text-2xl sm:text-3xl font-semibold text-white">
-                    Inside NuroAI LMS (nuro.)
-                  </h2>
+              {/* Top Bar: Platform Switcher (ERP Suite <-> LMS) + Module Tabs */}
+              <div className="relative z-10 space-y-5 pb-6 border-b border-white/10">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <div>
+                    <span className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-cyan-300">
+                      <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+                      Interactive Flagship Explorer
+                    </span>
+                    <h2 className="mt-1 text-2xl sm:text-3xl font-semibold text-white">
+                      {activeExplorer.heading}
+                    </h2>
+                  </div>
+
+                  {/* Platform Switcher */}
+                  <div className="inline-flex self-start rounded-full border border-white/15 bg-white/5 p-1 gap-1">
+                    {Object.values(platformExplorers).map((plat) => {
+                      const isCurrent = activePlatformKey === plat.id;
+                      return (
+                        <button
+                          key={plat.id}
+                          type="button"
+                          onClick={() => setActivePlatformKey(plat.id)}
+                          className={`relative rounded-full px-4 py-1.5 text-xs font-semibold transition-colors ${
+                            isCurrent ? "text-slate-950" : "text-slate-300 hover:text-white"
+                          }`}
+                        >
+                          {isCurrent && (
+                            <motion.span
+                              layoutId="platformExplorerSwitch"
+                              transition={{ type: "spring", stiffness: 360, damping: 28 }}
+                              className="absolute inset-0 rounded-full bg-white"
+                            />
+                          )}
+                          <span className="relative z-10">{plat.switchLabel}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
                 </div>
 
+                {/* Module Tabs */}
                 <div className="flex flex-wrap gap-2">
-                  {lmsSpotlightSlides.map((slide, idx) => {
+                  {slides.map((slide, idx) => {
                     const active = idx === spotlightIdx;
                     const Icon = slide.icon;
                     return (
@@ -229,7 +334,7 @@ export default function Products() {
 
               <AnimatePresence mode="wait">
                 <motion.div
-                  key={activeSlide.id}
+                  key={`${activePlatformKey}-${activeSlide.id}`}
                   initial={{ opacity: 0, y: 12 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -10 }}
@@ -244,8 +349,8 @@ export default function Products() {
                       {activeSlide.detail}
                     </p>
                     <div className="flex flex-wrap items-center gap-3 pt-2">
-                      <Button to="/products/nuroai-lms" variant="white" size="md" pill>
-                        Full NuroAI LMS Specs
+                      <Button to={`/products/${activeExplorer.productSlug}`} variant="white" size="md" pill>
+                        {activeExplorer.specCta}
                         <ArrowRight className="h-4 w-4" />
                       </Button>
                       {activeSlide.url && (
@@ -275,14 +380,14 @@ export default function Products() {
                   Guided Platform Walkthrough
                 </Badge>
                 <h2 className="text-2xl font-semibold text-slate-950">
-                  Ready to Launch NuroAI LMS or Custom Automation?
+                  Ready to Launch NuroAI LMS, ERP Suite, or Custom Automation?
                 </h2>
                 <p className="mt-2 text-sm sm:text-base text-slate-600 max-w-2xl">
-                  Schedule a live walkthrough of NuroAI Learning &amp; NuroAI Admin, or speak with our team about custom web, mobile app, and AI workflows.
+                  Schedule a live walkthrough of our LMS &amp; ERP portals, or speak with our team about bespoke websites, mobile apps, and AI workflows.
                 </p>
               </div>
               <Button
-                to="/contact?intent=demo&product=NuroAI%20LMS"
+                to="/contact?intent=demo"
                 variant="primary"
                 size="lg"
                 pill
