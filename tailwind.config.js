@@ -8,6 +8,7 @@ export default {
       fontFamily: {
         sans: ['"Inter"', '"Plus Jakarta Sans"', ...fontFamily.sans],
         display: ['"Plus Jakarta Sans"', '"Inter"', ...fontFamily.sans],
+        brandSub: ['"Montserrat"', '"Plus Jakarta Sans"', ...fontFamily.sans],
         mono: ['"JetBrains Mono"', ...fontFamily.mono],
       },
       colors: {
