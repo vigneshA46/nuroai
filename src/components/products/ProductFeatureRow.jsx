@@ -25,7 +25,7 @@ export default function ProductFeatureRow({ item, reverse = false }) {
         </ul>
         <div className="pt-2">
           <Button to={`/products/${item.productSlug}`} variant="ghost">
-            View product specification template
+            Explore full specifications
             <ArrowRight className="h-4 w-4" />
           </Button>
         </div>
@@ -33,8 +33,8 @@ export default function ProductFeatureRow({ item, reverse = false }) {
 
       <div className={`lg:col-span-7 ${reverse ? "lg:order-1" : ""}`}>
         <DeviceFrame
-          url={`app.nuroai.concept/${item.mockupVariant}`}
-          badge="Concept UI Preview"
+          url={item.portalUrl || `nuroai.in/${item.mockupVariant}`}
+          badge={item.badgeLabel || "Live Product UI"}
         >
           <ProductMockup variant={item.mockupVariant} />
         </DeviceFrame>

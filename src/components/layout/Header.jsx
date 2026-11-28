@@ -252,15 +252,15 @@ export default function Header() {
                       <div className="space-y-2 text-xs text-slate-200">
                         <div className="flex items-center gap-2">
                           <CheckCircle2 className="h-3.5 w-3.5 text-cyanAccent shrink-0" />
-                          <span>Automating sales &amp; lead pipelines</span>
+                          <span>Multi-tenant NuroAI LMS (Student + Admin)</span>
                         </div>
                         <div className="flex items-center gap-2">
                           <CheckCircle2 className="h-3.5 w-3.5 text-cyanAccent shrink-0" />
-                          <span>Custom AI chatbots &amp; voice agents</span>
+                          <span>Watermarked video, tests, fees &amp; certs</span>
                         </div>
                         <div className="flex items-center gap-2">
                           <CheckCircle2 className="h-3.5 w-3.5 text-cyanAccent shrink-0" />
-                          <span>Automated AI reports &amp; API sync</span>
+                          <span>AI chatbots, automation &amp; custom apps</span>
                         </div>
                       </div>
                     </div>

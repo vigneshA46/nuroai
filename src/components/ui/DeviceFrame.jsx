@@ -1,6 +1,6 @@
 export default function DeviceFrame({
-  url = "app.nuroai.concept",
-  badge = "Concept Preview",
+  url = "nurorilms.nuroai.in",
+  badge = "Live Product UI",
   darkChrome = false,
   children,
   className = "",
@@ -29,16 +29,16 @@ export default function DeviceFrame({
           className={`flex-1 max-w-xs truncate rounded-md px-3 py-1 text-[11px] font-mono text-center ${
             darkChrome
               ? "bg-slate-800 text-slate-300"
-              : "bg-white text-slate-500 border border-slate-200/70"
+              : "bg-white text-slate-600 border border-slate-200/70"
           }`}
         >
           {url}
         </div>
         <span
-          className={`shrink-0 rounded-full px-2 py-0.5 text-[10px] font-medium ${
+          className={`shrink-0 rounded-full px-2.5 py-0.5 text-[10px] font-medium ${
             darkChrome
-              ? "bg-amber-500/15 text-amber-200 border border-amber-400/25"
-              : "bg-amber-50 text-amber-800 border border-amber-200"
+              ? "bg-emerald-500/15 text-emerald-200 border border-emerald-400/25"
+              : "bg-cobalt-50 text-cobalt border border-cobalt/20"
           }`}
         >
           {badge}

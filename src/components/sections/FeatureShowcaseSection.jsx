@@ -9,9 +9,9 @@ export default function FeatureShowcaseSection() {
       <div className="container-page">
         <SectionHeading
           eyebrow="Product Experience"
-          lightPrefix="Structured Interfaces Built for"
-          title="Clarity and Speed"
-          description="AbacuX-style browser-framed dashboard storytelling paired with Edmingle-inspired motion—clearly labelled as sample concept previews."
+          lightPrefix="Built Around Our Live LMS &"
+          title="Engineering Ecosystem"
+          description="Explore the real workflows powering NuroAI Learning, NuroAI Admin, and our custom AI & software solutions."
         />
 
         <div className="mt-14 sm:mt-16 space-y-16 sm:space-y-24">
