@@ -54,9 +54,6 @@ export default function Footer() {
                   </a>
                 ))}
               </div>
-              <p className="text-[11px] text-slate-500">
-                {verifiedContacts.secondaryEmailNote}
-              </p>
             </div>
             <div className="flex items-center gap-3 pt-2">
               <a
@@ -104,11 +101,14 @@ export default function Footer() {
         <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <p>&copy; {new Date().getFullYear()} NuroAI. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-5">
-            <Link to="/resources#legal" className="hover:text-white transition-colors">
-              Privacy Policy (Planned)
+            <Link to="/privacy" className="hover:text-white transition-colors">
+              Privacy Policy
             </Link>
-            <Link to="/resources#legal" className="hover:text-white transition-colors">
-              Terms of Service (Planned)
+            <Link to="/products/classbase/terms" className="hover:text-white transition-colors">
+              Terms &amp; Conditions
+            </Link>
+            <Link to="/products/classbase/refund-policy" className="hover:text-white transition-colors">
+              Refund Policy
             </Link>
           </div>
         </div>

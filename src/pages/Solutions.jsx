@@ -3,7 +3,6 @@ import PageLayout from "../components/layout/PageLayout";
 import Badge from "../components/ui/Badge";
 import Button from "../components/ui/Button";
 import FinalCtaSection from "../components/sections/FinalCtaSection";
-import TechIntegrationsSection from "../components/sections/TechIntegrationsSection";
 import { solutionPillars } from "../data/siteContent";
 
 export default function Solutions() {
@@ -21,7 +20,7 @@ export default function Solutions() {
             AI Solutions Designed Around <span className="text-brand-glow">Real Outcomes</span>
           </h1>
           <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
-            Built strictly from NuroAI&apos;s verified capabilities: Sales Automation, Chatbot Development, AI Reporting, and Custom Web, App &amp; Software Development.
+            Sales automation, chatbot development, AI reporting, and custom web, app &amp; software development.
           </p>
         </div>
       </section>
@@ -60,7 +59,6 @@ export default function Solutions() {
         </div>
       </section>
 
-      <TechIntegrationsSection />
       <FinalCtaSection />
     </PageLayout>
   );

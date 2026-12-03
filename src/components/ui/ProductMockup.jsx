@@ -636,7 +636,7 @@ export default function ProductMockup({ variant = "lms-student", compact = false
   return (
     <div className="bg-[#F8FAFC] p-4 sm:p-5 text-slate-900">
       <div className="rounded-xl border border-slate-200 bg-white p-4">
-        <div className="text-xs font-semibold text-slate-900">NuroAI LMS Platform</div>
+        <div className="text-xs font-semibold text-slate-900">Classbase Platform</div>
         <p className="text-xs text-slate-500 mt-1">
           Student Portal &amp; 16-Module Institute Admin Console
         </p>

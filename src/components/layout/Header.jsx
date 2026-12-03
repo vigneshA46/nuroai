@@ -252,7 +252,7 @@ export default function Header() {
                       <div className="space-y-2 text-xs text-slate-200">
                         <div className="flex items-center gap-2">
                           <CheckCircle2 className="h-3.5 w-3.5 text-cyanAccent shrink-0" />
-                          <span>Multi-tenant NuroAI LMS (Student + Admin)</span>
+                          <span>Multi-tenant Classbase (Student + Admin)</span>
                         </div>
                         <div className="flex items-center gap-2">
                           <CheckCircle2 className="h-3.5 w-3.5 text-cyanAccent shrink-0" />

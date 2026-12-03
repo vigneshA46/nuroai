@@ -16,7 +16,7 @@ export default function FeatureShowcaseSection() {
 
         <div className="mt-14 sm:mt-16 space-y-16 sm:space-y-24">
           {featureAlternatingRows.map((row, idx) => (
-            <FadeInUp key={row.productSlug} delay={0.05}>
+            <FadeInUp key={row.eyebrow} delay={0.05}>
               <ProductFeatureRow item={row} reverse={idx % 2 === 1} />
             </FadeInUp>
           ))}

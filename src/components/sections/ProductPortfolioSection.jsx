@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowRight,
-  Award,
   CheckCircle2,
   ExternalLink,
   GraduationCap,
@@ -21,75 +20,85 @@ import ProductCard from "../products/ProductCard";
 const lmsTourTabs = [
   {
     id: "student",
-    tabLabel: "01 Student Portal",
-    badge: "NuroAI Learning • Client Portal",
+    tabLabel: "01 Classbase · Student Portal",
+    badge: "Classbase • Student Portal",
     icon: GraduationCap,
     gradient: "from-[#0f296b] via-[#1d4ed8] to-[#0284c7]",
-    title: "Calm White-Labeled Student Portal & Protected Player",
+    title: "A Calm Student Portal with Protected Video",
     description:
-      "Built for focus on any institution subdomain. Learners pick up immediately with Continue Learning cards, browse category-filtered Course Libraries, watch watermarked video lessons, review timed test attempts, and manage signed-in devices.",
+      "Learners pick up where they left off, browse courses, watch protected video lessons, take timed tests, and track their fees and certificates, all under the institute's own branding.",
     highlights: [
-      "Dynamic Name · Email watermark across video playback",
-      "Weekly class timetable & tutor-recorded attendance",
-      "Self-service wallet balance, fee dues & internships",
-      "One-click device sign-out security & email alerts",
+      "Continue-learning cards and a course library",
+      "Learner name and email watermark on video",
+      "Weekly class timetable and attendance",
+      "Fee dues, wallet balance and certificates",
     ],
     variant: "lms-student",
     liveUrl: "https://nurorilms.nuroai.in/",
     liveLabel: "Visit Student Portal",
+    specTo: "/products/classbase",
+    specLabel: "Explore Classbase",
   },
   {
     id: "admin",
-    tabLabel: "02 Admin Control Panel",
-    badge: "NuroAI Admin • 16 Institute Modules",
+    tabLabel: "02 Classbase · Admin Panel",
+    badge: "Classbase • Institute Admin",
     icon: Layers,
     gradient: "from-[#0b1332] via-[#1D4E7B] to-[#0f766e]",
-    title: "Multi-Tenant Operations for Institutions & Branches",
+    title: "Run Every Branch and Batch from One Admin Panel",
     description:
-      "Platform Admins govern multiple institutions, branches, and immutable cross-tenant audit logs, while Owners, Directors, and Tutors run batches, courses, fees, payments, emails, and security from a single workspace.",
+      "Owners, directors and tutors manage branches, batches, timetables, attendance, tests, fees and payments, with role-based access and a full activity log.",
     highlights: [
-      "Platform-wide Institutions & immutable audit log tracking",
-      "7/30/90-day revenue, enrollments & pass-rate analytics",
-      "RBAC roles across Owner, Director, Tutor & Student",
-      "CSV bulk student import plus attendance & payment exports",
+      "Branches, batches, courses and students",
+      "Fee plans, receipts and overdue tracking",
+      "Revenue, enrolment and pass-rate analytics",
+      "Email announcements and WhatsApp reminders",
     ],
     variant: "lms-admin",
     liveUrl: "https://nuroailmsadmin.nuroai.in/",
     liveLabel: "Visit Admin Portal",
+    specTo: "/products/classbase",
+    specLabel: "Explore Classbase",
   },
   {
-    id: "assessments",
-    tabLabel: "03 Tests & Certificates",
-    badge: "Curriculum • Attendance • Verification",
-    icon: Award,
+    id: "erp-dashboard",
+    tabLabel: "03 NuroAI ERP · CRM & Billing",
+    badge: "NuroAI ERP • CRM & GST Billing",
+    icon: Wallet,
     gradient: "from-[#3b0764] via-[#6d28d9] to-[#1e1b4b]",
-    title: "Randomized Question Banks, Threshold Attendance & Certs",
+    title: "From Lead to Cash, with GST-Ready Invoicing",
     description:
-      "Deliver structured modules with free-preview lessons, randomized tests pulled from topic-grouped question banks, graded assignments, attendance flags below custom % thresholds, and certificates with public verify links.",
+      "Track leads through a sales pipeline, turn deals into quotes, orders and GST invoices, and see receivables and payables at a glance across your companies.",
     highlights: [
-      "Topic-grouped question bank with randomized student sets",
-      "Pass mark, timer & attempt lock controls with review mode",
-      "Configurable attendance flag threshold (e.g., 75%) & CSV",
-      "Public verification URL on every issued certificate",
+      "Sales pipeline from lead to deal",
+      "Quotes, orders and GST invoices",
+      "Receivables, payables and forecasts",
+      "Multiple companies and GST registrations",
     ],
-    variant: "lms-assessments",
+    variant: "erp-crm-billing",
+    liveUrl: "https://erp.nuroai.in/",
+    liveLabel: "Visit ERP App",
+    specTo: "/products/nuroai-erp",
+    specLabel: "Explore NuroAI ERP",
   },
   {
-    id: "finance",
-    tabLabel: "04 Fees, Wallet & Security",
-    badge: "Monetization & Anti-Piracy",
+    id: "erp-books",
+    tabLabel: "04 NuroAI ERP · Books & HR",
+    badge: "NuroAI ERP • Accounting & HR",
     icon: ShieldCheck,
     gradient: "from-[#0f172a] via-[#134e4a] to-[#065f46]",
-    title: "Installment Fees, Coin Wallet & Concurrent Stream Caps",
+    title: "Books, GST Returns and HR in One Workspace",
     description:
-      "Track batch fee installments, Cash/UPI/Bank/Card receipts, promo discounts, friend referrals, and automated 30-day coin refunds—while stopping account sharing via 2FA and simultaneous stream limits.",
+      "Ledgers update automatically as you bill and buy, GST data is matched for returns, and your team's attendance and leave are tracked alongside.",
     highlights: [
-      "Installment fee plans with overdue & 7-day due alerts",
-      "Coin wallet credits & automated refund eligibility rules",
-      "Promo code discounts & automated referral reward tracking",
-      "Staff two-step sign-in (2FA) & simultaneous video stream cap",
+      "Automatic ledgers and bank statement sync",
+      "GST return matching and tax deadlines",
+      "Attendance and leave management",
+      "Roles and permissions for your team",
     ],
-    variant: "lms-finance-security",
+    variant: "erp-accounting-gst",
+    specTo: "/products/nuroai-erp",
+    specLabel: "Explore NuroAI ERP",
   },
 ];
 
@@ -122,10 +131,10 @@ export default function ProductPortfolioSection() {
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <SectionHeading
             align="left"
-            eyebrow="Flagship Live Product • NuroAI LMS (nuro.)"
-            lightPrefix="Our Live LMS Platform,"
-            title="Student & Admin Portals"
-            description="Built for multi-tenant academies, bootcamps, and training organizations—unifying watermarked video courses, randomized tests, fee ledgers, verifiable certificates, and anti-piracy security."
+            eyebrow="Our Products • Classbase & NuroAI ERP"
+            lightPrefix="Products We Build,"
+            title="Run, and Keep Improving"
+            description="Alongside client work, we build our own software. Classbase runs institutes, and NuroAI ERP runs growing businesses. More products are in development."
           />
           <div className="flex flex-wrap items-center gap-2.5 self-start lg:self-end shrink-0">
             <button
@@ -142,7 +151,7 @@ export default function ProductPortfolioSection() {
               className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-4 py-2 text-xs sm:text-sm font-medium text-slate-800 hover:border-cobalt hover:text-cobalt transition-colors"
             >
               <Wallet className="h-4 w-4 text-cobalt" />
-              {showPortfolioCards ? "Hide Full Suite Cards" : "Compare Product & Services"}
+              {showPortfolioCards ? "Hide Product Cards" : "Compare Products & Services"}
             </button>
           </div>
         </div>
@@ -223,8 +232,8 @@ export default function ProductPortfolioSection() {
                   </div>
 
                   <div className="pt-2 flex flex-wrap gap-3">
-                    <Button to="/products/nuroai-lms" variant="white" size="md" pill>
-                      Explore Full LMS Specs
+                    <Button to={activeTab.specTo} variant="white" size="md" pill>
+                      {activeTab.specLabel}
                       <ArrowRight className="h-4 w-4" />
                     </Button>
                     {activeTab.liveUrl ? (
@@ -234,7 +243,7 @@ export default function ProductPortfolioSection() {
                       </Button>
                     ) : (
                       <Button
-                        to="/contact?intent=demo&product=NuroAI%20LMS"
+                        to="/contact?intent=demo"
                         variant="darkOutline"
                         size="md"
                         pill

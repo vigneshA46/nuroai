@@ -20,7 +20,7 @@ export default function WhyNuroSection() {
           eyebrow="Why NuroAI"
           lightPrefix="Automation Engineered for"
           title="Real Business Workflows"
-          description="AbacuX-inspired color-blocked bento architecture showcasing NuroAI's four verified operational strengths."
+          description="What we focus on when we build for you."
         />
 
         <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">

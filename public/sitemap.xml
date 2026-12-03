@@ -1,10 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://example.com/</loc></url>
-  <url><loc>https://example.com/products</loc></url>
-  <url><loc>https://example.com/solutions</loc></url>
-  <url><loc>https://example.com/industries</loc></url>
-  <url><loc>https://example.com/resources</loc></url>
-  <url><loc>https://example.com/about</loc></url>
-  <url><loc>https://example.com/contact</loc></url>
+  <url><loc>https://nuroai.in/</loc></url>
+  <url><loc>https://nuroai.in/products</loc></url>
+  <url><loc>https://nuroai.in/products/classbase</loc></url>
+  <url><loc>https://nuroai.in/products/classbase/terms</loc></url>
+  <url><loc>https://nuroai.in/products/classbase/refund-policy</loc></url>
+  <url><loc>https://nuroai.in/products/classbase/privacy</loc></url>
+  <url><loc>https://nuroai.in/products/classbase/support</loc></url>
+  <url><loc>https://nuroai.in/products/classbase/demo</loc></url>
+  <url><loc>https://nuroai.in/products/nuroai-erp</loc></url>
+  <url><loc>https://nuroai.in/products/custom-software-engineering</loc></url>
+  <url><loc>https://nuroai.in/solutions</loc></url>
+  <url><loc>https://nuroai.in/industries</loc></url>
+  <url><loc>https://nuroai.in/about</loc></url>
+  <url><loc>https://nuroai.in/contact</loc></url>
+  <url><loc>https://nuroai.in/privacy</loc></url>
 </urlset>

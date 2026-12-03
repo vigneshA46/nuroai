@@ -34,7 +34,7 @@ const domainFlows = [
       inputLabel: "Inbound Signal",
       inputTitle: "Website Forms & Prospect Inquiries",
       engineTitle: "Sales Automation + AI Reports",
-      outputLabel: "Verified Execution",
+      outputLabel: "Outcome",
       outputTitle: "Automated Follow-ups & Web Conversion",
       summary:
         "Connects incoming prospect leads directly to automated follow-up workflows and executive AI reporting dashboards.",
@@ -53,7 +53,7 @@ const domainFlows = [
       inputLabel: "Customer Channel",
       inputTitle: "Web Chat & Voice Requests",
       engineTitle: "Customizable Chatbots + Voice AI",
-      outputLabel: "Verified Execution",
+      outputLabel: "Outcome",
       outputTitle: "Direct Branded Answers Without Search Friction",
       summary:
         "Resolves customer queries in real time across chat and voice interfaces while querying external APIs on demand.",
@@ -72,7 +72,7 @@ const domainFlows = [
       inputLabel: "Digital Storefront",
       inputTitle: "Web & Mobile App User Journeys",
       engineTitle: "Custom Web/App + API Integration",
-      outputLabel: "Verified Execution",
+      outputLabel: "Outcome",
       outputTitle: "High-Conversion Experiences & Embedded Assistants",
       summary:
         "Unifies custom storefront development, mobile apps, and external REST API orchestration in one responsive layer.",
@@ -91,7 +91,7 @@ const domainFlows = [
       inputLabel: "Team Operations",
       inputTitle: "Internal Processes & Disparate Tools",
       engineTitle: "Custom Software + Smart Automation",
-      outputLabel: "Verified Execution",
+      outputLabel: "Outcome",
       outputTitle: "Tailored Cross-Industry Workflow Adaptability",
       summary:
         "Replaces manual team coordination with custom software modules engineered around specific operational constraints.",
@@ -119,7 +119,7 @@ export default function IndustriesSection() {
 
   return (
     <section
-      id="verified-domains"
+      id="business-functions"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       className="relative overflow-hidden py-16 lg:py-24 bg-[#f3f5f9] border-t border-slate-200/70"
@@ -148,8 +148,8 @@ export default function IndustriesSection() {
           <SectionHeading
             eyebrow="Industries & Business Functions"
             lightPrefix="Adaptable Automation Across"
-            title="Verified Operational Domains"
-            description="Only business functions directly supported by NuroAI's verified offerings are displayed here; select or hover any operational domain below to inspect its live automation flow."
+            title="Business Functions"
+            description="Select or hover any business function below to see how its automation flow works."
           />
         </div>
 
@@ -289,7 +289,7 @@ export default function IndustriesSection() {
                         }`}
                       />
                     </Link>
-                    <span className="text-[10px] font-mono text-slate-400">Verified Fit</span>
+                    <span className="text-[10px] font-mono text-slate-400">Good Fit</span>
                   </div>
                 </motion.article>
               </FadeInUp>
@@ -446,7 +446,7 @@ export default function IndustriesSection() {
                   </div>
                 </div>
 
-                {/* Node 3: Verified Outcome */}
+                {/* Node 3: Outcome */}
                 <div className="lg:col-span-3 rounded-2xl border border-emerald-400/25 bg-emerald-500/[0.07] backdrop-blur-md p-4 sm:p-5">
                   <div className="flex items-center justify-between gap-2 text-[11px] font-mono uppercase tracking-wider text-emerald-300">
                     <span className="inline-flex items-center gap-1.5">

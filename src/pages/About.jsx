@@ -37,9 +37,10 @@ export default function About() {
                   <div className="text-xs text-slate-500">AI &amp; Automation Solutions</div>
                 </div>
               </div>
-              <div className="rounded-xl border border-dashed border-amber-300 bg-amber-50 p-4 text-xs text-amber-900 leading-relaxed">
-                <strong>Company Details Placeholder:</strong> Add verified founding story, headquarters/office location, leadership profiles, and partner/registration credentials here once provided.
-              </div>
+              <ul className="space-y-3 text-sm text-slate-600">
+                <li><strong className="text-slate-900">Services.</strong> AI model development and AI services, plus web, mobile and custom software development for clients.</li>
+                <li><strong className="text-slate-900">Products.</strong> Classbase, our LMS for institutes, and our ERP suite, both live. More products are in development.</li>
+              </ul>
             </div>
           </div>
         </div>

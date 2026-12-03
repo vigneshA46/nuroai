@@ -20,15 +20,16 @@ import ProductMockup from "../components/ui/ProductMockup";
 import SectionHeading from "../components/ui/SectionHeading";
 import { FadeInUp } from "../components/ui/MotionPrimitives";
 import { products } from "../data/products";
+import { productLegal, productPageTabs } from "../data/legal";
 
 const resolveFrameUrl = (product, variant) => {
-  if (product.slug === "nuroai-lms") {
+  if (product.slug === "classbase") {
     return variant === "lms-admin" || variant === "lms-finance-security"
       ? "nuroailmsadmin.nuroai.in"
       : "nurorilms.nuroai.in";
   }
   if (product.slug === "nuroai-erp") {
-    return variant === "erp-admin" ? "erpadminleodass.nuroai.in" : "erp.nuroai.in";
+    return "erp.nuroai.in";
   }
   return `nuroai.in/${product.slug}`;
 };
@@ -36,6 +37,10 @@ const resolveFrameUrl = (product, variant) => {
 export default function ProductDetails() {
   const { slug } = useParams();
   const product = products.find((p) => p.slug === slug) || products[0];
+  const hasPages = Boolean(productLegal[product.slug]);
+  const demoLink = hasPages
+    ? `/products/${product.slug}/demo`
+    : `/contact?intent=demo&product=${encodeURIComponent(product.shortName)}`;
   const [openFaq, setOpenFaq] = useState(0);
   const [heroScreenIdx, setHeroScreenIdx] = useState(0);
   const [heroPaused, setHeroPaused] = useState(false);
@@ -105,7 +110,7 @@ export default function ProductDetails() {
 
               <div className="flex flex-wrap gap-3 pt-2">
                 <Button
-                  to={`/contact?intent=demo&product=${encodeURIComponent(product.shortName)}`}
+                  to={demoLink}
                   variant="primary"
                   size="lg"
                   pill
@@ -118,6 +123,16 @@ export default function ProductDetails() {
                   Inspect Product Screens
                 </Button>
               </div>
+
+              {hasPages && (
+                <div className="flex flex-wrap items-center gap-x-4 gap-y-1 pt-1 text-xs text-slate-300">
+                  {productPageTabs.filter((t) => t.key !== "demo").map((t) => (
+                    <Link key={t.key} to={`/products/${product.slug}/${t.key}`} className="underline-offset-4 hover:text-white hover:underline">
+                      {t.label}
+                    </Link>
+                  ))}
+                </div>
+              )}
 
               {product.liveLinks?.length > 0 && (
                 <div className="flex flex-wrap items-center gap-3 pt-1">
@@ -445,7 +460,7 @@ export default function ProductDetails() {
             </p>
             <div className="mt-7 flex flex-wrap justify-center gap-3">
               <Button
-                to={`/contact?intent=demo&product=${encodeURIComponent(product.shortName)}`}
+                to={demoLink}
                 variant="primary"
                 size="lg"
                 pill

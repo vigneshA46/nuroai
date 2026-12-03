@@ -67,16 +67,15 @@ const platformExplorers = {
         title: "ERP Admin — 156 RBAC Rights & Live Theme Customizer",
         detail:
           "Manage tenant companies, GST branches, Starter/Growth/Scale quotas, immutable staff audit logs, and versioned customer-app styling.",
-        url: "https://erpadminleodass.nuroai.in/",
       },
     ],
   },
   lms: {
     id: "lms",
-    switchLabel: "NuroAI LMS (nuro.)",
-    heading: "Inside NuroAI LMS (nuro.)",
-    productSlug: "nuroai-lms",
-    specCta: "Full NuroAI LMS Specs",
+    switchLabel: "Classbase",
+    heading: "Inside Classbase",
+    productSlug: "classbase",
+    specCta: "Full Classbase Specs",
     slides: [
       {
         id: "student",
@@ -151,7 +150,7 @@ export default function Products() {
   return (
     <PageLayout
       title="NuroAI Products — LMS, ERP Suite & Custom Software"
-      description="Explore NuroAI's live multi-tenant NuroAI LMS and NuroAI ERP Suite alongside custom web, mobile app, and AI automation engineering."
+      description="Explore NuroAI's live multi-tenant Classbase and NuroAI ERP Suite alongside custom web, mobile app, and AI automation engineering."
     >
       <section className="relative overflow-hidden hero-ambient-mesh text-white pt-28 sm:pt-32 pb-16 lg:pb-24">
         <div
@@ -178,7 +177,7 @@ export default function Products() {
             Explore NuroAI <span className="text-brand-glow">Products &amp; Platforms</span>
           </h1>
           <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
-            Discover our live multi-tenant NuroAI LMS and NuroAI ERP Suite alongside bespoke AI automation, chatbots, web apps, and custom software engineering.
+            Discover our live multi-tenant Classbase and NuroAI ERP Suite alongside bespoke AI automation, chatbots, web apps, and custom software engineering.
           </p>
         </motion.div>
       </section>
@@ -244,7 +243,7 @@ export default function Products() {
             </AnimatePresence>
           </motion.div>
 
-          {/* Dual Interactive Flagship Explorer (ERP Suite & NuroAI LMS) */}
+          {/* Dual Interactive Flagship Explorer (ERP Suite & Classbase) */}
           <FadeInUp delay={0.08}>
             <div
               onMouseEnter={() => setPaused(true)}
@@ -380,7 +379,7 @@ export default function Products() {
                   Guided Platform Walkthrough
                 </Badge>
                 <h2 className="text-2xl font-semibold text-slate-950">
-                  Ready to Launch NuroAI LMS, ERP Suite, or Custom Automation?
+                  Ready to Launch Classbase, ERP Suite, or Custom Automation?
                 </h2>
                 <p className="mt-2 text-sm sm:text-base text-slate-600 max-w-2xl">
                   Schedule a live walkthrough of our LMS &amp; ERP portals, or speak with our team about bespoke websites, mobile apps, and AI workflows.

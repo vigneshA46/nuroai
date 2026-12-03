@@ -33,7 +33,7 @@ export default function SolutionsSection() {
           eyebrow="Purpose-Built Solutions"
           lightPrefix="How NuroAI Solves"
           title="Operational Bottlenecks"
-          description="Select any solution track (or let tabs auto-advance) to inspect how verified NuroAI capabilities combine for business workflows."
+          description="Select any solution track (or let tabs auto-advance) to see how NuroAI capabilities combine for business workflows."
         />
 
         {/* Edmingle-Style Auto-Advancing Progress Underline Tabs */}

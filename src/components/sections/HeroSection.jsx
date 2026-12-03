@@ -6,7 +6,6 @@ import {
   Code2,
   GraduationCap,
   Lock,
-  ShieldCheck,
   Wallet,
   Zap,
 } from "lucide-react";
@@ -15,145 +14,145 @@ import Button from "../ui/Button";
 import { FloatingCard } from "../ui/MotionPrimitives";
 
 const marqueeCapabilities = [
-  "NuroAI Learning Student Portal",
-  "NuroAI Admin 16-Module Console",
+  "AI Model Development",
   "AI Workflow Automation",
   "Custom Business Chatbots",
-  "Voice Recognition Support",
   "Automated AI Reports",
-  "External REST API Integration",
-  "Custom Web & Mobile Software",
+  "Web & Mobile Software",
+  "Classbase LMS",
+  "NuroAI ERP Suite",
+  "More Products In Development",
 ];
 
 const lmsCapabilityMarquee = [
-  "Multi-Tenant Institutions & Branches",
-  "Dynamic On-Video Learner Watermark",
-  "Concurrent Stream Limit Lock",
-  "Topic Question Bank & Randomized Tests",
-  "Batch Timetable & Smart Attendance",
-  "Fee Installments & Coin Wallet Refunds",
-  "Public Verify-Link Certificates",
-  "Staff Two-Factor Auth & Audit Log",
+  "Classbase: Courses & Batches",
+  "Classbase: Attendance & Tests",
+  "Classbase: Fees & Certificates",
+  "ERP: CRM Pipeline",
+  "ERP: GST Invoicing",
+  "ERP: Auto Ledgers & HR",
+  "Custom Chatbots & Automation",
+  "Custom Web & Mobile Apps",
 ];
 
 const heroCards = [
   {
+    icon: Bot,
+    label: "AI Services",
+    metric: "Models & Bots",
+    tag: "Service",
+    color: "text-emerald-600 bg-emerald-50",
+  },
+  {
+    icon: Code2,
+    label: "Software Dev",
+    metric: "Web & Apps",
+    tag: "Service",
+    color: "text-cyan-700 bg-cyan-50",
+  },
+  {
     icon: GraduationCap,
-    label: "NuroAI LMS",
-    metric: "Student + Admin",
+    label: "Classbase",
+    metric: "LMS",
     tag: "Live",
     color: "text-cobalt bg-cobalt-50",
   },
   {
-    icon: ShieldCheck,
-    label: "Video Security",
-    metric: "Watermarked",
-    tag: "Protected",
-    color: "text-brand-600 bg-brand-50",
-  },
-  {
-    icon: Bot,
-    label: "AI Chatbots",
-    metric: "Web + Voice",
-    tag: "Ready",
-    color: "text-emerald-600 bg-emerald-50",
-  },
-  {
     icon: Wallet,
-    label: "Fees & Wallet",
-    metric: "Plans + Coins",
-    tag: "Built-in",
+    label: "NuroAI ERP",
+    metric: "CRM & GST",
+    tag: "Live",
     color: "text-coralAccent bg-orange-50",
   },
   {
-    icon: Code2,
-    label: "Custom Software",
-    metric: "Web & Apps",
-    tag: "Verified",
-    color: "text-cyan-700 bg-cyan-50",
+    icon: Zap,
+    label: "More Products",
+    metric: "In Development",
+    tag: "Soon",
+    color: "text-brand-600 bg-brand-50",
   },
 ];
 
 const workspaceViews = [
   {
     nav: "Overview",
-    title: "NuroAI LMS & Intelligence Workspace",
-    subtitle: "Unified view of Student Learning, Institute Operations, and Custom AI Workflows",
-    badge: "Dual Portal Active",
+    title: "NuroAI — Services & Products in One Place",
+    subtitle: "We build AI and software for clients, and run our own products",
+    badge: "AI & Software Company",
     kpis: [
-      { label: "LMS Portals", val: "Client + Admin", tone: "text-cobalt" },
-      { label: "Video Security", val: "Watermarked", tone: "text-brand-600" },
-      { label: "Institute Suite", val: "16 Modules", tone: "text-emerald-600" },
-      { label: "Custom AI Stack", val: "API Ready", tone: "text-coralAccent" },
+      { label: "Services", val: "AI + Software", tone: "text-cobalt" },
+      { label: "Products", val: "Classbase • ERP", tone: "text-brand-600" },
+      { label: "Delivery", val: "Build & Support", tone: "text-emerald-600" },
+      { label: "Next", val: "More In Development", tone: "text-coralAccent" },
     ],
-    chartLabel: "Course Progress & Batch Revenue Visibility",
-    chartTag: "Live Metrics",
-    donutLabel: "nuro. LMS",
-    donutSub: "Client • Admin • APIs",
+    chartLabel: "Client Projects & Product Usage",
+    chartTag: "Overview",
+    donutLabel: "NuroAI",
+    donutSub: "Services • Products",
   },
   {
-    nav: "Student Portal",
-    title: "NuroAI Learning — Calm Learner Experience",
-    subtitle: "White-labeled student workspaces featuring Continue Learning & protected lessons",
-    badge: "nurorilms.nuroai.in",
+    nav: "AI Services",
+    title: "AI Model Development & Automation",
+    subtitle: "Custom AI models, chatbots and automated reports built around your data",
+    badge: "Service",
     kpis: [
-      { label: "Course Library", val: "Categorized", tone: "text-cobalt" },
-      { label: "Lesson Player", val: "Watermark", tone: "text-brand-600" },
-      { label: "Wallet Refunds", val: "30d / <20%", tone: "text-emerald-600" },
-      { label: "Devices", val: "Session Lock", tone: "text-coralAccent" },
-    ],
-    chartLabel: "Lesson Completion & Test Attempt Review",
-    chartTag: "Learner View",
-    donutLabel: "Student",
-    donutSub: "Video • Tests • Certs",
-  },
-  {
-    nav: "Admin Panel",
-    title: "NuroAI Admin — Multi-Tenant Institute Hub",
-    subtitle: "Manage institutions, branches, batches, timetables, fees, and immutable audit logs",
-    badge: "nuroailmsadmin.nuroai.in",
-    kpis: [
-      { label: "Role Access", val: "4 Tiers", tone: "text-cobalt" },
-      { label: "Attendance", val: "75% Alerts", tone: "text-brand-600" },
-      { label: "Payments", val: "Receipts R+", tone: "text-emerald-600" },
-      { label: "Audit Trail", val: "Immutable", tone: "text-coralAccent" },
-    ],
-    chartLabel: "7 / 30 / 90-Day Collections & Enrolments",
-    chartTag: "Institute Admin",
-    donutLabel: "16 Tabs",
-    donutSub: "Batches • Fees • 2FA",
-  },
-  {
-    nav: "Security & Certs",
-    title: "Anti-Piracy Locks & Public Verify Certificates",
-    subtitle: "Stop account sharing with stream limits & 2FA while issuing verifiable credentials",
-    badge: "Verified Security",
-    kpis: [
-      { label: "Stream Cap", val: "2 Concurrent", tone: "text-cobalt" },
-      { label: "Staff Sign-In", val: "2FA Policy", tone: "text-brand-600" },
-      { label: "Certificates", val: "Verify Link", tone: "text-emerald-600" },
-      { label: "Email Alerts", val: "Resend Ready", tone: "text-coralAccent" },
-    ],
-    chartLabel: "Certificate Verification & Anti-Sharing Safeguards",
-    chartTag: "Security Active",
-    donutLabel: "Verified",
-    donutSub: "2FA • Stream Lock",
-  },
-  {
-    nav: "Custom AI & Apps",
-    title: "Bespoke Web, Mobile & AI Automation",
-    subtitle: "Extend NuroAI LMS with sales pipelines, custom chatbots & automated AI reporting",
-    badge: "Verified Services",
-    kpis: [
-      { label: "Sales Flows", val: "Automated", tone: "text-cobalt" },
+      { label: "Models", val: "Custom Built", tone: "text-cobalt" },
       { label: "Chatbots", val: "Web + Voice", tone: "text-brand-600" },
       { label: "AI Reports", val: "Scheduled", tone: "text-emerald-600" },
       { label: "REST APIs", val: "Integrated", tone: "text-coralAccent" },
     ],
-    chartLabel: "Workflow Throughput & Custom App Engineering",
-    chartTag: "Service Suite",
+    chartLabel: "Automation Throughput & AI Report Delivery",
+    chartTag: "AI Services",
+    donutLabel: "AI",
+    donutSub: "Models • Bots • Reports",
+  },
+  {
+    nav: "Software",
+    title: "Web, Mobile & Custom Software",
+    subtitle: "Websites, apps and business software built for how you work",
+    badge: "Service",
+    kpis: [
+      { label: "Web Apps", val: "Modern Stack", tone: "text-cobalt" },
+      { label: "Mobile", val: "Cross-platform", tone: "text-brand-600" },
+      { label: "Backend", val: "APIs", tone: "text-emerald-600" },
+      { label: "Support", val: "Ongoing", tone: "text-coralAccent" },
+    ],
+    chartLabel: "Delivery Progress & Release Cadence",
+    chartTag: "Software",
     donutLabel: "Custom",
-    donutSub: "Web • App • Bots",
+    donutSub: "Web • App • APIs",
+  },
+  {
+    nav: "Classbase",
+    title: "Classbase — LMS for Institutes",
+    subtitle: "Courses, batches, timetable, attendance, tests, fees and certificates",
+    badge: "Live Product",
+    kpis: [
+      { label: "Portals", val: "Student + Admin", tone: "text-cobalt" },
+      { label: "Video", val: "Protected", tone: "text-brand-600" },
+      { label: "Fees", val: "Plans & Receipts", tone: "text-emerald-600" },
+      { label: "Security", val: "2FA & Audit", tone: "text-coralAccent" },
+    ],
+    chartLabel: "Enrolments, Attendance & Fee Collection",
+    chartTag: "Classbase",
+    donutLabel: "LMS",
+    donutSub: "Learn • Run • Certify",
+  },
+  {
+    nav: "NuroAI ERP",
+    title: "NuroAI ERP — CRM, GST Billing & Accounting",
+    subtitle: "One workspace for sales, invoices, books and HR",
+    badge: "Live Product",
+    kpis: [
+      { label: "CRM", val: "Pipeline", tone: "text-cobalt" },
+      { label: "Billing", val: "GST Invoices", tone: "text-brand-600" },
+      { label: "Books", val: "Auto Ledgers", tone: "text-emerald-600" },
+      { label: "HR", val: "Attendance & Leave", tone: "text-coralAccent" },
+    ],
+    chartLabel: "Receivables, Payables & Pipeline",
+    chartTag: "ERP",
+    donutLabel: "ERP",
+    donutSub: "CRM • GST • HR",
   },
 ];
 
@@ -218,8 +217,8 @@ export default function HeroSection() {
                     />
                   </svg>
                 </span>{" "}
-                AI automation{" "}
-                <span className="font-extralight text-slate-200">software for</span>{" "}
+                AI &amp; software{" "}
+                <span className="font-extralight text-slate-200">services and products for</span>{" "}
                 businesses
               </h1>
 
@@ -255,7 +254,7 @@ export default function HeroSection() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-200/90 leading-relaxed">
-                NuroAI builds our live multi-tenant NuroAI LMS (nuro.) alongside AI workflow automation, customizable chatbots, automated AI reporting, and custom web &amp; mobile engineering in one connected ecosystem.
+                NuroAI is an AI automation company. We build custom AI and software for clients, and we make our own products, Classbase (LMS) and an ERP suite, that businesses use every day.
               </p>
             </div>
           </div>
@@ -296,7 +295,7 @@ export default function HeroSection() {
                 <span className="h-2.5 w-2.5 rounded-full bg-amber-400" />
                 <span className="h-2.5 w-2.5 rounded-full bg-emerald-400" />
                 <span className="ml-2 text-xs font-medium text-slate-200">
-                  NuroAI LMS &amp; Operations Workspace
+                  NuroAI Workspace
                 </span>
               </div>
               <span className="rounded-full bg-emerald-500/20 border border-emerald-400/30 px-2.5 py-0.5 text-[10px] font-mono text-emerald-200">
@@ -410,7 +409,7 @@ export default function HeroSection() {
 
                       <div className="sm:col-span-4 rounded-xl border border-slate-200/90 bg-white p-4 shadow-card flex flex-col justify-between">
                         <div className="text-xs font-semibold text-slate-800">
-                          Verified Architecture
+                          Platform Architecture
                         </div>
                         <div className="my-2 flex items-center justify-center">
                           <div className="h-16 w-16 rounded-full border-[7px] border-cobalt border-r-cyanAccent border-b-brand-500 flex items-center justify-center text-[10px] font-bold text-slate-900 text-center leading-tight">

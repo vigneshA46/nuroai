@@ -3,25 +3,25 @@ export const whyNuroPoints = [
     title: "Seamless Integration",
     description:
       "Connect AI automation, chatbots, and reporting with external APIs and existing team workflows.",
-    tag: "Verified Pillar",
+    tag: "Integration",
   },
   {
     title: "Smart Automation",
     description:
       "Replace repetitive manual coordination across sales, support, and operations with automated execution.",
-    tag: "Verified Pillar",
+    tag: "Automation",
   },
   {
     title: "Adaptable Across Industries",
     description:
       "Tailored chatbot behavior and custom software built around specific business requirements.",
-    tag: "Verified Pillar",
+    tag: "Flexibility",
   },
   {
     title: "Security-First Mindset",
     description:
       "Designed around clean access boundaries and responsible data handling across custom deployments.",
-    tag: "Verified Pillar",
+    tag: "Security",
   },
 ];
 
@@ -68,15 +68,15 @@ export const solutionPillars = [
   {
     id: "custom-engineering",
     badge: "Engineering & LMS",
-    title: "NuroAI LMS & Custom Software Delivery",
+    title: "Classbase & Custom Software Delivery",
     description:
-      "Deploy our multi-tenant NuroAI LMS platform or pair high-performance websites, mobile apps, and bespoke business software.",
+      "Deploy our multi-tenant Classbase platform or pair high-performance websites, mobile apps, and bespoke business software.",
     outcomes: [
       "Live Student & 16-Module Admin LMS Portals",
       "Conversion-focused web & mobile platforms",
       "Custom enterprise software scaling",
     ],
-    productSlug: "nuroai-lms",
+    productSlug: "classbase",
   },
 ];
 
@@ -84,25 +84,25 @@ export const verifiedIndustries = [
   {
     title: "B2B Sales & Revenue Operations",
     description:
-      "Grounded in NuroAI's Sales Automation offering — streamline lead intake, follow-up workflows, and reporting.",
+      "Streamline lead intake, follow-up workflows, and reporting.",
     capabilities: ["Sales Automation", "AI Reports", "Web Conversion"],
   },
   {
     title: "Customer Support & Service Teams",
     description:
-      "Grounded in Chatbot Development & Voice Recognition — enable rapid answers without searching multiple sources.",
+      "Enable rapid answers without searching multiple sources.",
     capabilities: ["Automated Chatbots", "Voice Recognition", "Customization"],
   },
   {
     title: "Digital Commerce & Web Businesses",
     description:
-      "Grounded in Web & App Development — build high-performance storefronts, customer apps, and support bots.",
+      "Build high-performance storefronts, customer apps, and support bots.",
     capabilities: ["Web Development", "App Development", "API Integration"],
   },
   {
     title: "Growing SMEs & Software Teams",
     description:
-      "Grounded in Custom Software Development & Cross-Industry Adaptability — automate tailored internal workflows.",
+      "Automate tailored internal workflows.",
     capabilities: ["Custom Software", "Smart Automation", "Adaptable AI"],
   },
 ];
@@ -119,7 +119,7 @@ export const featureAlternatingRows = [
       "Self-service fees ledger, coin wallet, certificates & internships",
     ],
     mockupVariant: "lms-student",
-    productSlug: "nuroai-lms",
+    productSlug: "classbase",
     portalUrl: "nurorilms.nuroai.in",
     badgeLabel: "Live Client Portal",
   },
@@ -134,12 +134,12 @@ export const featureAlternatingRows = [
       "Concurrent stream caps & staff two-step sign-in (2FA) controls",
     ],
     mockupVariant: "lms-admin",
-    productSlug: "nuroai-lms",
+    productSlug: "classbase",
     portalUrl: "nuroailmsadmin.nuroai.in",
     badgeLabel: "Live Admin Portal",
   },
   {
-    eyebrow: "Verified Custom Engineering & AI Services",
+    eyebrow: "Custom Engineering & AI Services",
     title: "Tailored AI Automation, Chatbots & Custom Software",
     description:
       "Extend your digital operations beyond off-the-shelf templates with conversion websites, mobile apps, sales automation workflows, voice-ready chatbots, and automated AI reporting.",
@@ -151,54 +151,6 @@ export const featureAlternatingRows = [
     mockupVariant: "engineering",
     productSlug: "custom-software-engineering",
     portalUrl: "nuroai.in/solutions",
-    badgeLabel: "Verified Service Suite",
+    badgeLabel: "AI & Software Services",
   },
 ];
-
-export const techIntegrations = {
-  verifiedCapabilities: [
-    { name: "REST & External APIs", category: "Verified Roadmap Capability" },
-    { name: "React & Modern Web Stack", category: "Verified Stack" },
-    { name: "Custom Cloud Software", category: "Verified Offering" },
-    { name: "Voice & Conversational AI", category: "Verified Offering" },
-  ],
-  integrationPlaceholders: [
-    { name: "CRM Integration Slot", status: "Placeholder — Confirm Target CRMs" },
-    { name: "Messaging / WhatsApp Slot", status: "Placeholder — Confirm Channels" },
-    { name: "Slack / Team Alerts Slot", status: "Placeholder — Confirm Collaboration Tools" },
-    { name: "Payment / ERP API Slot", status: "Placeholder — Confirm Integrations" },
-  ],
-};
-
-export const customerSuccessSamples = {
-  notice:
-    "Sample Layout Placeholders Only — No fabricated client logos or testimonials are shown. Replace these slots with verified customer data before launch.",
-  sampleMetrics: [
-    { label: "Sample Outcome Slot 01", value: "[XX%]", detail: "Placeholder for verified time saved or automation rate" },
-    { label: "Sample Outcome Slot 02", value: "[XX hrs]", detail: "Placeholder for verified weekly team hours reclaimed" },
-    { label: "Sample Outcome Slot 03", value: "[X.Xx]", detail: "Placeholder for verified response speed or conversion lift" },
-  ],
-  sampleCases: [
-    {
-      clientLabel: "[Sample Client Logo / Name A]",
-      sector: "B2B Sales Automation (Sample Slot)",
-      quote:
-        "Placeholder space for a verified customer testimonial describing measurable business impact after deploying NuroAI.",
-      author: "[Verified Client Name & Role — Pending]",
-    },
-    {
-      clientLabel: "[Sample Client Logo / Name B]",
-      sector: "Conversational AI Chatbot (Sample Slot)",
-      quote:
-        "Placeholder space for a verified customer case study summarizing support automation and API integration outcomes.",
-      author: "[Verified Client Name & Role — Pending]",
-    },
-    {
-      clientLabel: "[Sample Client Logo / Name C]",
-      sector: "Custom Web & Software (Sample Slot)",
-      quote:
-        "Placeholder space for a verified client review covering custom web/app delivery and AI reporting adoption.",
-      author: "[Verified Client Name & Role — Pending]",
-    },
-  ],
-};

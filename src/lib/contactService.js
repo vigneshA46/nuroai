@@ -8,6 +8,8 @@ function buildContactMailtoUrl(payload) {
     `Name: ${payload.name}`,
     `Email: ${payload.email}`,
     payload.company ? `Company: ${payload.company}` : null,
+    payload.phone ? `Phone: ${payload.phone}` : null,
+    payload.studentCount ? `Students: ${payload.studentCount}` : null,
     payload.inquiryType ? `Inquiry Type: ${payload.inquiryType}` : null,
     payload.product ? `Product / Solution: ${payload.product}` : null,
     "",

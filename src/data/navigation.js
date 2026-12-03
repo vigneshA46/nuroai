@@ -7,10 +7,10 @@ export const navItems = [
     dropdownTitle: "NuroAI Software Products & Engineering",
     dropdownItems: [
       {
-        title: "NuroAI LMS (nuro.) — Flagship Platform",
+        title: "Classbase — Flagship Platform",
         description:
           "Live multi-tenant LMS unifying the Student Portal & 16-module Institute Admin Panel.",
-        path: "/products/nuroai-lms",
+        path: "/products/classbase",
         badge: "Live LMS",
       },
       {
@@ -23,14 +23,14 @@ export const navItems = [
       {
         title: "Custom Web, Mobile & AI Software",
         description:
-          "Verified AI automation, tailored chatbots, automated AI reports & custom engineering.",
+          "AI automation, tailored chatbots, automated AI reports & custom engineering.",
         path: "/products/custom-software-engineering",
-        badge: "Verified Suite",
+        badge: "AI & Software",
       },
       {
         title: "Browse Full Product Portfolio",
         description:
-          "Explore live NuroAI LMS, ERP Suite, and custom engineering capabilities side by side.",
+          "Explore live Classbase, ERP Suite, and custom engineering capabilities side by side.",
         path: "/products",
         badge: "All Products",
       },
@@ -65,7 +65,6 @@ export const navItems = [
     ],
   },
   { label: "Industries", path: "/industries" },
-  { label: "Resources", path: "/resources" },
   { label: "About Us", path: "/about" },
   { label: "Contact Us", path: "/contact" },
 ];
@@ -84,7 +83,7 @@ export const footerColumns = [
     title: "Products",
     links: [
       { label: "All Products", path: "/products" },
-      { label: "NuroAI LMS Platform", path: "/products/nuroai-lms" },
+      { label: "Classbase Platform", path: "/products/classbase" },
       { label: "NuroAI ERP Suite", path: "/products/nuroai-erp" },
       { label: "Custom Software Engineering", path: "/products/custom-software-engineering" },
     ],
@@ -99,19 +98,19 @@ export const footerColumns = [
     ],
   },
   {
-    title: "Resources",
+    title: "Legal & Support",
     links: [
-      { label: "Documentation Hub (Planned)", path: "/resources#docs" },
-      { label: "Product Updates / Roadmap", path: "/resources#updates" },
-      { label: "Case Studies (Placeholder)", path: "/resources#case-studies" },
-      { label: "Request a Demo", path: "/contact?intent=demo" },
+      { label: "Classbase Terms", path: "/products/classbase/terms" },
+      { label: "Refund Policy", path: "/products/classbase/refund-policy" },
+      { label: "Privacy Policy", path: "/privacy" },
+      { label: "Classbase Support", path: "/products/classbase/support" },
+      { label: "Classbase Demo", path: "/products/classbase/demo" },
     ],
   },
 ];
 
 export const verifiedContacts = {
   primaryEmail: "nuroaiautomation@gmail.com",
-  secondaryEmailNote: "Corporate domain email (@yourdomain) recommended before launch",
   phoneNumbers: [
     { number: "+91 9994370646", href: "tel:+919994370646" },
     { number: "+91 6383492563", href: "tel:+916383492563" },

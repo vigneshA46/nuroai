@@ -7,9 +7,9 @@ export const productCategories = [
 
 export const products = [
   {
-    slug: "nuroai-lms",
-    name: "NuroAI LMS (nuro.) — Learning & Institute Operations Platform",
-    shortName: "NuroAI LMS",
+    slug: "classbase",
+    name: "Classbase — Learning & Institute Operations Platform",
+    shortName: "Classbase",
     category: "LMS Platform",
     statusLabel: "Live Flagship Product",
     liveLinks: [
@@ -28,7 +28,7 @@ export const products = [
       "Batches, Fee Installments, Coin Wallet & Verify-Link Certificates",
     ],
     introduction:
-      "NuroAI LMS (branded nuro.) is NuroAI's production Learning Management & Institute Operations platform serving multi-tenant educational organizations and corporate training teams. Platform Admins manage multiple institutions and branches with immutable cross-tenant audit trails, while each institute operates its own white-labeled student portal and 16-module admin suite covering courses, cohorts, assessments, attendance, fees, certificates, and internships.",
+      "Classbase is NuroAI's production Learning Management & Institute Operations platform serving multi-tenant educational organizations and corporate training teams. Platform Admins manage multiple institutions and branches with immutable cross-tenant audit trails, while each institute operates its own white-labeled student portal and 16-module admin suite covering courses, cohorts, assessments, attendance, fees, certificates, and internships.",
     problemsSolved: [
       {
         title: "Fragmented Classes, Batches & Spreadsheets",
@@ -126,7 +126,7 @@ export const products = [
     ],
     integrations: [
       "CSV Bulk Student Import & Attendance / Payment Exports",
-      "Transactional Email Alerts (Resend Integration Ready)",
+      "Automated Email Alerts & Announcements",
       "Staff Two-Factor Authentication (2FA) & Session Device Control",
       "Isolated Tenant Branding & Public Course Catalog Toggles",
     ],
@@ -142,11 +142,11 @@ export const products = [
     ],
     faqs: [
       {
-        q: "Does NuroAI LMS include separate portals for students and admins?",
+        q: "Does Classbase include separate portals for students and admins?",
         a: "Yes. Learners access a dedicated calm Student Portal (NuroAI Learning) for courses, classes, tests, fees, wallets, certificates, and internships, while staff use NuroAI Admin with role-based permissions.",
       },
       {
-        q: "How does NuroAI LMS protect video courses from account sharing?",
+        q: "How does Classbase protect video courses from account sharing?",
         a: "The lesson video player stamps the signed-in learner's name and email dynamically over the stream, lets admins limit simultaneous videos watched per student (e.g., max 2), and shows active signed-in devices with remote sign-out.",
       },
       {
@@ -163,7 +163,6 @@ export const products = [
     statusLabel: "Live Flagship Product",
     liveLinks: [
       { label: "ERP Client App", url: "https://erp.nuroai.in/" },
-      { label: "ERP Admin Control Room", url: "https://erpadminleodass.nuroai.in/" },
     ],
     tagline:
       "Multi-tenant SaaS ERP engineered for Indian businesses—unifying CRM, GST-compliant billing, automated accounting books, HR operations, and an operator control room.",
@@ -309,7 +308,7 @@ export const products = [
     name: "Custom Web, Mobile App & AI Automation Solutions",
     shortName: "Custom AI & Software",
     category: "Custom Engineering",
-    statusLabel: "Verified NuroAI Service Suite",
+    statusLabel: "NuroAI Services",
     tagline:
       "Bespoke web platforms, mobile apps, sales workflow automation, chatbots, and AI reporting.",
     shortDescription:
@@ -322,7 +321,7 @@ export const products = [
       "Custom Web, Mobile App & Enterprise Software Delivery",
     ],
     introduction:
-      "Alongside NuroAI LMS, NuroAI partners with businesses to design and build bespoke digital products, tailored AI chatbots with voice recognition, automated sales workflows, and scheduled AI reporting systems integrated directly with company APIs.",
+      "Alongside Classbase, NuroAI partners with businesses to design and build bespoke digital products, tailored AI chatbots with voice recognition, automated sales workflows, and scheduled AI reporting systems integrated directly with company APIs.",
     problemsSolved: [
       {
         title: "Manual Operational Handoffs",
@@ -389,7 +388,7 @@ export const products = [
     integrations: [
       "Modern React & Web / Mobile Stack",
       "External REST & Webhook APIs",
-      "NuroAI LMS & Custom Business Portals",
+      "Classbase & Custom Business Portals",
     ],
     useCases: [
       "High-conversion company websites and customer-facing SaaS portals",
@@ -403,8 +402,8 @@ export const products = [
     ],
     faqs: [
       {
-        q: "Can we combine NuroAI LMS with custom websites or AI chatbots?",
-        a: "Yes. NuroAI can deploy NuroAI LMS alongside custom conversion websites, tailored customer-support chatbots, or bespoke software workflows.",
+        q: "Can we combine Classbase with custom websites or AI chatbots?",
+        a: "Yes. NuroAI can deploy Classbase alongside custom conversion websites, tailored customer-support chatbots, or bespoke software workflows.",
       },
     ],
   },

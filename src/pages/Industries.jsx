@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { ArrowDown, Layers, Zap } from "lucide-react";
 import PageLayout from "../components/layout/PageLayout";
 import IndustriesSection from "../components/sections/IndustriesSection";
-import CustomerSuccessSection from "../components/sections/CustomerSuccessSection";
 import FinalCtaSection from "../components/sections/FinalCtaSection";
 import Badge from "../components/ui/Badge";
 import Button from "../components/ui/Button";
@@ -38,10 +37,10 @@ export default function Industries() {
             Adaptable AI Automation for <span className="text-brand-glow">Business Teams</span>
           </h1>
           <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
-            Explore how NuroAI&apos;s verified capabilities connect into interactive operational pipelines. Sector-specific compliance claims remain omitted until formally confirmed.
+            Explore how NuroAI automation connects into the everyday workflows of your business.
           </p>
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3.5">
-            <Button href="#verified-domains" variant="darkBlueOutline" size="lg" pill>
+            <Button href="#business-functions" variant="darkBlueOutline" size="lg" pill>
               <ArrowDown className="h-4 w-4" />
               Explore Live Workflows
             </Button>
@@ -59,7 +58,6 @@ export default function Industries() {
         </motion.div>
       </section>
       <IndustriesSection />
-      <CustomerSuccessSection />
       <FinalCtaSection />
     </PageLayout>
   );
