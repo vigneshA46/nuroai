@@ -30,6 +30,8 @@ export default function SupportPage({ product }) {
       <PageHero
         backTo={`/products/${product.slug}`}
         backLabel={`Back to ${product.shortName}`}
+        logo={product.logo?.onDark}
+        logoAlt={product.logo?.alt}
         badge={`${product.shortName} · Support`}
         title="How can we"
         highlight="help?"

@@ -5,7 +5,7 @@ export const classbasePrivacy = [
     id: "overview",
     heading: "Who is responsible for your data",
     paragraphs: [
-      "Classbase is used by institutes to run teaching and administration. Two different roles matter here.",
+      "ClassBase is used by institutes to run teaching and administration. Two different roles matter here.",
     ],
     bullets: [
       "For students, parents, tutors and other people added by an institute: the institute decides why and how their data is used. In the language of India's Digital Personal Data Protection Act, 2023 (the DPDP Act), the institute is the data fiduciary and NuroAI is its data processor. We handle that data only on the institute's instructions.",
@@ -14,13 +14,13 @@ export const classbasePrivacy = [
   },
   {
     id: "collect",
-    heading: "What data Classbase holds",
+    heading: "What data ClassBase holds",
     paragraphs: ["The Institute decides what to enter, and the Service holds the following kinds of data."],
     bullets: [
       "Account details: name, email address, role, branch, and a securely hashed password (we never store passwords in readable form).",
       "Contact details the Institute chooses to add: phone numbers, and a parent or guardian phone number.",
       "Learning and academic records: courses and batches joined, lesson progress, attendance, test attempts and scores, assignments, certificates.",
-      "Fee and payment records entered by the Institute's staff: plans, instalments, receipts and references, wallet balance, promo and referral records. Classbase does not collect card or bank-account numbers from students.",
+      "Fee and payment records entered by the Institute's staff: plans, instalments, receipts and references, wallet balance, promo and referral records. ClassBase does not collect card or bank-account numbers from students.",
       "Content: videos, documents, images and logos that the Institute uploads or links.",
       "Security and usage data: sign-in times, device and browser details, IP addresses, signed-in devices, an audit log of changes made by staff, and error records.",
       "Messages: a record of emails sent through the Service (the recipient, subject and delivery status), and a note when staff open a WhatsApp chat link for a student or parent.",
@@ -53,15 +53,15 @@ export const classbasePrivacy = [
     id: "children",
     heading: "Children's data",
     paragraphs: [
-      "Many learners on Classbase are under 18. The DPDP Act requires verifiable consent from a parent or guardian before a child's data is processed, subject to the exceptions the law gives, including for educational institutions in some situations. The Institute, as the data fiduciary, is responsible for obtaining that consent and for choosing what data it collects about each child.",
-      "Classbase is built to help: it only holds what the Institute enters, it does not track learners for advertising, and it lets the Institute remove a person's access and records. Parents who have a question about a child's data should contact the child's institute first.",
+      "Many learners on ClassBase are under 18. The DPDP Act requires verifiable consent from a parent or guardian before a child's data is processed, subject to the exceptions the law gives, including for educational institutions in some situations. The Institute, as the data fiduciary, is responsible for obtaining that consent and for choosing what data it collects about each child.",
+      "ClassBase is built to help: it only holds what the Institute enters, it does not track learners for advertising, and it lets the Institute remove a person's access and records. Parents who have a question about a child's data should contact the child's institute first.",
     ],
   },
   {
     id: "sharing",
     heading: "Who else handles the data",
     paragraphs: [
-      "We use a small number of trusted service providers (sub-processors) to run Classbase. They handle data only to provide their service to us, under contract and with security obligations. We will give an Institute the names of our current providers on written request, under confidentiality.",
+      "We use a small number of trusted service providers (sub-processors) to run ClassBase. They handle data only to provide their service to us, under contract and with security obligations. We will give an Institute the names of our current providers on written request, under confidentiality.",
     ],
     bullets: [
       "Cloud hosting and database providers, which run the application and store its data.",
@@ -114,7 +114,7 @@ export const classbasePrivacy = [
     id: "cookies",
     heading: "Cookies",
     paragraphs: [
-      "Classbase uses cookies only to keep people signed in securely and to recognise a browser for security checks. These are necessary for the Service to work. We do not use advertising or tracking cookies in the admin panel or student portal.",
+      "ClassBase uses cookies only to keep people signed in securely and to recognise a browser for security checks. These are necessary for the Service to work. We do not use advertising or tracking cookies in the admin panel or student portal.",
     ],
   },
   {
@@ -128,7 +128,7 @@ export const classbasePrivacy = [
     id: "grievance",
     heading: "Complaints and contact",
     paragraphs: [
-      `If you have a concern about how data is handled in Classbase, please write to our Grievance Officer, ${L.grievanceOfficer}, at ${L.email}, or at ${L.address}. We will acknowledge your message promptly and aim to resolve it within 30 days. If you are not satisfied, you may complain to the Data Protection Board of India once it is operating, as the DPDP Act provides.`,
+      `If you have a concern about how data is handled in ClassBase, please write to our Grievance Officer, ${L.grievanceOfficer}, at ${L.email}, or at ${L.address}. We will acknowledge your message promptly and aim to resolve it within 30 days. If you are not satisfied, you may complain to the Data Protection Board of India once it is operating, as the DPDP Act provides.`,
       "For data in a particular institute's records, you can also contact that institute directly.",
     ],
   },

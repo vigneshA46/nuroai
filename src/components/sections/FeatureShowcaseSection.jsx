@@ -11,7 +11,7 @@ export default function FeatureShowcaseSection() {
           eyebrow="Product Experience"
           lightPrefix="Built Around Our Live LMS &"
           title="Engineering Ecosystem"
-          description="Explore the real workflows powering NuroAI Learning, NuroAI Admin, and our custom AI & software solutions."
+          description="Explore the real workflows powering ClassBase, ClassBase Admin, and our custom AI & software solutions."
         />
 
         <div className="mt-14 sm:mt-16 space-y-16 sm:space-y-24">

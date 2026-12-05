@@ -15,6 +15,7 @@ export default function App() {
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/products" element={<Products />} />
+      <Route path="/products/nuroai-erp" element={<Navigate to="/products/nuroone" replace />} />
       <Route path="/products/nuroai-lms/*" element={<Navigate to="/products/classbase" replace />} />
       <Route path="/products/:slug" element={<ProductDetails />} />
       <Route path="/products/:slug/:page" element={<ProductSubPage />} />

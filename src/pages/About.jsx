@@ -39,7 +39,7 @@ export default function About() {
               </div>
               <ul className="space-y-3 text-sm text-slate-600">
                 <li><strong className="text-slate-900">Services.</strong> AI model development and AI services, plus web, mobile and custom software development for clients.</li>
-                <li><strong className="text-slate-900">Products.</strong> Classbase, our LMS for institutes, and our ERP suite, both live. More products are in development.</li>
+                <li><strong className="text-slate-900">Products.</strong> ClassBase, our LMS for institutes, and our ERP suite, both live. More products are in development.</li>
               </ul>
             </div>
           </div>

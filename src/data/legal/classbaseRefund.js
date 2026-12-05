@@ -5,7 +5,7 @@ export const classbaseRefund = [
     id: "scope",
     heading: "What this policy covers",
     paragraphs: [
-      `This Refund Policy applies to fees that an institute pays ${L.entity} for Classbase: subscriptions, setup and onboarding, and any add-ons. It is part of the Classbase Terms and Conditions.`,
+      `This Refund Policy applies to fees that an institute pays ${L.entity} for ClassBase: subscriptions, setup and onboarding, and any add-ons. It is part of the ClassBase Terms and Conditions.`,
       "It does not cover money that students pay to their institute, such as course fees, instalments or wallet top-ups. Those are between the student and the institute (see section 8).",
     ],
   },
@@ -20,7 +20,7 @@ export const classbaseRefund = [
     id: "first-purchase",
     heading: `${L.refundWindowDays}-day money-back period`,
     paragraphs: [
-      `If you are not satisfied with Classbase, you can ask for a full refund of your first subscription payment within ${L.refundWindowDays} days of paying it. Write to ${L.email} with your institute name and the reason, and we will refund it.`,
+      `If you are not satisfied with ClassBase, you can ask for a full refund of your first subscription payment within ${L.refundWindowDays} days of paying it. Write to ${L.email} with your institute name and the reason, and we will refund it.`,
       "This applies once, to your first paid plan. It does not apply to renewals or to later upgrades (see section 4).",
     ],
     bullets: [
@@ -70,7 +70,7 @@ export const classbaseRefund = [
     id: "students",
     heading: "Payments between students and institutes",
     paragraphs: [
-      "Classbase lets an institute record student fees, accept coin-wallet top-ups, run promo codes and decide its own refund rules. Whether a student gets a refund, how much, and how long it takes is decided by the institute, not by NuroAI, and the institute is responsible for it.",
+      "ClassBase lets an institute record student fees, accept coin-wallet top-ups, run promo codes and decide its own refund rules. Whether a student gets a refund, how much, and how long it takes is decided by the institute, not by NuroAI, and the institute is responsible for it.",
       "Students who want a refund of fees or wallet balance should contact their institute. We can help the institute check the records, but we cannot refund a student on the institute's behalf.",
     ],
   },
@@ -78,7 +78,7 @@ export const classbaseRefund = [
     id: "how",
     heading: "How to ask for a refund",
     bullets: [
-      `Write to ${L.email}, or use the form on the Classbase Support page.`,
+      `Write to ${L.email}, or use the form on the ClassBase Support page.`,
       "Include your institute name, the invoice or payment reference, the date of payment, and the reason.",
       "We will confirm whether the request qualifies, normally within 3 working days.",
     ],

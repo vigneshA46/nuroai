@@ -19,15 +19,15 @@ const marqueeCapabilities = [
   "Custom Business Chatbots",
   "Automated AI Reports",
   "Web & Mobile Software",
-  "Classbase LMS",
-  "NuroAI ERP Suite",
+  "ClassBase LMS",
+  "NuroOne",
   "More Products In Development",
 ];
 
 const lmsCapabilityMarquee = [
-  "Classbase: Courses & Batches",
-  "Classbase: Attendance & Tests",
-  "Classbase: Fees & Certificates",
+  "ClassBase: Courses & Batches",
+  "ClassBase: Attendance & Tests",
+  "ClassBase: Fees & Certificates",
   "ERP: CRM Pipeline",
   "ERP: GST Invoicing",
   "ERP: Auto Ledgers & HR",
@@ -52,14 +52,14 @@ const heroCards = [
   },
   {
     icon: GraduationCap,
-    label: "Classbase",
+    label: "ClassBase",
     metric: "LMS",
     tag: "Live",
     color: "text-cobalt bg-cobalt-50",
   },
   {
     icon: Wallet,
-    label: "NuroAI ERP",
+    label: "NuroOne",
     metric: "CRM & GST",
     tag: "Live",
     color: "text-coralAccent bg-orange-50",
@@ -81,7 +81,7 @@ const workspaceViews = [
     badge: "AI & Software Company",
     kpis: [
       { label: "Services", val: "AI + Software", tone: "text-cobalt" },
-      { label: "Products", val: "Classbase • ERP", tone: "text-brand-600" },
+      { label: "Products", val: "ClassBase • ERP", tone: "text-brand-600" },
       { label: "Delivery", val: "Build & Support", tone: "text-emerald-600" },
       { label: "Next", val: "More In Development", tone: "text-coralAccent" },
     ],
@@ -123,8 +123,8 @@ const workspaceViews = [
     donutSub: "Web • App • APIs",
   },
   {
-    nav: "Classbase",
-    title: "Classbase — LMS for Institutes",
+    nav: "ClassBase",
+    title: "ClassBase — LMS for Institutes",
     subtitle: "Courses, batches, timetable, attendance, tests, fees and certificates",
     badge: "Live Product",
     kpis: [
@@ -134,13 +134,13 @@ const workspaceViews = [
       { label: "Security", val: "2FA & Audit", tone: "text-coralAccent" },
     ],
     chartLabel: "Enrolments, Attendance & Fee Collection",
-    chartTag: "Classbase",
+    chartTag: "ClassBase",
     donutLabel: "LMS",
     donutSub: "Learn • Run • Certify",
   },
   {
-    nav: "NuroAI ERP",
-    title: "NuroAI ERP — CRM, GST Billing & Accounting",
+    nav: "NuroOne",
+    title: "NuroOne — CRM, GST Billing & Accounting",
     subtitle: "One workspace for sales, invoices, books and HR",
     badge: "Live Product",
     kpis: [
@@ -254,7 +254,7 @@ export default function HeroSection() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-200/90 leading-relaxed">
-                NuroAI is an AI automation company. We build custom AI and software for clients, and we make our own products, Classbase (LMS) and an ERP suite, that businesses use every day.
+                NuroAI is an AI automation company. We build custom AI and software for clients, and we make our own products, ClassBase (LMS) and an ERP suite, that businesses use every day.
               </p>
             </div>
           </div>

@@ -20,8 +20,8 @@ import ProductCard from "../products/ProductCard";
 const lmsTourTabs = [
   {
     id: "student",
-    tabLabel: "01 Classbase · Student Portal",
-    badge: "Classbase • Student Portal",
+    tabLabel: "01 ClassBase · Student Portal",
+    badge: "ClassBase • Student Portal",
     icon: GraduationCap,
     gradient: "from-[#0f296b] via-[#1d4ed8] to-[#0284c7]",
     title: "A Calm Student Portal with Protected Video",
@@ -33,16 +33,18 @@ const lmsTourTabs = [
       "Weekly class timetable and attendance",
       "Fee dues, wallet balance and certificates",
     ],
+    logo: "/brand/classbase/classbase-logo-horizontal-for-dark-bg.svg",
+    logoAlt: "ClassBase",
     variant: "lms-student",
     liveUrl: "https://nurorilms.nuroai.in/",
     liveLabel: "Visit Student Portal",
     specTo: "/products/classbase",
-    specLabel: "Explore Classbase",
+    specLabel: "Explore ClassBase",
   },
   {
     id: "admin",
-    tabLabel: "02 Classbase · Admin Panel",
-    badge: "Classbase • Institute Admin",
+    tabLabel: "02 ClassBase · Admin Panel",
+    badge: "ClassBase • Institute Admin",
     icon: Layers,
     gradient: "from-[#0b1332] via-[#1D4E7B] to-[#0f766e]",
     title: "Run Every Branch and Batch from One Admin Panel",
@@ -54,16 +56,18 @@ const lmsTourTabs = [
       "Revenue, enrolment and pass-rate analytics",
       "Email announcements and WhatsApp reminders",
     ],
+    logo: "/brand/classbase/classbase-logo-horizontal-for-dark-bg.svg",
+    logoAlt: "ClassBase",
     variant: "lms-admin",
     liveUrl: "https://nuroailmsadmin.nuroai.in/",
     liveLabel: "Visit Admin Portal",
     specTo: "/products/classbase",
-    specLabel: "Explore Classbase",
+    specLabel: "Explore ClassBase",
   },
   {
     id: "erp-dashboard",
-    tabLabel: "03 NuroAI ERP · CRM & Billing",
-    badge: "NuroAI ERP • CRM & GST Billing",
+    tabLabel: "03 NuroOne · CRM & Billing",
+    badge: "NuroOne • CRM & GST Billing",
     icon: Wallet,
     gradient: "from-[#3b0764] via-[#6d28d9] to-[#1e1b4b]",
     title: "From Lead to Cash, with GST-Ready Invoicing",
@@ -75,16 +79,18 @@ const lmsTourTabs = [
       "Receivables, payables and forecasts",
       "Multiple companies and GST registrations",
     ],
+    logo: "/brand/nuroone/nuroone-logo-horizontal-for-dark-bg.svg",
+    logoAlt: "NuroOne",
     variant: "erp-crm-billing",
     liveUrl: "https://erp.nuroai.in/",
     liveLabel: "Visit ERP App",
-    specTo: "/products/nuroai-erp",
-    specLabel: "Explore NuroAI ERP",
+    specTo: "/products/nuroone",
+    specLabel: "Explore NuroOne",
   },
   {
     id: "erp-books",
-    tabLabel: "04 NuroAI ERP · Books & HR",
-    badge: "NuroAI ERP • Accounting & HR",
+    tabLabel: "04 NuroOne · Books & HR",
+    badge: "NuroOne • Accounting & HR",
     icon: ShieldCheck,
     gradient: "from-[#0f172a] via-[#134e4a] to-[#065f46]",
     title: "Books, GST Returns and HR in One Workspace",
@@ -96,9 +102,11 @@ const lmsTourTabs = [
       "Attendance and leave management",
       "Roles and permissions for your team",
     ],
+    logo: "/brand/nuroone/nuroone-logo-horizontal-for-dark-bg.svg",
+    logoAlt: "NuroOne",
     variant: "erp-accounting-gst",
-    specTo: "/products/nuroai-erp",
-    specLabel: "Explore NuroAI ERP",
+    specTo: "/products/nuroone",
+    specLabel: "Explore NuroOne",
   },
 ];
 
@@ -131,10 +139,10 @@ export default function ProductPortfolioSection() {
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <SectionHeading
             align="left"
-            eyebrow="Our Products • Classbase & NuroAI ERP"
+            eyebrow="Our Products • ClassBase & NuroOne"
             lightPrefix="Products We Build,"
             title="Run, and Keep Improving"
-            description="Alongside client work, we build our own software. Classbase runs institutes, and NuroAI ERP runs growing businesses. More products are in development."
+            description="Alongside client work, we build our own software. ClassBase runs institutes, and NuroOne runs growing businesses. More products are in development."
           />
           <div className="flex flex-wrap items-center gap-2.5 self-start lg:self-end shrink-0">
             <button
@@ -203,6 +211,7 @@ export default function ProductPortfolioSection() {
 
               <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center p-6 sm:p-10 lg:p-12">
                 <div className="lg:col-span-6 space-y-5">
+                  <img src={activeTab.logo} alt={activeTab.logoAlt} className="h-10 w-auto" />
                   <div className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 backdrop-blur-sm px-3.5 py-1 text-xs font-medium">
                     <ActiveIcon className="h-3.5 w-3.5 text-cyan-200" />
                     <span>{activeTab.badge}</span>

@@ -26,20 +26,20 @@ export const productLegal = {
   classbase: {
     terms: {
       title: "Terms & Conditions",
-      description: "The terms that apply when an institute uses Classbase.",
+      description: "The terms that apply when an institute uses ClassBase.",
       updated: legal.updated,
       sections: classbaseTerms,
     },
     "refund-policy": {
       title: "Refund Policy",
-      description: "When and how Classbase subscription fees can be refunded.",
+      description: "When and how ClassBase subscription fees can be refunded.",
       updated: legal.updated,
       sections: classbaseRefund,
     },
     privacy: {
       title: "Privacy",
       description:
-        "How Classbase handles the data of institutes, their staff and their students.",
+        "How ClassBase handles the data of institutes, their staff and their students.",
       updated: legal.updated,
       sections: classbasePrivacy,
     },
@@ -64,7 +64,7 @@ export const productSupport = {
     faqs: [
       {
         q: "A student forgot their password. What do I do?",
-        a: "Open the student in Users and choose Reset password. Classbase shows a one-time temporary password to give them, and asks them to choose their own at the next sign-in.",
+        a: "Open the student in Users and choose Reset password. ClassBase shows a one-time temporary password to give them, and asks them to choose their own at the next sign-in.",
       },
       {
         q: "How do I add many students at once?",

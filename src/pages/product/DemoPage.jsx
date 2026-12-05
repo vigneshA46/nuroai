@@ -20,6 +20,8 @@ export default function DemoPage({ product }) {
       <PageHero
         backTo={`/products/${product.slug}`}
         backLabel={`Back to ${product.shortName}`}
+        logo={product.logo?.onDark}
+        logoAlt={product.logo?.alt}
         badge={`${product.shortName} · Demo`}
         title="See it running on"
         highlight="your kind of institute"

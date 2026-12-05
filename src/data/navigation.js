@@ -7,17 +7,17 @@ export const navItems = [
     dropdownTitle: "NuroAI Software Products & Engineering",
     dropdownItems: [
       {
-        title: "Classbase — Flagship Platform",
+        title: "ClassBase — Flagship Platform",
         description:
           "Live multi-tenant LMS unifying the Student Portal & 16-module Institute Admin Panel.",
         path: "/products/classbase",
         badge: "Live LMS",
       },
       {
-        title: "NuroAI ERP Suite — Business & GST ERP",
+        title: "NuroOne — Business & GST ERP",
         description:
-          "Live CRM, GST billing, automated books, HR & multi-tenant ERP Admin Control Room.",
-        path: "/products/nuroai-erp",
+          "Live CRM, GST billing, automated books, HR & multi-tenant NuroOne Admin.",
+        path: "/products/nuroone",
         badge: "Live ERP",
       },
       {
@@ -30,7 +30,7 @@ export const navItems = [
       {
         title: "Browse Full Product Portfolio",
         description:
-          "Explore live Classbase, ERP Suite, and custom engineering capabilities side by side.",
+          "Explore live ClassBase, NuroOne, and custom engineering capabilities side by side.",
         path: "/products",
         badge: "All Products",
       },
@@ -83,8 +83,8 @@ export const footerColumns = [
     title: "Products",
     links: [
       { label: "All Products", path: "/products" },
-      { label: "Classbase Platform", path: "/products/classbase" },
-      { label: "NuroAI ERP Suite", path: "/products/nuroai-erp" },
+      { label: "ClassBase Platform", path: "/products/classbase" },
+      { label: "NuroOne", path: "/products/nuroone" },
       { label: "Custom Software Engineering", path: "/products/custom-software-engineering" },
     ],
   },
@@ -100,11 +100,11 @@ export const footerColumns = [
   {
     title: "Legal & Support",
     links: [
-      { label: "Classbase Terms", path: "/products/classbase/terms" },
+      { label: "ClassBase Terms", path: "/products/classbase/terms" },
       { label: "Refund Policy", path: "/products/classbase/refund-policy" },
       { label: "Privacy Policy", path: "/privacy" },
-      { label: "Classbase Support", path: "/products/classbase/support" },
-      { label: "Classbase Demo", path: "/products/classbase/demo" },
+      { label: "ClassBase Support", path: "/products/classbase/support" },
+      { label: "ClassBase Demo", path: "/products/classbase/demo" },
     ],
   },
 ];
