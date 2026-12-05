@@ -16,7 +16,7 @@ export default function FinalCtaSection() {
               <span className="font-semibold">try?</span>
             </h2>
             <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-xl mx-auto">
-              Tell us what you want to build, or book a walkthrough of Classbase or our ERP. We reply within one working day.
+              Tell us what you want to build, or book a walkthrough of ClassBase or our ERP. We reply within one working day.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Button to="/contact" variant="white" size="lg">

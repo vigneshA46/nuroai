@@ -28,7 +28,7 @@ const resolveFrameUrl = (product, variant) => {
       ? "nuroailmsadmin.nuroai.in"
       : "nurorilms.nuroai.in";
   }
-  if (product.slug === "nuroai-erp") {
+  if (product.slug === "nuroone") {
     return "erp.nuroai.in";
   }
   return `nuroai.in/${product.slug}`;
@@ -98,6 +98,9 @@ export default function ProductDetails() {
               transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
               className="lg:col-span-6 space-y-5"
             >
+              {product.logo && (
+                <img src={product.logo.onDark} alt={product.logo.alt} className="h-11 sm:h-12 w-auto" />
+              )}
               <div className="flex flex-wrap items-center gap-2">
                 <Badge tone="darkBrand">{product.category}</Badge>
                 <Badge tone="darkBrand">
@@ -321,7 +324,7 @@ export default function ProductDetails() {
             eyebrow="Interface Tour"
             title="Portal Screens &"
             highlight="Modules"
-            description="Interactive interface views modeling NuroAI Learning, NuroAI Admin, assessments, fees, and security workflows."
+            description="Interactive interface views modeling ClassBase, ClassBase Admin, assessments, fees, and security workflows."
           />
           <div className="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-8">
             {product.galleryItems.map((gal, idx) => (

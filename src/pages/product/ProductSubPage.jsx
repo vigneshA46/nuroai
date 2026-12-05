@@ -26,6 +26,8 @@ export default function ProductSubPage() {
       <PageHero
         backTo={`/products/${slug}`}
         backLabel={`Back to ${product.shortName}`}
+        logo={product.logo?.onDark}
+        logoAlt={product.logo?.alt}
         badge={`${product.shortName} · Legal`}
         title={doc.title}
         description={doc.description}

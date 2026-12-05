@@ -3,7 +3,7 @@ import { ArrowLeft } from "lucide-react";
 import Badge from "../ui/Badge";
 
 /** The dark band at the top of every legal, support and demo page. */
-export default function PageHero({ backTo, backLabel, badge, title, highlight, description, children }) {
+export default function PageHero({ backTo, backLabel, badge, logo, logoAlt, title, highlight, description, children }) {
   return (
     <section className="relative overflow-hidden hero-ambient-mesh text-white pt-28 sm:pt-32 pb-12 lg:pb-16">
       <div aria-hidden="true" className="pointer-events-none absolute -top-24 right-1/4 h-72 w-72 rounded-full bg-cobalt/25 blur-[95px] animate-blob-drift" />
@@ -16,6 +16,7 @@ export default function PageHero({ backTo, backLabel, badge, title, highlight, d
             {backLabel}
           </Link>
         )}
+        {logo && <img src={logo} alt={logoAlt} className="mb-5 h-11 w-auto" />}
         <Badge tone="darkBrand" className="mb-4">{badge}</Badge>
         <h1 className="display-h1 text-white">
           {title} {highlight && <span className="text-brand-glow">{highlight}</span>}

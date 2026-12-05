@@ -5,9 +5,9 @@ export const classbaseTerms = [
     id: "about",
     heading: "About these terms",
     paragraphs: [
-      `These Terms and Conditions ("Terms") are an agreement between ${L.entity} ("NuroAI", "we", "us"), ${L.entityDetail}, and the institute, academy, school, company or other organisation that signs up for Classbase (the "Institute", "you"). They apply to the Classbase platform, which includes the institute admin panel, the student portal, and the related websites, apps and services (together, the "Service").`,
+      `These Terms and Conditions ("Terms") are an agreement between ${L.entity} ("NuroAI", "we", "us"), ${L.entityDetail}, and the institute, academy, school, company or other organisation that signs up for ClassBase (the "Institute", "you"). They apply to the ClassBase platform, which includes the institute admin panel, the student portal, and the related websites, apps and services (together, the "Service").`,
       "By creating an account, accepting an order form or quotation, or using the Service, the person doing so confirms that they are authorised to bind the Institute and that the Institute accepts these Terms. If you do not agree, please do not use the Service.",
-      "Classbase is a business service. It is sold to institutes, not to individual students. Students and staff use it through the Institute's account, as explained in section 7.",
+      "ClassBase is a business service. It is sold to institutes, not to individual students. Students and staff use it through the Institute's account, as explained in section 7.",
     ],
   },
   {
@@ -25,7 +25,7 @@ export const classbaseTerms = [
     id: "service",
     heading: "What the Service provides",
     paragraphs: [
-      "Classbase lets an Institute run its teaching and operations online: branches and people, courses and protected lessons, batches and timetables, attendance, tests and assignments, fees and payment records, certificates, internships, email announcements, WhatsApp chat links, reports and security controls such as two-step sign-in.",
+      "ClassBase lets an Institute run its teaching and operations online: branches and people, courses and protected lessons, batches and timetables, attendance, tests and assignments, fees and payment records, certificates, internships, email announcements, WhatsApp chat links, reports and security controls such as two-step sign-in.",
       "We provide the Service with reasonable skill and care. Features may be added, improved or retired over time. If we remove a feature that you are paying for in a way that materially reduces the Service, we will tell you in advance and, if we cannot offer a fair alternative, handle your concern under the Refund Policy.",
       "Some parts of the Service depend on tools you choose or on third parties, such as the video or document links you add, your meeting links, and your own WhatsApp or email accounts. We are not responsible for those tools.",
     ],
@@ -53,7 +53,7 @@ export const classbaseTerms = [
     bullets: [
       "Lawful use of personal data. You must have a lawful basis to collect and use the personal data of your students, parents and staff, and you must give them any notices the law requires. This includes the rules that apply to children under 18 under India's Digital Personal Data Protection Act, 2023, such as obtaining a parent's or guardian's consent where the law requires it.",
       "Your content. You must own, or have permission to use, every video, document, question, image, logo and other material you upload or link. Do not upload material that infringes someone's copyright or is unlawful.",
-      "Your students' fees. Fees, refunds, wallet credit, promo codes and certificates that you set up in Classbase are between you and your students. Classbase only records them and helps you manage them. You are responsible for your own tax, receipts and refund decisions.",
+      "Your students' fees. Fees, refunds, wallet credit, promo codes and certificates that you set up in ClassBase are between you and your students. ClassBase only records them and helps you manage them. You are responsible for your own tax, receipts and refund decisions.",
       "Messages you send. You are responsible for announcements, emails and WhatsApp messages that you send or start through the Service, and for having permission to contact the people you message.",
       "Your own policies. Your students may need your terms, privacy notice and refund rules. We provide the platform; the Institute provides these to its learners.",
     ],
@@ -75,7 +75,7 @@ export const classbaseTerms = [
     id: "students-and-staff",
     heading: "Students, tutors and other users",
     paragraphs: [
-      "People using Classbase through your Institute must follow these Terms' acceptable-use rules. Their access, content and learning records belong to your Institute's account and are managed by your Institute. We act on the Institute's instructions about them, as described in the Privacy page.",
+      "People using ClassBase through your Institute must follow these Terms' acceptable-use rules. Their access, content and learning records belong to your Institute's account and are managed by your Institute. We act on the Institute's instructions about them, as described in the Privacy page.",
       "If a student or staff member has a question about their data, their fees or their course, they should contact the Institute first. We will help the Institute respond.",
     ],
   },
@@ -122,7 +122,7 @@ export const classbaseTerms = [
     id: "ip",
     heading: "Intellectual property",
     paragraphs: [
-      "NuroAI and its licensors own the Service, including its software, design, text, logos and the Classbase and NuroAI names. These Terms give you a limited, non-exclusive, non-transferable right to use the Service for your Institute's own operations while your Plan is active. Nothing else is transferred.",
+      "NuroAI and its licensors own the Service, including its software, design, text, logos and the ClassBase and NuroAI names. These Terms give you a limited, non-exclusive, non-transferable right to use the Service for your Institute's own operations while your Plan is active. Nothing else is transferred.",
       "You keep ownership of your content. You confirm that you have the right to use it and that, to our knowledge, it does not infringe anyone else's rights.",
       "If you give us suggestions or feedback, we may use them freely without obligation to you.",
     ],
@@ -138,7 +138,7 @@ export const classbaseTerms = [
     id: "third-parties",
     heading: "Third-party services",
     paragraphs: [
-      "To run Classbase we rely on service providers for hosting, file storage and email delivery. Some features, such as WhatsApp chat links, meeting links and linked videos, open or use services that belong to others and are governed by their own terms. We are not responsible for those services, and they may change or stop without affecting our obligations under these Terms.",
+      "To run ClassBase we rely on service providers for hosting, file storage and email delivery. Some features, such as WhatsApp chat links, meeting links and linked videos, open or use services that belong to others and are governed by their own terms. We are not responsible for those services, and they may change or stop without affecting our obligations under these Terms.",
     ],
   },
   {

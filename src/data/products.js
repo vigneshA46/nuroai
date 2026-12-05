@@ -8,8 +8,15 @@ export const productCategories = [
 export const products = [
   {
     slug: "classbase",
-    name: "Classbase — Learning & Institute Operations Platform",
-    shortName: "Classbase",
+    logo: {
+      onDark: "/brand/classbase/classbase-logo-horizontal-for-dark-bg.svg",
+      onLight: "/brand/classbase/classbase-logo-horizontal-for-light-bg.svg",
+      symbolOnDark: "/brand/classbase/classbase-symbol-for-dark-bg.svg",
+      symbolOnLight: "/brand/classbase/classbase-symbol-for-light-bg.svg",
+      alt: "ClassBase",
+    },
+    name: "ClassBase — Learning & Institute Operations Platform",
+    shortName: "ClassBase",
     category: "LMS Platform",
     statusLabel: "Live Flagship Product",
     liveLinks: [
@@ -19,7 +26,7 @@ export const products = [
     tagline:
       "Multi-tenant SaaS LMS unifying a calm white-labeled learner portal and a 16-module institute operations console.",
     shortDescription:
-      "Built and running live across NuroAI Learning and NuroAI Admin. Deliver protected video courses, randomized question-bank tests, batch timetables, fee installments, coin wallet refunds, verifiable certificates, internships, and 2FA security from one unified platform.",
+      "Built and running live across ClassBase and ClassBase Admin. Deliver protected video courses, randomized question-bank tests, batch timetables, fee installments, coin wallet refunds, verifiable certificates, internships, and 2FA security from one unified platform.",
     mockupVariant: "lms-student",
     keyCapabilities: [
       "White-Labeled Student Portal & 16-Module Admin Console",
@@ -28,7 +35,7 @@ export const products = [
       "Batches, Fee Installments, Coin Wallet & Verify-Link Certificates",
     ],
     introduction:
-      "Classbase is NuroAI's production Learning Management & Institute Operations platform serving multi-tenant educational organizations and corporate training teams. Platform Admins manage multiple institutions and branches with immutable cross-tenant audit trails, while each institute operates its own white-labeled student portal and 16-module admin suite covering courses, cohorts, assessments, attendance, fees, certificates, and internships.",
+      "ClassBase is NuroAI's production Learning Management & Institute Operations platform serving multi-tenant educational organizations and corporate training teams. Platform Admins manage multiple institutions and branches with immutable cross-tenant audit trails, while each institute operates its own white-labeled student portal and 16-module admin suite covering courses, cohorts, assessments, attendance, fees, certificates, and internships.",
     problemsSolved: [
       {
         title: "Fragmented Classes, Batches & Spreadsheets",
@@ -100,13 +107,13 @@ export const products = [
     ],
     galleryItems: [
       {
-        title: "NuroAI Learning — Student Dashboard & Protected Player",
+        title: "ClassBase — Student Dashboard & Protected Player",
         caption:
           "Calm editorial learner interface featuring Continue Learning progress cards, Course Library, watermarked HTML5 video player, and device security.",
         variant: "lms-student",
       },
       {
-        title: "NuroAI Admin — Multi-Tenant Institute Control Panel",
+        title: "ClassBase Admin — Multi-Tenant Institute Control Panel",
         caption:
           "16-module operations hub covering Students, Enrolments, Revenue & Enrolment charts, Overdue Fees, Attendance, and Recent Activity.",
         variant: "lms-admin",
@@ -142,11 +149,11 @@ export const products = [
     ],
     faqs: [
       {
-        q: "Does Classbase include separate portals for students and admins?",
-        a: "Yes. Learners access a dedicated calm Student Portal (NuroAI Learning) for courses, classes, tests, fees, wallets, certificates, and internships, while staff use NuroAI Admin with role-based permissions.",
+        q: "Does ClassBase include separate portals for students and admins?",
+        a: "Yes. Learners access a dedicated calm Student Portal (ClassBase) for courses, classes, tests, fees, wallets, certificates, and internships, while staff use ClassBase Admin with role-based permissions.",
       },
       {
-        q: "How does Classbase protect video courses from account sharing?",
+        q: "How does ClassBase protect video courses from account sharing?",
         a: "The lesson video player stamps the signed-in learner's name and email dynamically over the stream, lets admins limit simultaneous videos watched per student (e.g., max 2), and shows active signed-in devices with remote sign-out.",
       },
       {
@@ -156,9 +163,16 @@ export const products = [
     ],
   },
   {
-    slug: "nuroai-erp",
-    name: "NuroAI ERP Suite — CRM, GST Billing, Accounting & HR Platform",
-    shortName: "NuroAI ERP Suite",
+    slug: "nuroone",
+    logo: {
+      onDark: "/brand/nuroone/nuroone-logo-horizontal-for-dark-bg.svg",
+      onLight: "/brand/nuroone/nuroone-logo-horizontal-for-light-bg.svg",
+      symbolOnDark: "/brand/nuroone/nuroone-symbol-for-dark-bg.svg",
+      symbolOnLight: "/brand/nuroone/nuroone-symbol-for-light-bg.svg",
+      alt: "NuroOne",
+    },
+    name: "NuroOne — CRM, GST Billing, Accounting & HR Platform",
+    shortName: "NuroOne",
     category: "ERP Platform",
     statusLabel: "Live Flagship Product",
     liveLinks: [
@@ -167,7 +181,7 @@ export const products = [
     tagline:
       "Multi-tenant SaaS ERP engineered for Indian businesses—unifying CRM, GST-compliant billing, automated accounting books, HR operations, and an operator control room.",
     shortDescription:
-      "Production ERP running live across NuroAI ERP Suite and ERP Admin Control Room. Streamline leads-to-cash Kanban pipelines, GST invoices & GSTR-1/2B/3B compliance, automated ledgers & TDS, HR attendance & leaves, and 156-right multi-tenant administration.",
+      "Production ERP running live across NuroOne and NuroOne Admin. Streamline leads-to-cash Kanban pipelines, GST invoices & GSTR-1/2B/3B compliance, automated ledgers & TDS, HR attendance & leaves, and 156-right multi-tenant administration.",
     mockupVariant: "erp-client",
     keyCapabilities: [
       "CRM Leads Kanban, Weighted Forecasts & WhatsApp Follow-Ups",
@@ -176,7 +190,7 @@ export const products = [
       "156-Right Multi-Tenant ERP Control Room & Live Theme Customizer",
     ],
     introduction:
-      "NuroAI ERP Suite is built to help growing Indian businesses run their entire operation from one calm workspace. It connects CRM pipeline tracking, quotes and sales orders, gapless GST-compliant billing, vendor purchase & ITC protection, automated double-entry accounting, employee HR workflows, and a multi-tenant staff control room with live theme customization.",
+      "NuroOne is built to help growing Indian businesses run their entire operation from one calm workspace. It connects CRM pipeline tracking, quotes and sales orders, gapless GST-compliant billing, vendor purchase & ITC protection, automated double-entry accounting, employee HR workflows, and a multi-tenant staff control room with live theme customization.",
     problemsSolved: [
       {
         title: "Disconnected CRM, Quotes, Billing & Books",
@@ -216,7 +230,7 @@ export const products = [
           "Manage employee directories, shifts, holiday calendars, attendance corrections with monthly lock, leave policies, and pending approval queues.",
       },
       {
-        title: "Multi-Tenant ERP Admin Control Room",
+        title: "Multi-Tenant NuroOne Admin",
         description:
           "Provision trial/active businesses, companies with GSTIN verification, branches with GST state codes, subscription quotas, open billing invoices, and staff 2FA access.",
       },
@@ -231,13 +245,13 @@ export const products = [
         step: "01",
         title: "Provision Business, GSTINs & Modules",
         detail:
-          "Create tenant businesses, companies, and branches in ERP Admin, assign Starter/Growth/Scale quotas or module presets (Full ERP, E-commerce, Services), and configure RBAC.",
+          "Create tenant businesses, companies, and branches in NuroOne Admin, assign Starter/Growth/Scale quotas or module presets (Full ERP, E-commerce, Services), and configure RBAC.",
       },
       {
         step: "02",
         title: "Run Leads-to-Cash & GST Operations",
         detail:
-          "Convert qualified CRM deals into quotes, sales orders, GST invoices, receipts, purchase bills, and employee attendance inside ERP Suite.",
+          "Convert qualified CRM deals into quotes, sales orders, GST invoices, receipts, purchase bills, and employee attendance inside NuroOne.",
       },
       {
         step: "03",
@@ -248,7 +262,7 @@ export const products = [
     ],
     galleryItems: [
       {
-        title: "ERP Suite — Executive Business Dashboard",
+        title: "NuroOne — Executive Business Dashboard",
         caption:
           "Receivables/payables KPIs, Indian lakh/crore Open Pipeline & Weighted Forecast, stage breakdowns, and recent lead enquiries.",
         variant: "erp-client",
@@ -266,7 +280,7 @@ export const products = [
         variant: "erp-accounting-gst",
       },
       {
-        title: "ERP Admin Control Room — Multi-Tenant & Appearance",
+        title: "NuroOne Admin — Multi-Tenant & Appearance",
         caption:
           "Manage customer businesses, Starter/Growth/Scale plans, 156 RBAC rights, immutable staff audit logs, and live customer-app themes.",
         variant: "erp-admin",
@@ -290,16 +304,16 @@ export const products = [
     ],
     faqs: [
       {
-        q: "Does NuroAI ERP Suite support Indian GST billing and accounting?",
+        q: "Does NuroOne support Indian GST billing and accounting?",
         a: "Yes. It includes multi-state GSTIN validation, HSN/SAC item masters, gapless date-ordered invoicing, IRN e-invoice/e-way bill readiness, GSTR-1/3B prep, GSTR-2B JSON matching, TDS due tracking, and P&L / Balance Sheet reporting.",
       },
       {
-        q: "How is multi-tenant administration handled in ERP Admin?",
-        a: "Platform staff manage customer businesses, multiple companies and branches, subscription plans (Starter, Growth, Scale), module templates, 156 granular RBAC rights across 10 domains, and append-only audit logs from ERP Admin Control Room.",
+        q: "How is multi-tenant administration handled in NuroOne Admin?",
+        a: "Platform staff manage customer businesses, multiple companies and branches, subscription plans (Starter, Growth, Scale), module templates, 156 granular RBAC rights across 10 domains, and append-only audit logs from NuroOne Admin.",
       },
       {
         q: "Are there separate interfaces for business users and platform operators?",
-        a: "Yes. Customers work inside ERP Suite (https://erp.nuroai.in/) for daily CRM, sales, billing, purchases, accounting, GST, HR, and reports, while NuroAI staff manage tenants and appearance via ERP Admin Control Room (https://erpadminleodass.nuroai.in/).",
+        a: "Yes. Customers work inside NuroOne (https://erp.nuroai.in/) for daily CRM, sales, billing, purchases, accounting, GST, HR, and reports, while NuroAI staff manage tenants and appearance via NuroOne Admin (https://erpadminleodass.nuroai.in/).",
       },
     ],
   },
@@ -321,7 +335,7 @@ export const products = [
       "Custom Web, Mobile App & Enterprise Software Delivery",
     ],
     introduction:
-      "Alongside Classbase, NuroAI partners with businesses to design and build bespoke digital products, tailored AI chatbots with voice recognition, automated sales workflows, and scheduled AI reporting systems integrated directly with company APIs.",
+      "Alongside ClassBase, NuroAI partners with businesses to design and build bespoke digital products, tailored AI chatbots with voice recognition, automated sales workflows, and scheduled AI reporting systems integrated directly with company APIs.",
     problemsSolved: [
       {
         title: "Manual Operational Handoffs",
@@ -388,7 +402,7 @@ export const products = [
     integrations: [
       "Modern React & Web / Mobile Stack",
       "External REST & Webhook APIs",
-      "Classbase & Custom Business Portals",
+      "ClassBase & Custom Business Portals",
     ],
     useCases: [
       "High-conversion company websites and customer-facing SaaS portals",
@@ -402,8 +416,8 @@ export const products = [
     ],
     faqs: [
       {
-        q: "Can we combine Classbase with custom websites or AI chatbots?",
-        a: "Yes. NuroAI can deploy Classbase alongside custom conversion websites, tailored customer-support chatbots, or bespoke software workflows.",
+        q: "Can we combine ClassBase with custom websites or AI chatbots?",
+        a: "Yes. NuroAI can deploy ClassBase alongside custom conversion websites, tailored customer-support chatbots, or bespoke software workflows.",
       },
     ],
   },

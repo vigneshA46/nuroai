@@ -25,17 +25,17 @@ import { productCategories, products } from "../data/products";
 const platformExplorers = {
   erp: {
     id: "erp",
-    switchLabel: "NuroAI ERP Suite",
-    heading: "Inside NuroAI ERP Suite",
-    productSlug: "nuroai-erp",
-    specCta: "Full NuroAI ERP Specs",
+    switchLabel: "NuroOne",
+    heading: "Inside NuroOne",
+    productSlug: "nuroone",
+    specCta: "Full NuroOne Specs",
     slides: [
       {
         id: "erp-client",
-        label: "ERP Suite App",
+        label: "NuroOne App",
         icon: Building2,
         variant: "erp-client",
-        title: "ERP Suite — Executive Dashboard & Pipeline",
+        title: "NuroOne — Executive Dashboard & Pipeline",
         detail:
           "Indian lakh/crore visibility across receivables, payables, open CRM pipeline, weighted forecasts, and multi-company GSTIN switching.",
         url: "https://erp.nuroai.in/",
@@ -64,7 +64,7 @@ const platformExplorers = {
         label: "ERP Control Room",
         icon: ShieldCheck,
         variant: "erp-admin",
-        title: "ERP Admin — 156 RBAC Rights & Live Theme Customizer",
+        title: "NuroOne Admin — 156 RBAC Rights & Live Theme Customizer",
         detail:
           "Manage tenant companies, GST branches, Starter/Growth/Scale quotas, immutable staff audit logs, and versioned customer-app styling.",
       },
@@ -72,17 +72,17 @@ const platformExplorers = {
   },
   lms: {
     id: "lms",
-    switchLabel: "Classbase",
-    heading: "Inside Classbase",
+    switchLabel: "ClassBase",
+    heading: "Inside ClassBase",
     productSlug: "classbase",
-    specCta: "Full Classbase Specs",
+    specCta: "Full ClassBase Specs",
     slides: [
       {
         id: "student",
         label: "Student Portal",
         icon: GraduationCap,
         variant: "lms-student",
-        title: "NuroAI Learning — Distraction-Free Client Experience",
+        title: "ClassBase — Distraction-Free Client Experience",
         detail:
           "Continue Learning dashboards, watermarked HD video playback, weekly class schedules, fee installments, wallet refunds & verifiable certificates.",
         url: "https://nurorilms.nuroai.in/",
@@ -92,7 +92,7 @@ const platformExplorers = {
         label: "Admin Panel",
         icon: Layers,
         variant: "lms-admin",
-        title: "NuroAI Admin — 16-Module Multi-Tenant Console",
+        title: "ClassBase Admin — 16-Module Multi-Tenant Console",
         detail:
           "Platform Admin controls multiple institutions & branches with Owner, Director, Tutor, and Student roles plus immutable cross-tenant audit logs.",
         url: "https://nuroailmsadmin.nuroai.in/",
@@ -149,8 +149,8 @@ export default function Products() {
 
   return (
     <PageLayout
-      title="NuroAI Products — LMS, ERP Suite & Custom Software"
-      description="Explore NuroAI's live multi-tenant Classbase and NuroAI ERP Suite alongside custom web, mobile app, and AI automation engineering."
+      title="NuroAI Products — LMS, NuroOne & Custom Software"
+      description="Explore NuroAI's live multi-tenant ClassBase and NuroOne alongside custom web, mobile app, and AI automation engineering."
     >
       <section className="relative overflow-hidden hero-ambient-mesh text-white pt-28 sm:pt-32 pb-16 lg:pb-24">
         <div
@@ -171,13 +171,13 @@ export default function Products() {
         >
           <Badge tone="darkBrand" className="mb-4">
             <Sparkles className="h-3.5 w-3.5" />
-            Live LMS, ERP Suite &amp; Engineering Platforms
+            Live LMS, NuroOne &amp; Engineering Platforms
           </Badge>
           <h1 className="display-h1 text-white">
             Explore NuroAI <span className="text-brand-glow">Products &amp; Platforms</span>
           </h1>
           <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
-            Discover our live multi-tenant Classbase and NuroAI ERP Suite alongside bespoke AI automation, chatbots, web apps, and custom software engineering.
+            Discover our live multi-tenant ClassBase and NuroOne alongside bespoke AI automation, chatbots, web apps, and custom software engineering.
           </p>
         </motion.div>
       </section>
@@ -243,7 +243,7 @@ export default function Products() {
             </AnimatePresence>
           </motion.div>
 
-          {/* Dual Interactive Flagship Explorer (ERP Suite & Classbase) */}
+          {/* Dual Interactive Flagship Explorer (NuroOne & ClassBase) */}
           <FadeInUp delay={0.08}>
             <div
               onMouseEnter={() => setPaused(true)}
@@ -260,7 +260,7 @@ export default function Products() {
               />
               <div aria-hidden="true" className="fluted-glass-dark pointer-events-none absolute inset-0 opacity-55" />
 
-              {/* Top Bar: Platform Switcher (ERP Suite <-> LMS) + Module Tabs */}
+              {/* Top Bar: Platform Switcher (NuroOne <-> LMS) + Module Tabs */}
               <div className="relative z-10 space-y-5 pb-6 border-b border-white/10">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div>
@@ -379,7 +379,7 @@ export default function Products() {
                   Guided Platform Walkthrough
                 </Badge>
                 <h2 className="text-2xl font-semibold text-slate-950">
-                  Ready to Launch Classbase, ERP Suite, or Custom Automation?
+                  Ready to Launch ClassBase, NuroOne, or Custom Automation?
                 </h2>
                 <p className="mt-2 text-sm sm:text-base text-slate-600 max-w-2xl">
                   Schedule a live walkthrough of our LMS &amp; ERP portals, or speak with our team about bespoke websites, mobile apps, and AI workflows.

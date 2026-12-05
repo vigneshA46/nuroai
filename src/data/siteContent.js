@@ -68,9 +68,9 @@ export const solutionPillars = [
   {
     id: "custom-engineering",
     badge: "Engineering & LMS",
-    title: "Classbase & Custom Software Delivery",
+    title: "ClassBase & Custom Software Delivery",
     description:
-      "Deploy our multi-tenant Classbase platform or pair high-performance websites, mobile apps, and bespoke business software.",
+      "Deploy our multi-tenant ClassBase platform or pair high-performance websites, mobile apps, and bespoke business software.",
     outcomes: [
       "Live Student & 16-Module Admin LMS Portals",
       "Conversion-focused web & mobile platforms",
@@ -109,7 +109,7 @@ export const verifiedIndustries = [
 
 export const featureAlternatingRows = [
   {
-    eyebrow: "NuroAI Learning • Student Portal",
+    eyebrow: "ClassBase • Student Portal",
     title: "Calm White-Labeled Learning with Watermarked Video",
     description:
       "Give learners a distraction-free portal featuring Continue Learning progress tracking, category-filtered Course Libraries, dynamic learner-watermarked video playback, and device security controls.",
@@ -124,7 +124,7 @@ export const featureAlternatingRows = [
     badgeLabel: "Live Client Portal",
   },
   {
-    eyebrow: "NuroAI Admin • 16-Module Institute Console",
+    eyebrow: "ClassBase Admin • 16-Module Institute Console",
     title: "Multi-Tenant Operations from Batches to Audit Logs",
     description:
       "Run multi-branch institutes effortlessly with role-based permissions, batch timetables, threshold attendance tracking, numbered Cash/UPI receipts, referral rewards, and immutable audit logs.",

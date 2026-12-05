@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <PageLayout
       title="NuroAI — AI Automation, Software Development & Products"
-      description="NuroAI builds custom AI and software for clients and makes its own products, including Classbase (LMS) and an ERP suite."
+      description="NuroAI builds custom AI and software for clients and makes its own products, including ClassBase (LMS) and an ERP suite."
     >
       <HeroSection />
       <ProductPortfolioSection />

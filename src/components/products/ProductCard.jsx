@@ -52,6 +52,9 @@ export default function ProductCard({ product }) {
             </span>
           </div>
 
+          {product.logo && (
+            <img src={product.logo.onLight} alt={product.logo.alt} className="mb-3 h-8 w-auto" />
+          )}
           <h3 className="text-xl font-semibold text-slate-950 leading-snug group-hover:text-cobalt transition-colors">
             {product.name}
           </h3>

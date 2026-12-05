@@ -330,7 +330,7 @@ export default function ProductMockup({ variant = "lms-student", compact = false
               M
             </span>
             <div className="leading-tight">
-              <div className="text-xs font-semibold text-white">ERP Suite</div>
+              <div className="text-xs font-semibold text-white">NuroOne</div>
               <div className="text-[10px] text-slate-400">for growing businesses · GSTIN Verified</div>
             </div>
           </div>
@@ -466,7 +466,7 @@ export default function ProductMockup({ variant = "lms-student", compact = false
         <div className="flex items-center justify-between border-b border-white/10 pb-2.5">
           <div className="flex items-center gap-2 text-xs font-semibold">
             <ShieldCheck className="h-4 w-4 text-[#8B9CFF]" />
-            ERP Admin <span className="text-[10px] font-mono text-slate-400">control room</span>
+            NuroOne Admin <span className="text-[10px] font-mono text-slate-400">control room</span>
           </div>
           <span className="rounded-full bg-[#5E80E3]/20 border border-[#5E80E3]/40 px-2.5 py-0.5 text-[10px] font-mono text-[#93AFF9]">
             156 RBAC Rights
@@ -636,7 +636,7 @@ export default function ProductMockup({ variant = "lms-student", compact = false
   return (
     <div className="bg-[#F8FAFC] p-4 sm:p-5 text-slate-900">
       <div className="rounded-xl border border-slate-200 bg-white p-4">
-        <div className="text-xs font-semibold text-slate-900">Classbase Platform</div>
+        <div className="text-xs font-semibold text-slate-900">ClassBase Platform</div>
         <p className="text-xs text-slate-500 mt-1">
           Student Portal &amp; 16-Module Institute Admin Console
         </p>

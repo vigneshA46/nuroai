@@ -5,8 +5,8 @@ export const companyPrivacy = [
     id: "who",
     heading: "Who we are",
     paragraphs: [
-      `${L.entity}, ${L.entityDetail} ("NuroAI", "we"), builds software products including Classbase, an LMS for institutes, and provides AI automation and custom software services. This policy explains how we handle personal information on our website and when you contact us or buy from us.`,
-      "If you are a student, parent or staff member whose institute uses Classbase, your institute decides how your learning data is used. Please read the Classbase Privacy page for how that data is handled.",
+      `${L.entity}, ${L.entityDetail} ("NuroAI", "we"), builds software products including ClassBase, an LMS for institutes, and provides AI automation and custom software services. This policy explains how we handle personal information on our website and when you contact us or buy from us.`,
+      "If you are a student, parent or staff member whose institute uses ClassBase, your institute decides how your learning data is used. Please read the ClassBase Privacy page for how that data is handled.",
     ],
   },
   {
